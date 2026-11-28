@@ -1197,7 +1197,8 @@
    ],
    "hair": [
     "Blond",
-    "Pink"
+    "Pink",
+    "Brown"
    ],
    "anime": "My Dress-Up Darling",
    "genres": [
@@ -1233,7 +1234,10 @@
    ],
    "hair": [
     "Brown",
-    "Purple"
+    "Purple",
+    "Green",
+    "Blond",
+    "Grey"
    ],
    "anime": "JoJo's Bizarre Adventure",
    "genres": [
@@ -1974,39 +1978,6 @@
   }
  },
  {
-  "id": "137081",
-  "name": "Aki Hayakawa",
-  "aliases": [
-   "Hayakawa Aki",
-   "早川アキ",
-   "Aki",
-   "Hayakawa"
-  ],
-  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png",
-  "attributes": {
-   "gender": "Male",
-   "age": "Unknown",
-   "occupation": [
-    "Demon hunter",
-    "Wild Fiend",
-    "Monster hunter",
-    "Fighter"
-   ],
-   "hair": [
-    "Black"
-   ],
-   "anime": "Chainsaw Man",
-   "genres": [
-    "Action",
-    "Drama",
-    "Horror",
-    "Supernatural"
-   ],
-   "year": 2022,
-   "studio": "MAPPA"
-  }
- },
- {
   "id": "22037",
   "name": "Hitagi Senjougahara",
   "aliases": [
@@ -2037,6 +2008,39 @@
    ],
    "year": 2009,
    "studio": "Shaft"
+  }
+ },
+ {
+  "id": "137081",
+  "name": "Aki Hayakawa",
+  "aliases": [
+   "Hayakawa Aki",
+   "早川アキ",
+   "Aki",
+   "Hayakawa"
+  ],
+  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b137081-TSrUR3mUJL6r.png",
+  "attributes": {
+   "gender": "Male",
+   "age": "Unknown",
+   "occupation": [
+    "Demon hunter",
+    "Wild Fiend",
+    "Monster hunter",
+    "Fighter"
+   ],
+   "hair": [
+    "Black"
+   ],
+   "anime": "Chainsaw Man",
+   "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Supernatural"
+   ],
+   "year": 2022,
+   "studio": "MAPPA"
   }
  },
  {
@@ -2361,7 +2365,8 @@
    ],
    "hair": [
     "Blue",
-    "Red"
+    "Red",
+    "Pink"
    ],
    "anime": "Hunter x Hunter",
    "genres": [
@@ -2555,7 +2560,8 @@
    ],
    "hair": [
     "Blond",
-    "Ginger"
+    "Ginger",
+    "Black"
    ],
    "anime": "Demon Slayer: Kimetsu no Yaiba",
    "genres": [
@@ -5150,7 +5156,10 @@
    ],
    "hair": [
     "Blond",
-    "Black"
+    "Black",
+    "Green",
+    "Grey",
+    "White"
    ],
    "anime": "JoJo's Bizarre Adventure",
    "genres": [
@@ -5466,7 +5475,8 @@
    "hair": [
     "Ginger",
     "Black",
-    "Blue"
+    "Blue",
+    "Red"
    ],
    "anime": "Kill la Kill",
    "genres": [
@@ -5582,7 +5592,8 @@
    "hair": [
     "Blond",
     "Green",
-    "Blue"
+    "Blue",
+    "Black"
    ],
    "anime": "JoJo's Bizarre Adventure",
    "genres": [
@@ -6072,7 +6083,8 @@
    ],
    "hair": [
     "Blond",
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "anime": "JoJo's Bizarre Adventure",
    "genres": [
@@ -6166,7 +6178,10 @@
    "hair": [
     "Black",
     "Brown",
-    "Blond"
+    "Blond",
+    "Red",
+    "Blue",
+    "Purple"
    ],
    "anime": "Dragon Ball",
    "genres": [
