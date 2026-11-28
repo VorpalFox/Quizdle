@@ -24500,34 +24500,6 @@
   }
  },
  {
-  "id": "139480",
-  "name": "Okowa",
-  "aliases": [
-   "オコワ"
-  ],
-  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139480-vDlu2ZzzfIYc.png",
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "age": null,
-   "height": null,
-   "occupation": null,
-   "hair": null,
-   "anime": "Dororo",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Supernatural"
-   ],
-   "year": 2019,
-   "studio": "MAPPA",
-   "source": "Manga"
-  }
- },
- {
   "id": "136989",
   "name": "Ojiya",
   "aliases": [
@@ -24561,37 +24533,6 @@
   }
  },
  {
-  "id": "136993",
-  "name": "Saru",
-  "aliases": [
-   "さる"
-  ],
-  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136993-njwvOdITU8Ra.jpg",
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "age": null,
-   "height": null,
-   "occupation": null,
-   "hair": [
-    "Grey",
-    "Brown"
-   ],
-   "anime": "Dororo",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Supernatural"
-   ],
-   "year": 2019,
-   "studio": "MAPPA",
-   "source": "Manga"
-  }
- },
- {
   "id": "136991",
   "name": "Hibukuro",
   "aliases": [
@@ -24607,38 +24548,6 @@
    "height": null,
    "occupation": [
     "Leader"
-   ],
-   "hair": [
-    "Black"
-   ],
-   "anime": "Dororo",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Supernatural"
-   ],
-   "year": 2019,
-   "studio": "MAPPA",
-   "source": "Manga"
-  }
- },
- {
-  "id": "138647",
-  "name": "Shiranui",
-  "aliases": [
-   "不知火"
-  ],
-  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138647-VbA9XxeBmikE.png",
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "age": "Unknown",
-   "height": null,
-   "occupation": [
-    "Fisher"
    ],
    "hair": [
     "Black"
@@ -24755,79 +24664,15 @@
   }
  },
  {
-  "id": "135270",
-  "name": "Osushi Niki",
+  "id": "138526",
+  "name": "Youkai Kozo",
   "aliases": [
-   "Niki Osushi",
-   "ニキお寿司",
-   "Osushi",
-   "Niki"
+   "Kozo Youkai",
+   "妖怪コゾ",
+   "Youkai",
+   "Kozo"
   ],
-  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135270-lL2s4QIanz2N.jpg",
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "age": null,
-   "height": null,
-   "occupation": null,
-   "hair": [
-    "Black"
-   ],
-   "anime": "Dororo",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Supernatural"
-   ],
-   "year": 2019,
-   "studio": "MAPPA",
-   "source": "Manga"
-  }
- },
- {
-  "id": "136992",
-  "name": "Hyogo",
-  "aliases": [
-   "兵庫"
-  ],
-  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136992-gul3nX6Ajzk5.jpg",
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human",
-    "Demon"
-   ],
-   "age": null,
-   "height": null,
-   "occupation": [
-    "Swordsman",
-    "Fighter"
-   ],
-   "hair": [
-    "Black"
-   ],
-   "anime": "Dororo",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Supernatural"
-   ],
-   "year": 2019,
-   "studio": "MAPPA",
-   "source": "Manga"
-  }
- },
- {
-  "id": "135269",
-  "name": "Kane-Kozou",
-  "aliases": [
-   "鐘小僧"
-  ],
-  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135269-r4753BTfJemV.jpg",
+  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b138526-l5o7xJDsTIRL.png",
   "attributes": {
    "gender": "Male",
    "species": [
@@ -24836,7 +24681,166 @@
    "age": null,
    "height": null,
    "occupation": [
-    "Adventurer"
+    "None"
+   ],
+   "hair": null,
+   "anime": "Dororo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Supernatural"
+   ],
+   "year": 2019,
+   "studio": "MAPPA",
+   "source": "Manga"
+  }
+ },
+ {
+  "id": "139935",
+  "name": "Saburota",
+  "aliases": [
+   "サブロータ"
+  ],
+  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b139935-aPb3sKctaeLZ.png",
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "age": null,
+   "height": null,
+   "occupation": null,
+   "hair": null,
+   "anime": "Dororo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Supernatural"
+   ],
+   "year": 2019,
+   "studio": "MAPPA",
+   "source": "Manga"
+  }
+ },
+ {
+  "id": "135271",
+  "name": "Takebo",
+  "aliases": [
+   "丈簿"
+  ],
+  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135271-lFjpwyfHG1eE.jpg",
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "age": null,
+   "height": null,
+   "occupation": [
+    "None"
+   ],
+   "hair": [
+    "Black"
+   ],
+   "anime": "Dororo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Supernatural"
+   ],
+   "year": 2019,
+   "studio": "MAPPA",
+   "source": "Manga"
+  }
+ },
+ {
+  "id": "135272",
+  "name": "Tanosuke Niki",
+  "aliases": [
+   "Niki Tanosuke",
+   "ニキ田之助",
+   "Tanosuke",
+   "Niki"
+  ],
+  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135272-k9cq8iKPTZzv.png",
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "age": null,
+   "height": null,
+   "occupation": [
+    "Soldier"
+   ],
+   "hair": [
+    "Black",
+    "White"
+   ],
+   "anime": "Dororo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Supernatural"
+   ],
+   "year": 2019,
+   "studio": "MAPPA",
+   "source": "Manga"
+  }
+ },
+ {
+  "id": "135956",
+  "name": "Yajiro",
+  "aliases": [
+   "弥次郎"
+  ],
+  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b135956-aLfFjSvU7CHD.jpg",
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "age": null,
+   "height": null,
+   "occupation": [
+    "Employee"
+   ],
+   "hair": [
+    "Black"
+   ],
+   "anime": "Dororo",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Supernatural"
+   ],
+   "year": 2019,
+   "studio": "MAPPA",
+   "source": "Manga"
+  }
+ },
+ {
+  "id": "136576",
+  "name": "Itachi",
+  "aliases": [
+   "イタチ"
+  ],
+  "image": "https://s4.anilist.co/file/anilistcdn/character/large/b136576-qp6PiEOVblUi.png",
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "age": null,
+   "height": null,
+   "occupation": [
+    "Thief",
+    "Criminal"
    ],
    "hair": null,
    "anime": "Dororo",
