@@ -649,8 +649,6 @@ const introsById = new Map([
 ])
 const occupationExcerpts: string[] = []
 const entityRoles: string[] = []
-// Les armes ajoutées à l'occupation, au plus
-const MAX_WEAPONS = 2
 const ENTITY_SPECIES = new Set(['Deity', 'Demon', 'Angel'])
 // L'intro de la page du 1er wiki s'ajoute quand son infobox n'a pas d'occupation, même si Wikidata ou un autre wiki en
 // donnent une (« former corporate lawyer » : Avocat, en plus de Mercenaire). Celle de Wikipédia et le titre du nom
@@ -696,7 +694,7 @@ const finished = manualApplied.entries.map(entry => {
   const { weapon, [NAME_TITLE]: _title, [INTERNAL_SPECIES]: internal, [FIRST_WIKI_OCCUPATION]: _first, ...attributes } = entry.attributes
   const species = expandSpecies([entry.attributes.species ?? []].flat().concat((internal as string[] | undefined) ?? []))
   // Les armes s'ajoutent à l'occupation (Soldat + Tireur)
-  const known = mergeOccupations([...(attributes.occupation as string[] | null) ?? [], ...((weapon as string[] | undefined) ?? []).slice(0, MAX_WEAPONS)]) ?? null
+  const known = mergeOccupations([...(attributes.occupation as string[] | null) ?? [], ...(weapon as string[] | undefined) ?? []]) ?? null
   const found = known ?? functionRole(entry) ?? entityRole(entry, species)
   const occupation = mergeOccupations([...found ?? [], ...doctorRole(entry) ?? []]) ?? null
   return { ...entry, attributes: { ...attributes, species, occupation: occupationOrChoice(occupation, species), hair: hairOrNone(attributes.hair, species) as string[] | null } }

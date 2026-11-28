@@ -34875,6 +34875,7 @@
     "Royalty",
     "Servant",
     "Villain",
+    "Hero",
     "Leader"
    ],
    "hair": [
@@ -40189,6 +40190,7 @@
     "Adventurer",
     "Swordsman",
     "Archer",
+    "Mage",
     "Fighter",
     "Shooter"
    ],
@@ -40493,7 +40495,8 @@
     "Fighter",
     "Noble",
     "Swordsman",
-    "Mage"
+    "Mage",
+    "Lancer"
    ],
    "hair": [
     "Blond"
@@ -60868,7 +60871,10 @@
     "Employee",
     "Noble",
     "Samurai",
-    "Fighter"
+    "Royalty",
+    "Guard",
+    "Fighter",
+    "Leader"
    ],
    "hair": [
     "Purple"
@@ -61010,7 +61016,9 @@
    "occupation": [
     "Leader",
     "Noble",
-    "Royalty"
+    "Royalty",
+    "Officer",
+    "Soldier"
    ],
    "hair": [
     "Red"
