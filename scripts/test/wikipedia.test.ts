@@ -55,7 +55,7 @@ describe('wikiGender / wikiHair', () => {
     expect(wikiGender('Inconnu')).toBeNull()
     expect(wikiHair('Noir')).toEqual(['Black'])
     expect(wikiHair('Châtain et blanc')).toEqual(['Brown', 'White'])
-    expect(wikiHair('White, with light blue tips and green streaks')).toEqual(['White', 'Blue'])
+    expect(wikiHair('White, with light blue tips and green streaks')).toEqual(['White', 'Blue', 'Green'])
   })
 })
 
@@ -139,7 +139,7 @@ describe('groupOccupations', () => {
 describe('finishOccupations', () => {
   it('Armes_AjouteesALOccupationPuisRetirees', () => {
     const entry = { id: '1', name: 'X', attributes: { occupation: ['Mercenary'], weapon: ['Swordsman', 'Marksman', 'Archer'] } }
-    expect(finishOccupations([entry])[0]!.attributes).toEqual({ occupation: ['Mercenary', 'Swordsman', 'Marksman', 'Fighter', 'Shooter'] })
+    expect(finishOccupations([entry])[0]!.attributes).toEqual({ occupation: ['Mercenary', 'Swordsman', 'Marksman', 'Archer', 'Fighter', 'Shooter'] })
   })
 
   it('SansOccupation_LArmeSuffit', () => {

@@ -1236,7 +1236,8 @@
    ],
    "hair": [
     "Grey",
-    "Blond"
+    "Blond",
+    "Brown"
    ],
    "franchise": "Pokémon",
    "developer": "Game Freak",
@@ -1377,7 +1378,8 @@
     "Tangelo Island",
     "Orange Islands",
     "Currently",
-    "Resides in Pallet Town"
+    "Resides in Pallet Town",
+    "Resides in Kanto"
    ],
    "occupation": [
     "Trainer",
@@ -2850,11 +2852,13 @@
     "Fighter",
     "Worker",
     "Merchant",
+    "Farmer",
     "Criminal"
    ],
    "hair": [
     "Black",
-    "Red"
+    "Red",
+    "White"
    ],
    "franchise": "Street Fighter",
    "developer": "Capcom",
@@ -2949,7 +2953,9 @@
    ],
    "hair": [
     "Brown",
-    "Pink"
+    "Pink",
+    "Black",
+    "White"
    ],
    "franchise": "Street Fighter",
    "developer": "Capcom",
@@ -2982,7 +2988,8 @@
    ],
    "hair": [
     "Brown",
-    "Blond"
+    "Blond",
+    "Black"
    ],
    "franchise": "Street Fighter",
    "developer": "Capcom",
@@ -3567,6 +3574,7 @@
     "Mage",
     "Assassin",
     "Swordsman",
+    "Lancer",
     "Criminal"
    ],
    "hair": [
@@ -4192,6 +4200,7 @@
     "Guard",
     "Assassin",
     "Soldier",
+    "Leader",
     "Criminal",
     "Fighter"
    ],
@@ -4256,7 +4265,9 @@
     "Artist",
     "Noble",
     "Soldier",
-    "Teacher"
+    "Teacher",
+    "Mercenary",
+    "Fighter"
    ],
    "hair": [
     "Brown"
@@ -4353,7 +4364,8 @@
     "Leader",
     "Teacher",
     "Fighter",
-    "Worker"
+    "Worker",
+    "Soldier"
    ],
    "hair": [
     "Silver"
@@ -4417,7 +4429,9 @@
    "occupation": [
     "Student",
     "Criminal",
-    "Thief"
+    "Thief",
+    "Soldier",
+    "Revolutionary"
    ],
    "hair": [
     "Brown"
@@ -4548,7 +4562,9 @@
     "Archaeologist",
     "Student",
     "Scientist",
-    "Spy"
+    "Spy",
+    "Fighter",
+    "Artist"
    ],
    "hair": [
     "Brown"
@@ -4918,6 +4934,7 @@
     "Terrorist",
     "Assassin",
     "Monster hunter",
+    "Soldier",
     "Fighter"
    ],
    "hair": [
@@ -5222,6 +5239,7 @@
     "Yabluchne",
     "Ukraine",
     "Sumy Oblast",
+    "Union of Soviet Socialist Republics",
     "Monde réel"
    ],
    "occupation": [
@@ -5347,6 +5365,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -5570,7 +5589,8 @@
    ],
    "hair": [
     "Silver",
-    "Blond"
+    "Blond",
+    "Grey"
    ],
    "franchise": "Metal Gear",
    "developer": "Konami",
@@ -7509,6 +7529,8 @@
    "nationality": [
     "Kraid's Lair",
     "Zebes",
+    "Cataris",
+    "ZDR",
     "Lost in the Galaxy"
    ],
    "occupation": [
@@ -7566,6 +7588,8 @@
    "nationality": [
     "Main Deck",
     "Sector 2",
+    "Sector 6",
+    "Sector 5",
     "Lost in the Galaxy"
    ],
    "occupation": null,
@@ -8345,7 +8369,20 @@
     "Elusia",
     "Wintertide Village",
     "Garreg Mach Monastery",
-    "Askr"
+    "Askr",
+    "Archanea",
+    "Leonster",
+    "Lycia",
+    "Magvel",
+    "Tellius",
+    "Ylisse",
+    "Outrealm",
+    "Astral Realm",
+    "Fódlan",
+    "Dagdan Empire",
+    "Japan",
+    "Aytolis",
+    "Monde réel"
    ],
    "occupation": [
     "Merchant",
@@ -8470,7 +8507,11 @@
     "Mercenary",
     "Cleric",
     "Soldier",
-    "Fighter"
+    "Revolutionary",
+    "Royalty",
+    "Fighter",
+    "Noble",
+    "Leader"
    ],
    "hair": [
     "Blue",
@@ -8500,7 +8541,9 @@
    "occupation": [
     "Noble",
     "Soldier",
-    "Fighter"
+    "Fighter",
+    "Royalty",
+    "Leader"
    ],
    "hair": [
     "Blue"
@@ -8655,7 +8698,10 @@
     "Northern Fortress",
     "Nohr",
     "Valla",
-    "Hoshido"
+    "Hoshido",
+    "Vallite",
+    "Hoshidan",
+    "Nohrian"
    ],
    "occupation": [
     "Noble",
@@ -8926,7 +8972,8 @@
    "occupation": [
     "Soldier",
     "Leader",
-    "Noble"
+    "Noble",
+    "Royalty"
    ],
    "hair": [
     "Blond"
@@ -9514,7 +9561,8 @@
    ],
    "nationality": [
     "Inkopolis Plaza",
-    "Octo Canyon"
+    "Octo Canyon",
+    "Alterna"
    ],
    "occupation": [
     "Musician",
@@ -9522,7 +9570,8 @@
    ],
    "hair": [
     "Black",
-    "Pink"
+    "Pink",
+    "Blond"
    ],
    "franchise": "Splatoon",
    "developer": "Nintendo",
@@ -9543,7 +9592,9 @@
    ],
    "nationality": [
     "Inkopolis Plaza",
-    "Inkopolis Square"
+    "Inkopolis Square",
+    "Octo Canyon",
+    "Alterna"
    ],
    "occupation": [
     "Musician",
@@ -9551,7 +9602,8 @@
    ],
    "hair": [
     "Grey",
-    "Green"
+    "Green",
+    "Blond"
    ],
    "franchise": "Splatoon",
    "developer": "Nintendo",
@@ -9606,7 +9658,8 @@
    "occupation": null,
    "hair": [
     "Pink",
-    "Green"
+    "Green",
+    "Blond"
    ],
    "franchise": "Splatoon",
    "developer": "Nintendo",
@@ -9628,7 +9681,8 @@
    ],
    "nationality": [
     "Booyah Base",
-    "Inkopolis Galleria"
+    "Inkopolis Galleria",
+    "Splatsville"
    ],
    "occupation": null,
    "hair": [
@@ -9660,7 +9714,8 @@
    "occupation": null,
    "hair": [
     "Brown",
-    "Blue"
+    "Blue",
+    "White"
    ],
    "franchise": "Splatoon",
    "developer": "Nintendo",
@@ -9685,7 +9740,8 @@
    ],
    "nationality": [
     "Splatsville",
-    "Alterna"
+    "Alterna",
+    "Spirhalite Islands"
    ],
    "occupation": null,
    "hair": [
@@ -9712,7 +9768,8 @@
    ],
    "nationality": [
     "Splatsville",
-    "Alterna"
+    "Alterna",
+    "Spirhalite Islands"
    ],
    "occupation": null,
    "hair": [
@@ -9741,7 +9798,8 @@
    ],
    "nationality": [
     "Splatsville",
-    "Alterna"
+    "Alterna",
+    "Spirhalite Islands"
    ],
    "occupation": null,
    "hair": [
@@ -10808,6 +10866,8 @@
     "Kyzil Plateau",
     "Megapolis",
     "Endako",
+    "Polaris Galaxy",
+    "Fastoon",
     "Lost in the Galaxy"
    ],
    "occupation": [
@@ -10838,6 +10898,9 @@
     "Veldin",
     "Megapolis",
     "Endako",
+    "Polaris Galaxy",
+    "Great Clock",
+    "Quartu",
     "Lost in the Galaxy"
    ],
    "occupation": [
@@ -10875,6 +10938,7 @@
     "Kerwan",
     "Cerullean Sector",
     "Meridian City",
+    "Igliak",
     "Lost in the Galaxy"
    ],
    "occupation": [
@@ -10913,6 +10977,12 @@
     "Aquatos",
     "Leviathan",
     "Adrift asteroid",
+    "Tombli Outpost",
+    "Zanifar",
+    "Nefarious Space Station",
+    "Nefarious City",
+    "Corson V",
+    "Kerwan",
     "Lost in the Galaxy"
    ],
    "occupation": [
@@ -11041,6 +11111,9 @@
     "First Cragmite Empire",
     "Second Cragmite Empire",
     "Dimension A2-66",
+    "Reepor",
+    "Kreeli Comet",
+    "Fastoon",
     "Lost in the Galaxy"
    ],
    "occupation": [
@@ -12060,6 +12133,7 @@
     "Soldier",
     "Marksman",
     "Fighter",
+    "Lancer",
     "Shooter"
    ],
    "hair": [
@@ -12782,6 +12856,7 @@
     "Actor",
     "Scholar",
     "Treasure hunter",
+    "Journalist",
     "Celebrity"
    ],
    "hair": [
@@ -14652,7 +14727,8 @@
    ],
    "hair": [
     "White",
-    "Bald"
+    "Bald",
+    "Blond"
    ],
    "franchise": "Gears of War",
    "developer": "Epic Games",
@@ -15364,7 +15440,10 @@
    ],
    "nationality": [
     "The Pearl",
-    "Denerim"
+    "Denerim",
+    "The Hanged Man",
+    "Kirkwall",
+    "The Hall of Valor"
    ],
    "occupation": [
     "Pirate",
@@ -15391,7 +15470,8 @@
    ],
    "nationality": [
     "Korcari Wilds",
-    "Winter Palace"
+    "Winter Palace",
+    "Skyhold"
    ],
    "occupation": [
     "Mage",
@@ -15420,7 +15500,9 @@
    ],
    "nationality": [
     "Redcliffe Chantry",
-    "Hinterlands"
+    "Hinterlands",
+    "Haven",
+    "Skyhold"
    ],
    "occupation": [
     "Mage"
@@ -15446,7 +15528,13 @@
    "nationality": [
     "Ferelden",
     "Castle Redcliffe",
-    "The Hanged Man"
+    "The Hanged Man",
+    "Viscount's Keep",
+    "Redcliffe Castle",
+    "Hinterlands",
+    "Crestwood",
+    "Adamant Fortress",
+    "The Fade"
    ],
    "occupation": [
     "Fighter",
@@ -15475,7 +15563,8 @@
    ],
    "nationality": [
     "Kirkwall",
-    "Haven"
+    "Haven",
+    "Skyhold"
    ],
    "occupation": [
     "Fighter",
@@ -15553,7 +15642,9 @@
    ],
    "nationality": [
     "The Hanged Man",
-    "Kirkwall"
+    "Kirkwall",
+    "Haven",
+    "Skyhold"
    ],
    "occupation": [
     "Writer",
@@ -15605,7 +15696,8 @@
    ],
    "nationality": [
     "Val Royeaux",
-    "Haven"
+    "Haven",
+    "Skyhold"
    ],
    "occupation": [
     "Vigilante",
@@ -15637,7 +15729,10 @@
    "nationality": [
     "Ferelden",
     "Ostagar",
-    "Denerim"
+    "Denerim",
+    "Crestwood",
+    "Adamant Fortress",
+    "The Fade"
    ],
    "occupation": [
     "Revolutionary",
@@ -15667,7 +15762,8 @@
    ],
    "nationality": [
     "Storm Coast",
-    "Haven"
+    "Haven",
+    "Skyhold"
    ],
    "occupation": [
     "Fighter"
@@ -15715,7 +15811,9 @@
    ],
    "nationality": [
     "Vigil's Keep",
-    "Darktown"
+    "Darktown",
+    "Hawke Estate",
+    "Hightown"
    ],
    "occupation": [
     "Mage",
@@ -16259,6 +16357,7 @@
     "Shor's Stone"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -16290,6 +16389,7 @@
     "Shor's Stone"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -16535,7 +16635,8 @@
    ],
    "nationality": [
     "Vault 114",
-    "Diamond City"
+    "Diamond City",
+    "Valentine Detective Agency"
    ],
    "occupation": [
     "Detective"
@@ -16626,6 +16727,8 @@
    "nationality": [
     "United States",
     "Los Angeles",
+    "New Vegas",
+    "Highway Town",
     "Monde réel"
    ],
    "occupation": [
@@ -16850,7 +16953,8 @@
    ],
    "nationality": [
     "Concord",
-    "Museum of Freedom"
+    "Museum of Freedom",
+    "Sanctuary Hills"
    ],
    "occupation": [
     "Soldier"
@@ -16913,6 +17017,10 @@
    "nationality": [
     "Mojave Wasteland",
     "United States",
+    "Sierra Madre",
+    "Zion Canyon",
+    "Big MT",
+    "The Divide",
     "Monde réel"
    ],
    "occupation": [
@@ -16968,7 +17076,10 @@
    ],
    "nationality": [
     "Vault 29",
-    "The Hub"
+    "The Hub",
+    "Los",
+    "Gecko",
+    "Oasis"
    ],
    "occupation": [
     "Spy",
@@ -17758,6 +17869,12 @@
     "United States",
     "Portland",
     "Vice City",
+    "Florida",
+    "Ocean View Hotel",
+    "Vercetti Estate",
+    "Hyman Condo",
+    "El Swanko Casa",
+    "Skumole Shack",
     "Monde réel"
    ],
    "occupation": [
@@ -17831,6 +17948,12 @@
     "San Fierro",
     "San Andreas",
     "Liberty City",
+    "Red Light District",
+    "Portland",
+    "Belleville Park",
+    "Staunton Island",
+    "Wichita Gardens",
+    "Shoreside Vale",
     "Monde réel"
    ],
    "occupation": [
@@ -18176,6 +18299,8 @@
     "Las Venturas",
     "San Andreas",
     "Saint Mark's",
+    "Portland",
+    "Liberty City",
     "Monde réel"
    ],
    "occupation": [
@@ -18208,6 +18333,9 @@
     "Fern Ridge",
     "Red County",
     "San Andreas",
+    "Cedar Grove",
+    "Shoreside Vale",
+    "Liberty City",
     "Monde réel"
    ],
    "occupation": [
@@ -18302,6 +18430,7 @@
     "Hepburn Heights",
     "Portland",
     "Liberty City",
+    "Staunton Island",
     "Monde réel"
    ],
    "occupation": [
@@ -18366,6 +18495,7 @@
     "Criminal",
     "Sniper",
     "Bounty hunter",
+    "Driver",
     "Marksman",
     "Shooter",
     "Fighter"
@@ -18979,6 +19109,7 @@
    "occupation": [
     "Businessperson",
     "Farmer",
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -20137,6 +20268,7 @@
     "United States",
     "City 17",
     "Washington",
+    "Earth",
     "Monde réel"
    ],
    "occupation": [
@@ -20421,12 +20553,14 @@
     "Scientist",
     "Revolutionary",
     "Teacher",
+    "Leader",
     "Marksman",
     "Shooter"
    ],
    "hair": [
     "White",
-    "Brown"
+    "Brown",
+    "Bald"
    ],
    "franchise": "Half-Life",
    "developer": "Valve",
@@ -22482,7 +22616,8 @@
    "occupation": [
     "Vigilante",
     "Guard",
-    "Fighter"
+    "Fighter",
+    "Prisoner"
    ],
    "hair": [
     "Pink"
@@ -22731,10 +22866,13 @@
    ],
    "occupation": [
     "Vigilante",
-    "Waiter",
+    "Bartender",
     "Criminal",
+    "Miner",
     "Revolutionary",
-    "Fighter"
+    "Fighter",
+    "Waiter",
+    "Worker"
    ],
    "hair": [
     "N/A"
@@ -23506,7 +23644,9 @@
    "occupation": [
     "Revolutionary",
     "Leader",
-    "Mage"
+    "Mage",
+    "Royalty",
+    "Noble"
    ],
    "hair": null,
    "franchise": "Warcraft",
@@ -23628,6 +23768,7 @@
     "Mage",
     "Leader",
     "Royalty",
+    "Soldier",
     "Shooter",
     "Noble"
    ],
@@ -24061,7 +24202,9 @@
    ],
    "hair": [
     "Red",
-    "Brown"
+    "Brown",
+    "Black",
+    "Ginger"
    ],
    "franchise": "StarCraft",
    "developer": "Blizzard",
@@ -24094,7 +24237,11 @@
     "Soldier",
     "Revolutionary",
     "Athlete",
-    "Criminal"
+    "Criminal",
+    "Police officer",
+    "Archer",
+    "Leader",
+    "Shooter"
    ],
    "hair": [
     "Black"
@@ -24155,7 +24302,10 @@
    "occupation": [
     "Soldier",
     "Treasure hunter",
-    "Leader"
+    "Leader",
+    "Revolutionary",
+    "Royalty",
+    "Noble"
    ],
    "hair": [
     "Black",
@@ -24215,7 +24365,11 @@
    "occupation": [
     "Spy",
     "Revolutionary",
-    "Advisor"
+    "Advisor",
+    "Mercenary",
+    "Servant",
+    "Leader",
+    "Fighter"
    ],
    "hair": null,
    "franchise": "StarCraft",
@@ -24379,7 +24533,9 @@
    "occupation": [
     "Politician",
     "Advisor",
-    "Leader"
+    "Leader",
+    "Terrorist",
+    "Criminal"
    ],
    "hair": null,
    "franchise": "StarCraft",
@@ -27079,7 +27235,8 @@
    ],
    "nationality": [
     "Cursed Woods",
-    "Hunting Grounds"
+    "Hunting Grounds",
+    "Enhasa"
    ],
    "occupation": null,
    "hair": [
@@ -28065,7 +28222,8 @@
    ],
    "hair": [
     "Silver",
-    "Blond"
+    "Blond",
+    "Black"
    ],
    "franchise": "Castlevania",
    "developer": "Konami",
@@ -28126,6 +28284,7 @@
     "Noble",
     "Swordsman",
     "Marksman",
+    "Lancer",
     "Fighter",
     "Shooter"
    ],
@@ -29562,6 +29721,7 @@
     "Athlete",
     "Student",
     "Musician",
+    "Leader",
     "Artist"
    ],
    "hair": [
@@ -29695,7 +29855,8 @@
    "occupation": [
     "Mage",
     "Advisor",
-    "Waiter"
+    "Waiter",
+    "Leader"
    ],
    "hair": [
     "Black"
@@ -29760,7 +29921,10 @@
    "occupation": [
     "Artist",
     "Merchant",
-    "Guard"
+    "Guard",
+    "Actor",
+    "Writer",
+    "Celebrity"
    ],
    "hair": [
     "Brown"
@@ -30023,7 +30187,8 @@
    "occupation": [
     "Student",
     "Police officer",
-    "Criminal"
+    "Criminal",
+    "Detective"
    ],
    "hair": [
     "Brown"
@@ -30868,7 +31033,8 @@
     "Driver",
     "Vigilante",
     "Spy",
-    "Businessperson"
+    "Businessperson",
+    "Advisor"
    ],
    "hair": [
     "Black",
@@ -30903,6 +31069,7 @@
     "Vigilante",
     "Police officer",
     "Journalist",
+    "Bartender",
     "Waiter"
    ],
    "hair": [
@@ -30935,7 +31102,10 @@
    "occupation": [
     "Leader",
     "Soldier",
-    "Criminal"
+    "Criminal",
+    "Politician",
+    "Advisor",
+    "Pirate"
    ],
    "hair": [
     "Black"
@@ -31495,7 +31665,8 @@
     "Police officer",
     "Vigilante",
     "Teacher",
-    "Leader"
+    "Leader",
+    "Businessperson"
    ],
    "hair": [
     "Black",
@@ -32885,6 +33056,7 @@
     "Actor",
     "Artist",
     "Fighter",
+    "Musician",
     "Celebrity"
    ],
    "hair": [
@@ -35412,7 +35584,8 @@
    ],
    "nationality": [
     "Undead Parish",
-    "Anor Londo"
+    "Anor Londo",
+    "Lost Izalith"
    ],
    "occupation": [
     "Knight",
@@ -38295,6 +38468,7 @@
     "Soldier",
     "Sniper",
     "Swordsman",
+    "Marksman",
     "Shooter",
     "Fighter"
    ],
@@ -38333,6 +38507,7 @@
     "Soldier",
     "Sniper",
     "Swordsman",
+    "Marksman",
     "Shooter",
     "Fighter"
    ],
@@ -38502,7 +38677,9 @@
     "Spy",
     "Marksman",
     "Archer",
-    "Shooter"
+    "Swordsman",
+    "Shooter",
+    "Fighter"
    ],
    "hair": [
     "Brown",
@@ -38770,7 +38947,14 @@
    ],
    "nationality": [
     "Spiral Mountain",
-    "Gruntilda's Lair"
+    "Gruntilda's Lair",
+    "Cauldron Keep",
+    "Showdown Town",
+    "Nutty Acres",
+    "LOGBOX 720",
+    "Banjoland",
+    "Jiggoseum",
+    "Terrarium of Terror"
    ],
    "occupation": [
     "Mage"
@@ -41027,8 +41211,9 @@
     "Pelican Town"
    ],
    "occupation": [
-    "Worker",
-    "Retiree"
+    "Miner",
+    "Retiree",
+    "Worker"
    ],
    "hair": [
     "Grey"
@@ -41106,6 +41291,7 @@
    "occupation": [
     "Adventurer",
     "Writer",
+    "Guide",
     "Artist"
    ],
    "hair": null,
@@ -41598,6 +41784,8 @@
     "Night City",
     "American wilderness",
     "Heywood",
+    "NC",
+    "Charter Hill",
     "United States",
     "Monde réel"
    ],
@@ -41638,6 +41826,7 @@
     "Criminal",
     "Soldier",
     "Mercenary",
+    "Guard",
     "Fighter"
    ],
    "hair": null,
@@ -41667,6 +41856,10 @@
     "Night City",
     "Pittsburgh",
     "United States",
+    "Pennsylvania",
+    "Arizona",
+    "Laguna Bend",
+    "Badlands",
     "Monde réel"
    ],
    "occupation": [
@@ -41674,7 +41867,9 @@
    ],
    "hair": [
     "Green",
-    "Pink"
+    "Pink",
+    "Black",
+    "Brown"
    ],
    "franchise": "Cyberpunk 2077",
    "developer": "CD Projekt Red",
@@ -41771,6 +41966,7 @@
     "Night City",
     "Masbate",
     "Philippines",
+    "Villa Eurodyne",
     "Monde réel"
    ],
    "occupation": [
@@ -41907,7 +42103,8 @@
    "occupation": [
     "Waiter",
     "Scientist",
-    "Mechanic"
+    "Mechanic",
+    "Bartender"
    ],
    "hair": [
     "Black",
@@ -42178,7 +42375,8 @@
     "All-Mother Mountain",
     "The Embrace",
     "Sacred Lands",
-    "The Base"
+    "The Base",
+    "Forbidden West"
    ],
    "occupation": [
     "Archer",
@@ -42221,9 +42419,9 @@
     "Vigilante",
     "Assassin",
     "Royalty",
+    "Noble",
     "Criminal",
     "Fighter",
-    "Noble",
     "Leader"
    ],
    "hair": [
@@ -42845,7 +43043,8 @@
    ],
    "occupation": [
     "Scientist",
-    "Leader"
+    "Leader",
+    "Businessperson"
    ],
    "hair": [
     "Brown"
@@ -43143,6 +43342,7 @@
    ],
    "hair": [
     "Blue",
+    "Blond",
     "Brown"
    ],
    "franchise": "Life Is Strange",
@@ -43201,6 +43401,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Bartender",
     "Waiter",
     "Leader",
     "Musician",
@@ -44028,6 +44229,7 @@
     "United Kingdom",
     "The Burrow",
     "Hogwarts Castle",
+    "Ottery St Catchpole",
     "Monde réel"
    ],
    "occupation": [
@@ -44800,7 +45002,8 @@
    ],
    "hair": [
     "Brown",
-    "Blue"
+    "Blue",
+    "Red"
    ],
    "franchise": "Titanfall / Apex Legends",
    "developer": "Respawn Entertainment",
@@ -44832,7 +45035,9 @@
     "Mercenary",
     "Soldier",
     "Revolutionary",
-    "Fighter"
+    "Terrorist",
+    "Fighter",
+    "Criminal"
    ],
    "hair": [
     "Black"
@@ -45036,7 +45241,8 @@
     "Soldier",
     "Worker",
     "Adventurer",
-    "Politician"
+    "Politician",
+    "Hunter"
    ],
    "hair": [
     "Brown"
@@ -45220,6 +45426,7 @@
     "Fighter",
     "Actor",
     "Criminal",
+    "Guard",
     "Celebrity",
     "Artist"
    ],
@@ -45358,7 +45565,8 @@
     "Scientist",
     "Advisor",
     "Programmer",
-    "Terrorist"
+    "Terrorist",
+    "Merchant"
    ],
    "hair": [
     "Brown"
@@ -45433,6 +45641,7 @@
     "Ninja",
     "Cleric",
     "Soldier",
+    "Businessperson",
     "Criminal"
    ],
    "hair": [
@@ -45473,7 +45682,8 @@
     "Guard",
     "Assassin",
     "Prisoner",
-    "Mercenary"
+    "Mercenary",
+    "Revolutionary"
    ],
    "hair": [
     "Brown"
@@ -45509,6 +45719,7 @@
     "Businessperson",
     "Cook",
     "Merchant",
+    "Thief",
     "Fighter",
     "Artisan"
    ],
@@ -45761,6 +45972,7 @@
     "Mage",
     "Assassin",
     "Merchant",
+    "Businessperson",
     "Fighter"
    ],
    "hair": [
@@ -46379,7 +46591,8 @@
    ],
    "hair": [
     "Brown",
-    "Black"
+    "Black",
+    "Grey"
    ],
    "franchise": "Dead Space",
    "developer": "Visceral Games",
@@ -48308,7 +48521,9 @@
    "occupation": [
     "Noble",
     "Cleric",
-    "Leader"
+    "Leader",
+    "Archaeologist",
+    "Scientist"
    ],
    "hair": [
     "Black",
@@ -48763,7 +48978,8 @@
    ],
    "hair": [
     "Grey",
-    "Black"
+    "Black",
+    "Bald"
    ],
    "franchise": "Gears of War",
    "developer": "Epic Games",
@@ -48848,7 +49064,8 @@
    ],
    "hair": [
     "Black",
-    "Bald"
+    "Bald",
+    "Grey"
    ],
    "franchise": "Gears of War",
    "developer": "Epic Games",
@@ -49102,7 +49319,8 @@
    ],
    "hair": [
     "Blond",
-    "Black"
+    "Black",
+    "Bald"
    ],
    "franchise": "Far Cry",
    "developer": "Crytek",
@@ -49233,6 +49451,7 @@
     "Criminal",
     "Leader",
     "Pirate",
+    "Advisor",
     "Marksman",
     "Shooter"
    ],
@@ -49331,6 +49550,7 @@
     "Montana",
     "United States",
     "Rook Islands",
+    "Kyrat",
     "Monde réel"
    ],
    "occupation": [
@@ -49796,10 +50016,11 @@
     "Hell"
    ],
    "occupation": [
-    "Waiter",
+    "Bartender",
     "Worker",
     "Royalty",
     "Fighter",
+    "Waiter",
     "Noble",
     "Leader"
    ],
@@ -49861,7 +50082,8 @@
    ],
    "hair": [
     "Blond",
-    "Purple"
+    "Purple",
+    "Pink"
    ],
    "franchise": "Bayonetta",
    "developer": "PlatinumGames",
@@ -50027,11 +50249,13 @@
     "Leader",
     "Musician",
     "Merchant",
+    "Mechanic",
     "Artist"
    ],
    "hair": [
     "Red",
-    "Brown"
+    "Brown",
+    "Purple"
    ],
    "franchise": "Nier",
    "developer": "Cavia",
@@ -50057,11 +50281,13 @@
    "occupation": [
     "Leader",
     "Scholar",
-    "Merchant"
+    "Merchant",
+    "Mechanic"
    ],
    "hair": [
     "Red",
-    "Brown"
+    "Brown",
+    "Purple"
    ],
    "franchise": "Nier",
    "developer": "Cavia",
@@ -50362,7 +50588,10 @@
    ],
    "nationality": [
     "Sen's Fortress",
-    "Anor Londo"
+    "Anor Londo",
+    "Firelink Shrine",
+    "Blighttown",
+    "Lost Izalith"
    ],
    "occupation": [
     "Knight",
@@ -50919,7 +51148,20 @@
    ],
    "nationality": [
     "Spiral Mountain",
-    "Gruntilda's Lair"
+    "Gruntilda's Lair",
+    "Mumbo's Mountain",
+    "Bubblegloop Swamp",
+    "Freezeezy Peak",
+    "Click Clock Wood",
+    "Isle o' Hags",
+    "Mayahem Temple",
+    "Glitter Gulch Mine",
+    "Witchyworld",
+    "Jolly Roger's Lagoon",
+    "Terrydactyland",
+    "Grunty Industries",
+    "Hailfire Peaks",
+    "Cloud Cuckooland"
    ],
    "occupation": [
     "Mage"
@@ -50974,7 +51216,14 @@
    ],
    "nationality": [
     "Spiral Mountain",
-    "Gruntilda's Lair"
+    "Gruntilda's Lair",
+    "Isle o' Hags",
+    "Cauldron Keep",
+    "Showdown Town",
+    "Nutty Acres",
+    "LOGBOX 720",
+    "Banjoland",
+    "Terrarium of Terror"
    ],
    "occupation": null,
    "hair": null,
@@ -51048,7 +51297,14 @@
    ],
    "nationality": [
     "Spiral Mountain",
-    "Gruntilda's Lair"
+    "Gruntilda's Lair",
+    "Mumbo's Mountain",
+    "Treasure Trove Cove",
+    "Clanker's Cavern",
+    "Bubblegloop Swamp",
+    "Freezeezy Peak",
+    "Gobi's Valley",
+    "Isle o' Hags"
    ],
    "occupation": null,
    "hair": [
@@ -51077,7 +51333,19 @@
    ],
    "nationality": [
     "Isle o' Hags",
-    "Mayahem Temple"
+    "Mayahem Temple",
+    "Glitter Gulch Mine",
+    "Witchyworld",
+    "Jolly Roger's Lagoon",
+    "Terrydactyland",
+    "Grunty Industries",
+    "Hailfire Peaks",
+    "Cloud Cuckooland",
+    "N&B",
+    "Nutty Acres",
+    "LOGBOX 720",
+    "Terrarium of Terror",
+    "Spiral Mountain"
    ],
    "occupation": [
     "Mage"
@@ -52426,6 +52694,7 @@
     "United States",
     "Thebes",
     "Isle of Spires",
+    "Forbidden West",
     "Monde réel"
    ],
    "occupation": [
@@ -52878,7 +53147,9 @@
    ],
    "occupation": [
     "Student",
-    "Waiter"
+    "Waiter",
+    "Mechanic",
+    "None"
    ],
    "hair": [
     "Brown",
@@ -53068,6 +53339,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Bartender",
     "Waiter"
    ],
    "hair": [
@@ -54289,7 +54561,8 @@
    ],
    "nationality": [
     "Ferry Station",
-    "Harran University"
+    "Harran University",
+    "The Tower"
    ],
    "occupation": [
     "Survivor"
@@ -54446,6 +54719,8 @@
     "Russia",
     "The Bazaar",
     "Trinity",
+    "Old Villedor",
+    "Villedor",
     "Monde réel"
    ],
    "occupation": [
@@ -55313,7 +55588,10 @@
    ],
    "nationality": [
     "Fort Joy",
-    "Temple of the Seven"
+    "Temple of the Seven",
+    "The Arena of the One",
+    "The Lady Vengeance",
+    "Merryweather"
    ],
    "occupation": [
     "Cleric",
@@ -55360,7 +55638,10 @@
    ],
    "nationality": [
     "Fort Joy",
-    "Temple of Tir-Cendelius"
+    "Temple of Tir-Cendelius",
+    "Temple of the Seven",
+    "The Arena of the One",
+    "The Lady Vengeance"
    ],
    "occupation": [
     "Leader"
@@ -55385,7 +55666,9 @@
    ],
    "nationality": [
     "Temple of the Seven",
-    "The Arena of the One"
+    "The Arena of the One",
+    "The Lady Vengeance",
+    "Merryweather"
    ],
    "occupation": [
     "Scholar"
@@ -55432,7 +55715,9 @@
    ],
    "nationality": [
     "Kemm's Vault",
-    "Black Ring encampment"
+    "Black Ring encampment",
+    "Hollow Marshes",
+    "Merryweather"
    ],
    "occupation": [
     "Spy"
@@ -55482,7 +55767,9 @@
    ],
    "nationality": [
     "Temple of the Seven",
-    "The Arena of the One"
+    "The Arena of the One",
+    "The Lady Vengeance",
+    "Merryweather"
    ],
    "occupation": [
     "Noble",
@@ -56736,7 +57023,8 @@
    "occupation": [
     "Student",
     "Doctor",
-    "Leader"
+    "Leader",
+    "Criminal"
    ],
    "hair": [
     "Brown"
@@ -59075,6 +59363,7 @@
    "nationality": [
     "United States",
     "United Cities of America",
+    "UCA",
     "Monde réel"
    ],
    "occupation": [
@@ -59198,7 +59487,10 @@
    ],
    "nationality": [
     "Capital Knot City",
-    "United Cities of America"
+    "United Cities of America",
+    "UCA",
+    "Mexico",
+    "Monde réel"
    ],
    "occupation": [
     "Doctor"
@@ -61332,7 +61624,8 @@
    ],
    "occupation": [
     "Survivor",
-    "Guard"
+    "Guard",
+    "Leader"
    ],
    "hair": [
     "Black"
@@ -61891,6 +62184,8 @@
    "nationality": [
     "Wasteland",
     "Las Vegas",
+    "United States",
+    "Little Vegas",
     "Monde réel"
    ],
    "occupation": [
@@ -64006,6 +64301,7 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": [
@@ -65534,8 +65830,9 @@
     "Monde réel"
    ],
    "occupation": [
-    "Waiter",
-    "Farmer"
+    "Bartender",
+    "Farmer",
+    "Waiter"
    ],
    "hair": [
     "Blond"
@@ -65637,7 +65934,8 @@
    ],
    "hair": [
     "Black",
-    "Red"
+    "Red",
+    "Silver"
    ],
    "franchise": "Lost Records: Bloom & Rage",
    "developer": "Don't Nod Montréal",
@@ -65665,6 +65963,7 @@
    ],
    "occupation": [
     "Merchant",
+    "Bartender",
     "Waiter"
    ],
    "hair": [
@@ -65702,7 +66001,8 @@
    ],
    "hair": [
     "Brown",
-    "Green"
+    "Green",
+    "Grey"
    ],
    "franchise": "Lost Records: Bloom & Rage",
    "developer": "Don't Nod Montréal",
@@ -65760,6 +66060,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -67178,7 +67479,9 @@
     "Earth",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Scientist"
+   ],
    "hair": [
     "Grey"
    ],
@@ -68836,6 +69139,7 @@
    ],
    "occupation": [
     "Leader",
+    "Miner",
     "Worker"
    ],
    "hair": [

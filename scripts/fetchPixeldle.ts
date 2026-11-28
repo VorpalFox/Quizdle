@@ -642,15 +642,12 @@ const withTextHair = (entry: Entry): Entry => textHairs.has(entry.id) ? { ...ent
 
 // L'occupation que l'infobox ne donne pas : tirée de l'introduction de la page (« X is a Vietnam veteran »), à relire.
 // Pas celles corrigées à la main.
-const MAX_INTRO_OCCUPATIONS = 2
 const introsById = new Map([
   ...[...enriched.pageTexts].map(([id, text]) => [id, introText(text)] as const),
   ...fromWikis.flatMap(({ franchise, chosen }) => chosen.map(({ name, games }) => [wikiId(franchise, name), games.intro?.[0] ?? ''] as const)),
 ])
 const occupationExcerpts: string[] = []
 const entityRoles: string[] = []
-// Les armes ajoutées à l'occupation, au plus
-const MAX_WEAPONS = 2
 const ENTITY_SPECIES = new Set(['Deity', 'Demon', 'Angel'])
 // L'intro de la page du 1er wiki s'ajoute quand son infobox n'a pas d'occupation, même si Wikidata ou un autre wiki en
 // donnent une (« former corporate lawyer » : Avocat, en plus de Mercenaire). Celle de Wikipédia et le titre du nom
@@ -661,7 +658,7 @@ const withIntroOccupation = (entry: Entry): Entry => {
   const known = (entry.attributes.occupation as string[] | null) ?? []
   const fromIntro = (intro: string) => {
     const roles = introRoles(intro)
-    return { roles, occupation: [...new Set(roles.map(translateOccupation).filter((name): name is string => Boolean(name)))].slice(0, MAX_INTRO_OCCUPATIONS) }
+    return { roles, occupation: [...new Set(roles.map(translateOccupation).filter((name): name is string => Boolean(name)))] }
   }
   let { roles, occupation } = entry.attributes[FIRST_WIKI_OCCUPATION] === true ? { roles: [], occupation: [] as string[] } : fromIntro(introsById.get(entry.id) ?? '')
   let source = ''
@@ -696,7 +693,7 @@ const finished = manualApplied.entries.map(entry => {
   const { weapon, [NAME_TITLE]: _title, [INTERNAL_SPECIES]: internal, [FIRST_WIKI_OCCUPATION]: _first, ...attributes } = entry.attributes
   const species = expandSpecies([entry.attributes.species ?? []].flat().concat((internal as string[] | undefined) ?? []))
   // Les armes s'ajoutent à l'occupation (Soldat + Tireur)
-  const known = mergeOccupations([...(attributes.occupation as string[] | null) ?? [], ...((weapon as string[] | undefined) ?? []).slice(0, MAX_WEAPONS)]) ?? null
+  const known = mergeOccupations([...(attributes.occupation as string[] | null) ?? [], ...(weapon as string[] | undefined) ?? []]) ?? null
   const found = known ?? functionRole(entry) ?? entityRole(entry, species)
   const occupation = mergeOccupations([...found ?? [], ...doctorRole(entry) ?? []]) ?? null
   return { ...entry, attributes: { ...attributes, species, occupation: occupationOrChoice(occupation, species), hair: hairOrNone(attributes.hair, species) as string[] | null } }

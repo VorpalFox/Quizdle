@@ -652,7 +652,7 @@ const OCCUPATION_RULES: [RegExp, string | null][] = [
   [/herboriste|agriculteur|vacher|jardinier|vigneron|plantation|cow-boy|pêcheur/, 'Farmer'],
   [/femme au foyer|domestique|femme de ménage|valet|nourrice|gardien d'enfants|majordome/, 'Servant'],
   [/chauffeur|conducteur|coursier|livreur|charretier/, 'Driver'],
-  [/charpentier|forgeron|ouvrier|mineur|usineur|tapissier|modéliste|homme à tout faire|technicien de surface|janitor|travailleur|cireur/, 'Worker'],
+  [/charpentier|forgeron|ouvrier|usineur|tapissier|modéliste|homme à tout faire|technicien de surface|janitor|travailleur|cireur/, 'Worker'],
   [/salarié|employé|secrétaire|commis|bibliothécaire/, 'Employee'],
   [/guide/, 'Guide'],
   [/prostitué/, 'Prostitute'],
@@ -682,7 +682,9 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/gym leader|elite four|frontier brain|pokémon champion|pokemon champion|pokémon performer|trainer/, 'Trainer'],
   [/advisor|adviser|vizier to/, 'Advisor'],
   [/servant of/, 'Servant'],
-  [/waiter|waitress|hostess|bartender/, 'Waiter'],
+  [/\bmineur/, 'Miner'],
+  [/bartender|barman/, 'Bartender'],
+  [/waiter|waitress|hostess/, 'Waiter'],
   [/stage show|\bactor\b/, 'Actor'],
   [/con-?artist|gunrunner/, 'Criminal'],
   [/freedom fighter/, 'Revolutionary'],
@@ -733,7 +735,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   // Magie, religion
   [/jedi/, 'Jedi'],
   [/archmage|\bmage\b|wizard|witch|sorcer|warlock|necromancer|druid|shaman|summoner|abjurer|transmuter|diviner|enchant|conjur|alchemist|auror|medium|magician/, 'Mage'],
-  [/priest|cleric|\bmonks?\b|\bnun\b|clergy|bishop|archbishop|preacher|religious|cult leader|shrine|tekken grand high/, 'Cleric'],
+  [/priest|cleric|sacristan|sexton|\bmonks?\b|\bnun\b|clergy|bishop|archbishop|preacher|religious|cult leader|shrine|tekken grand high/, 'Cleric'],
   // Pouvoir
   // Au pluriel aussi : « the last of the Slayer Kings » (Ungrim Ironfist, Warhammer)
   [/\bkings?\b|\bqueens?\b|emperor|empress|monarch|sultan|pharaoh|exalt|head of state|tyrant|dictator|maharajah/, 'Royalty'],
@@ -747,7 +749,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/advisor|adviser|tactician|second-in-command|consultant|assistant|protégé|associate/, 'Advisor'],
   // Sciences
   [/archaeologist|anthropologist/, 'Archaeologist'],
-  [/scientist|researcher|engineer|inventor|chemist|physicist|geneticist|biologist|cryogenicist|brain data|research/, 'Scientist'],
+  [/scientist|researcher|engineer|inventor|chemist|physicist|geneticist|biologist|geologist|cryogenicist|brain data|research/, 'Scientist'],
   [/scholar|historian|philosopher|librarian|archivist|translator/, 'Scholar'],
   // L'Inquisiteur de Warhammer enquête (Gregor Eisenhorn)
   [/detective|investigator|inspector|inquisitor/, 'Detective'],
@@ -770,12 +772,16 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   // Pas « Adeptus Mechanicus » (Warhammer)
   [/\bmechanics?\b/, 'Mechanic'],
   [/^chef$|\bcook\b|baker|brewer|restaura|yakitori|confection/, 'Cook'],
-  [/bartender|barmaid|waiter|waitress|dishwasher/, 'Waiter'],
+  // Le barman à part, Serveur en plus (occupationFamilies.ts) ; le patron du bar aussi (Gabriele Mirai, Saturnalia)
+  [/bartender|barmaid|barman|bar owner|bar keeper|barkeep/, 'Bartender'],
+  [/waiter|waitress|dishwasher/, 'Waiter'],
   [/merchant|vendor|shopkeeper|trader|seller|store|shop|florist|haberdasher|milliner/, 'Merchant'],
   [/farmer|farmhand|rancher|ranch hand|gardener|fisherman|cowboy|herbalist/, 'Farmer'],
   [/\bmaid\b|butler|servant|housekeeper|house-elf|valet|nanny|house cleaning|cleaner|caretaker/, 'Servant'],
   [/driver|chauffeur|courier|delivery|conductor|mover/, 'Driver'],
-  [/miner|blacksmith|carpenter|craftsman|artisan|builder|construction|handyman|laborer|labourer|worker|odd job|janitor|part-time/, 'Worker'],
+  // Le mineur à part, Ouvrier en plus (occupationFamilies.ts)
+  [/\bminers?\b|\bmining\b/, 'Miner'],
+  [/blacksmith|carpenter|craftsman|artisan|builder|construction|handyman|laborer|labourer|worker|odd job|janitor|part-time/, 'Worker'],
   [/clerk|secretary|employee|office worker|receptionist/, 'Employee'],
   [/guide/, 'Guide'],
   [/prostitute|courtesan|escort/, 'Prostitute'],
@@ -800,7 +806,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
 const OCCUPATIONS: Record<string, string | null> = {
   // Artisans
   'weaponsmith': 'Worker', 'armorer': 'Worker', 'bronzecaster': 'Worker', 'glassblower': 'Worker', 'cobbler': 'Worker',
-  'forger': 'Worker', 'logger': 'Worker', 'mining expert': 'Worker', 'foreman of gecko': 'Worker', 'custodian': 'Worker',
+  'forger': 'Worker', 'logger': 'Worker', 'foreman of gecko': 'Worker', 'custodian': 'Worker',
   'maintenance android': 'Mechanic',
   // Death Stranding : les porteurs livrent
   'porter': 'Courier', 'porter in training': 'Courier',
