@@ -13,4 +13,3 @@ Sur tout le quiz : sexe 1 %, espèce 7 %, âge 40 %, taille 55 %, occupation 13 
 | [ ] | Vivy -Fluorite Eye's Song- | 20 | **43 %** | 20 % | 15 % | 100 % | 65 % | 30 % | 25 % |
 | [ ] | Devilman Crybaby | 20 | **41 %** | 0 % | 0 % | 95 % | 95 % | 25 % | 30 % |
 | [ ] | Tsubasa RESERVoir CHRoNiCLE | 20 | **41 %** | 0 % | 55 % | 15 % | 95 % | 35 % | 45 % |
-| [ ] | Dororo | 20 | **40 %** | 0 % | 0 % | 90 % | 95 % | 35 % | 20 % |

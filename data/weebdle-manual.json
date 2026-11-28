@@ -1,5 +1,17 @@
 {
  "exclude": [
+  "138526",
+  "139935",
+  "135271",
+  "135272",
+  "135956",
+  "136576",
+  "139480",
+  "136993",
+  "138647",
+  "135270",
+  "136992",
+  "135269",
   "76624",
   "283899",
   "297467",
@@ -104,6 +116,15 @@
   "255296"
  ],
  "edit": {
+  "24843": {
+   "_nom": "Biwamaru"
+  },
+  "133824": {
+   "_nom": "Bandai"
+  },
+  "135646": {
+   "_nom": "Ohagi"
+  },
   "80": {
    "_nom": "Light Yagami",
    "occupation": {
@@ -901,7 +922,8 @@
   "Saga of Tanya the Evil": 16,
   "The Daily Life of the Immortal King": 17,
   "Mieruko-chan": 14,
-  "Ranking of Kings": 15
+  "Ranking of Kings": 15,
+  "Dororo": 14
  },
  "fandom": {
   "3797": "Chiba Atsuko#Alter Ego: Paprika",

@@ -630,8 +630,6 @@ const mergedLists = (a: string[] | null, b: string[] | null) => a || b ? [...new
 
 // --- L'introduction ---
 
-const MAX_INTRO_OCCUPATIONS = 2
-
 // Sans occupation dans l'infobox : ce que dit l'introduction de la page (« Tatsumi is a young swordsman » → Épéiste),
 // comme au Pixeldle. Chaque rôle est traduit tout de suite, en retirant les adjectifs de tête s'il le faut (« young
 // swordsman » → « swordsman ») : un rôle intraduisible est laissé de côté, pas gardé en anglais. Moins sûr que
@@ -683,7 +681,7 @@ function roleOccupations(roles: string[]): { roles: string[], occupation: string
     }
     return []
   })
-  return { roles, occupation: [...new Set(occupation)].slice(0, MAX_INTRO_OCCUPATIONS) }
+  return { roles, occupation: [...new Set(occupation)] }
 }
 
 // Les espèces dites par l'introduction, quand l'infobox n'en a pas : « Aqua is a goddess who… » → goddess, « a young

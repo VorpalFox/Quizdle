@@ -8,7 +8,7 @@ export const OCCUPATION_FAMILIES: Record<string, readonly string[]> = {
   // Combat
   'Swordsman': ['Fighter'], 'Samurai': ['Fighter'], 'Ninja': ['Fighter'], 'Knight': ['Fighter'], 'Archer': ['Shooter'],
   'Marksman': ['Shooter'], 'Sniper': ['Shooter'], 'Lancer': ['Fighter'], 'Mercenary': ['Fighter'], 'Martial artist': ['Fighter'],
-  'Wrestler': ['Fighter', 'Athlete'], 'Bounty hunter': ['Fighter'], 'Nanny': ['Servant'], 'Bartender': ['Waiter'],
+  'Wrestler': ['Fighter', 'Athlete'], 'Bounty hunter': ['Fighter'], 'Nanny': ['Servant'], 'Bartender': ['Waiter'], 'Miner': ['Worker'],
   // Soldat à part : un militaire n'est pas forcément un combattant, l'indice n'est pas le même (validé avec FX)
   'Officer': ['Soldier'], 'Survey Corps': ['Soldier'], 'Scout': ['Soldier'],
   'Demon Slayer': ['Monster hunter', 'Fighter'], 'Demon hunter': ['Monster hunter', 'Fighter'],
