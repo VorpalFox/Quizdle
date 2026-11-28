@@ -4486,6 +4486,7 @@
     "Adventurer",
     "Swordsman",
     "Archer",
+    "Mage",
     "Fighter",
     "Shooter"
    ],
@@ -5273,6 +5274,7 @@
     "Assassin",
     "Leader",
     "Archer",
+    "Lancer",
     "Fighter",
     "Criminal",
     "Shooter"

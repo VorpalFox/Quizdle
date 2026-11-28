@@ -3574,6 +3574,7 @@
     "Mage",
     "Assassin",
     "Swordsman",
+    "Lancer",
     "Criminal"
    ],
    "hair": [
@@ -12132,6 +12133,7 @@
     "Soldier",
     "Marksman",
     "Fighter",
+    "Lancer",
     "Shooter"
    ],
    "hair": [
@@ -28281,6 +28283,7 @@
     "Noble",
     "Swordsman",
     "Marksman",
+    "Lancer",
     "Fighter",
     "Shooter"
    ],
@@ -38464,6 +38467,7 @@
     "Soldier",
     "Sniper",
     "Swordsman",
+    "Marksman",
     "Shooter",
     "Fighter"
    ],
@@ -38502,6 +38506,7 @@
     "Soldier",
     "Sniper",
     "Swordsman",
+    "Marksman",
     "Shooter",
     "Fighter"
    ],
@@ -38671,7 +38676,9 @@
     "Spy",
     "Marksman",
     "Archer",
-    "Shooter"
+    "Swordsman",
+    "Shooter",
+    "Fighter"
    ],
    "hair": [
     "Brown",
