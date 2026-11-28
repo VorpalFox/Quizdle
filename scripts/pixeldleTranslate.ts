@@ -733,7 +733,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   // Magie, religion
   [/jedi/, 'Jedi'],
   [/archmage|\bmage\b|wizard|witch|sorcer|warlock|necromancer|druid|shaman|summoner|abjurer|transmuter|diviner|enchant|conjur|alchemist|auror|medium|magician/, 'Mage'],
-  [/priest|cleric|\bmonks?\b|\bnun\b|clergy|bishop|archbishop|preacher|religious|cult leader|shrine|tekken grand high/, 'Cleric'],
+  [/priest|cleric|sacristan|sexton|\bmonks?\b|\bnun\b|clergy|bishop|archbishop|preacher|religious|cult leader|shrine|tekken grand high/, 'Cleric'],
   // Pouvoir
   // Au pluriel aussi : « the last of the Slayer Kings » (Ungrim Ironfist, Warhammer)
   [/\bkings?\b|\bqueens?\b|emperor|empress|monarch|sultan|pharaoh|exalt|head of state|tyrant|dictator|maharajah/, 'Royalty'],
@@ -747,7 +747,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/advisor|adviser|tactician|second-in-command|consultant|assistant|protégé|associate/, 'Advisor'],
   // Sciences
   [/archaeologist|anthropologist/, 'Archaeologist'],
-  [/scientist|researcher|engineer|inventor|chemist|physicist|geneticist|biologist|cryogenicist|brain data|research/, 'Scientist'],
+  [/scientist|researcher|engineer|inventor|chemist|physicist|geneticist|biologist|geologist|cryogenicist|brain data|research/, 'Scientist'],
   [/scholar|historian|philosopher|librarian|archivist|translator/, 'Scholar'],
   // L'Inquisiteur de Warhammer enquête (Gregor Eisenhorn)
   [/detective|investigator|inspector|inquisitor/, 'Detective'],
