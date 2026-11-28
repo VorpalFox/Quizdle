@@ -93,8 +93,8 @@
    ],
    "occupation": [
     "Royalty",
-    "Leader",
-    "Noble"
+    "Noble",
+    "Leader"
    ],
    "hair": [
     "Red"
@@ -4416,8 +4416,9 @@
    ],
    "occupation": [
     "Student",
-    "Criminal",
-    "Thief"
+    "Thief",
+    "Soldier",
+    "Criminal"
    ],
    "hair": [
     "Brown"
@@ -5347,6 +5348,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -8407,8 +8409,8 @@
     "Altea"
    ],
    "occupation": [
-    "Noble",
     "Royalty",
+    "Noble",
     "Leader"
    ],
    "hair": [
@@ -8498,9 +8500,11 @@
     "Ylisse"
    ],
    "occupation": [
-    "Noble",
+    "Royalty",
     "Soldier",
-    "Fighter"
+    "Fighter",
+    "Noble",
+    "Leader"
    ],
    "hair": [
     "Blue"
@@ -8528,9 +8532,9 @@
    ],
    "occupation": [
     "Swordsman",
-    "Noble",
-    "Fighter",
     "Royalty",
+    "Fighter",
+    "Noble",
     "Leader"
    ],
    "hair": [
@@ -8571,8 +8575,8 @@
     "Student",
     "Revolutionary",
     "Soldier",
-    "Leader",
-    "Noble"
+    "Noble",
+    "Leader"
    ],
    "hair": [
     "White"
@@ -8658,8 +8662,8 @@
     "Hoshido"
    ],
    "occupation": [
-    "Noble",
     "Royalty",
+    "Noble",
     "Leader"
    ],
    "hair": null,
@@ -8694,8 +8698,8 @@
    "occupation": [
     "Royalty",
     "Soldier",
-    "Leader",
-    "Noble"
+    "Noble",
+    "Leader"
    ],
    "hair": [
     "Brown"
@@ -8794,9 +8798,9 @@
     "Adrestian Empire"
    ],
    "occupation": [
-    "Noble",
-    "Soldier",
     "Royalty",
+    "Soldier",
+    "Noble",
     "Leader"
    ],
    "hair": [
@@ -8887,8 +8891,8 @@
     "Talys"
    ],
    "occupation": [
-    "Noble",
     "Royalty",
+    "Noble",
     "Leader"
    ],
    "hair": [
@@ -8925,8 +8929,9 @@
    ],
    "occupation": [
     "Soldier",
-    "Leader",
-    "Noble"
+    "Royalty",
+    "Noble",
+    "Leader"
    ],
    "hair": [
     "Blond"
@@ -16259,6 +16264,7 @@
     "Shor's Stone"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -16290,6 +16296,7 @@
     "Shor's Stone"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -16702,8 +16709,8 @@
    "occupation": [
     "Leader",
     "Scientist",
-    "Businessperson",
     "Royalty",
+    "Businessperson",
     "Noble"
    ],
    "hair": null,
@@ -18979,6 +18986,7 @@
    "occupation": [
     "Businessperson",
     "Farmer",
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -22731,10 +22739,11 @@
    ],
    "occupation": [
     "Vigilante",
-    "Waiter",
+    "Bartender",
     "Criminal",
     "Revolutionary",
-    "Fighter"
+    "Fighter",
+    "Waiter"
    ],
    "hair": [
     "N/A"
@@ -23506,7 +23515,9 @@
    "occupation": [
     "Revolutionary",
     "Leader",
-    "Mage"
+    "Mage",
+    "Royalty",
+    "Noble"
    ],
    "hair": null,
    "franchise": "Warcraft",
@@ -24155,6 +24166,8 @@
    "occupation": [
     "Soldier",
     "Treasure hunter",
+    "Royalty",
+    "Noble",
     "Leader"
    ],
    "hair": [
@@ -29760,7 +29773,9 @@
    "occupation": [
     "Artist",
     "Merchant",
-    "Guard"
+    "Guard",
+    "Actor",
+    "Celebrity"
    ],
    "hair": [
     "Brown"
@@ -30416,8 +30431,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Scientist",
-    "Archaeologist"
+    "Archaeologist",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -30903,6 +30918,7 @@
     "Vigilante",
     "Police officer",
     "Journalist",
+    "Bartender",
     "Waiter"
    ],
    "hair": [
@@ -30935,6 +30951,7 @@
    "occupation": [
     "Leader",
     "Soldier",
+    "Pirate",
     "Criminal"
    ],
    "hair": [
@@ -32885,6 +32902,7 @@
     "Actor",
     "Artist",
     "Fighter",
+    "Musician",
     "Celebrity"
    ],
    "hair": [
@@ -41027,8 +41045,9 @@
     "Pelican Town"
    ],
    "occupation": [
-    "Worker",
-    "Retiree"
+    "Miner",
+    "Retiree",
+    "Worker"
    ],
    "hair": [
     "Grey"
@@ -41907,7 +41926,8 @@
    "occupation": [
     "Waiter",
     "Scientist",
-    "Mechanic"
+    "Mechanic",
+    "Bartender"
    ],
    "hair": [
     "Black",
@@ -42256,10 +42276,10 @@
    ],
    "occupation": [
     "Assassin",
-    "Noble",
     "Royalty",
     "Criminal",
     "Fighter",
+    "Noble",
     "Leader"
    ],
    "hair": null,
@@ -43201,9 +43221,10 @@
     "Monde réel"
    ],
    "occupation": [
-    "Waiter",
+    "Bartender",
     "Leader",
     "Musician",
+    "Waiter",
     "Artist"
    ],
    "hair": [
@@ -44736,8 +44757,8 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
-    "Fighter",
-    "Mercenary"
+    "Mercenary",
+    "Fighter"
    ],
    "hair": [
     "Brown",
@@ -45508,6 +45529,7 @@
     "Bounty hunter",
     "Businessperson",
     "Cook",
+    "Thief",
     "Merchant",
     "Fighter",
     "Artisan"
@@ -47451,9 +47473,9 @@
    ],
    "nationality": null,
    "occupation": [
-    "Noble",
     "Royalty",
     "Swordsman",
+    "Noble",
     "Leader",
     "Fighter"
    ],
@@ -49058,10 +49080,10 @@
     "Kyrat"
    ],
    "occupation": [
-    "Leader",
     "Royalty",
     "Archer",
     "Noble",
+    "Leader",
     "Shooter"
    ],
    "hair": [
@@ -49095,9 +49117,9 @@
    ],
    "occupation": [
     "Royalty",
-    "Leader",
     "Marksman",
     "Noble",
+    "Leader",
     "Shooter"
    ],
    "hair": [
@@ -49230,10 +49252,11 @@
     "Rook Islands"
    ],
    "occupation": [
-    "Criminal",
-    "Leader",
     "Pirate",
+    "Leader",
+    "Advisor",
     "Marksman",
+    "Criminal",
     "Shooter"
    ],
    "hair": [
@@ -49796,10 +49819,11 @@
     "Hell"
    ],
    "occupation": [
-    "Waiter",
+    "Bartender",
     "Worker",
     "Royalty",
     "Fighter",
+    "Waiter",
     "Noble",
     "Leader"
    ],
@@ -53068,6 +53092,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Bartender",
     "Waiter"
    ],
    "hair": [
@@ -64006,6 +64031,7 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": [
@@ -65534,8 +65560,9 @@
     "Monde réel"
    ],
    "occupation": [
-    "Waiter",
-    "Farmer"
+    "Bartender",
+    "Farmer",
+    "Waiter"
    ],
    "hair": [
     "Blond"
@@ -65665,6 +65692,7 @@
    ],
    "occupation": [
     "Merchant",
+    "Bartender",
     "Waiter"
    ],
    "hair": [
@@ -65760,6 +65788,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Miner",
     "Worker"
    ],
    "hair": null,
@@ -67178,7 +67207,9 @@
     "Earth",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Scientist"
+   ],
    "hair": [
     "Grey"
    ],
@@ -67358,10 +67389,10 @@
    ],
    "nationality": null,
    "occupation": [
-    "Leader",
     "Royalty",
     "Scientist",
-    "Noble"
+    "Noble",
+    "Leader"
    ],
    "hair": [
     "Blond"
@@ -68836,6 +68867,7 @@
    ],
    "occupation": [
     "Leader",
+    "Miner",
     "Worker"
    ],
    "hair": [
