@@ -55,7 +55,7 @@ describe('wikiGender / wikiHair', () => {
     expect(wikiGender('Inconnu')).toBeNull()
     expect(wikiHair('Noir')).toEqual(['Black'])
     expect(wikiHair('Châtain et blanc')).toEqual(['Brown', 'White'])
-    expect(wikiHair('White, with light blue tips and green streaks')).toEqual(['White', 'Blue'])
+    expect(wikiHair('White, with light blue tips and green streaks')).toEqual(['White', 'Blue', 'Green'])
   })
 })
 

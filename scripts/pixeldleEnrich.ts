@@ -14,25 +14,6 @@ import { cleanValue, wikiGender, wikiHair } from './wikipedia.js'
 import { addUnknowns, isUnknownValue, UNKNOWN_KEYS } from './unknownValues.js'
 import { internalNameSpecies, translateGender, translateOccupation, translatePlace, translateSpecies, weaponOccupations } from './pixeldleTranslate.js'
 import type { FranchiseWikis, Wiki } from './pixeldleWikis.js'
-import { OCCUPATION_FAMILIES } from './occupationFamilies.js'
-
-// Les métiers de l'infobox, au plus tant : la famille d'un métier déjà pris ne prend pas de place (remise à la fin par
-// mergeOccupations), et un métier précis remplace sa famille déjà prise. « Bartender/waitress » ne prend qu'une place,
-// Musician garde la sienne (Alex Chen, Life Is Strange).
-function firstOccupations(names: readonly string[], max: number): string[] {
-  const kept: string[] = []
-  for (const name of names) {
-    if (kept.some(taken => OCCUPATION_FAMILIES[taken]?.includes(name)))
-      continue
-    const family = kept.findIndex(taken => OCCUPATION_FAMILIES[name]?.includes(taken))
-    if (family >= 0)
-      kept[family] = name
-    else if (kept.length < max)
-      kept.push(name)
-  }
-  return kept
-}
-
 const USER_AGENT = 'quizdle-data/1.0'
 const TITLES_PER_REQUEST = 50
 const DELAY_MS = 500
@@ -40,8 +21,6 @@ const MAX_ATTEMPTS = 5
 // On ne garde que le début de la page : l'infobox est en haut
 const MAX_CACHED_LENGTH = 15_000
 const MAX_TITLES = 6
-// Les lieux d'un personnage : ville, région, pays, monde
-const MAX_PLACES = 4
 
 // Les noms des champs, en minuscules et sans « _ ». Dans l'ordre : le 1er présent gagne.
 const FIELDS = {
@@ -87,7 +66,6 @@ export const FIRST_WIKI_OCCUPATION = 'firstWikiOccupation'
 const NOBLE_TITLE = /^(lord|lady|prince|princess|king|queen|duke|duchess|count|countess|baron|baroness|marquis|marquess|emperor|empress)\s+\S/i
 const PREDATOR = 'Predator'
 const HOSTILE = /^(?:hostile|aggressive|predatory)/i
-const MAX_LOCATIONS = 2
 // Ce qui date une naissance, pas un lieu : « circa », « 19th Century », « October 25 », une année. Et la naissance d'une
 // machine (GLaDOS : « 1986: development start », « May 200-: activation »)
 const NOT_BIRTHPLACE = /\d|\b(?:circa|c\.|centur(?:y|ies)|before|after|between|early|late|mid|unknown|development|start|activat\w*|creat\w*|construct\w*|built|january|february|march|april|may|june|july|august|september|october|november|december)\b/i
@@ -311,7 +289,7 @@ export function morePlaces(current: AttributeValue | undefined, found: string[])
   const known = isEmpty(current) ? [] : Array.isArray(current) ? current as string[] : [String(current)]
   const keys = new Set(known.map(normalize))
   const added = found.filter(place => !keys.has(normalize(place)))
-  return added.length > 0 ? [['nationality', [...known, ...added].slice(0, MAX_PLACES)]] : []
+  return added.length > 0 ? [['nationality', [...known, ...added]]] : []
 }
 
 const wikiLabel = (wiki: Wiki) => wiki.api.includes('.fandom.com') ? wiki.id : new URL(wiki.api).host
@@ -378,7 +356,7 @@ export function infoboxValues(fields: Record<string, string>, untranslated: Map<
   // un groupe. Pas en plus d'un vrai lieu : « Kingdom of the Flies » de Liquid Snake est une organisation.
   const listed = [...present(fields, FIELDS.birth).flatMap(birthPlaces), ...raw.flatMap(parsePlaces)]
   const found = listed.length > 0 ? listed : present(fields, FIELDS.affiliation).flatMap(parts).filter(part => NATION.test(part)).flatMap(parsePlaces)
-  const places = [...new Set(found.length > 0 ? found : present(fields, FIELDS.location).flatMap(parsePlaces).slice(0, MAX_LOCATIONS))].slice(0, MAX_PLACES)
+  const places = [...new Set(found.length > 0 ? found : present(fields, FIELDS.location).flatMap(parsePlaces))]
   if (places.length > 0)
     result.nationality = places
   const affiliations = [...new Set(present(fields, FIELDS.affiliation).flatMap(parts).flatMap(parsePlaces))]
@@ -395,7 +373,7 @@ export function infoboxValues(fields: Record<string, string>, untranslated: Map<
         note('occupation', raw)
     }
     if (parsed.length > 0)
-      result.occupation = firstOccupations([...new Set(parsed)], 3)
+      result.occupation = [...new Set(parsed)]
   }
   // Le wiki dit qu'il n'en a pas : None (ni le grade, ni Prédateur)
   if (!result.occupation && NO_OCCUPATION.test(rawField(fields, FIELDS.occupation) ?? ''))
@@ -404,7 +382,7 @@ export function infoboxValues(fields: Record<string, string>, untranslated: Map<
   const rank = occupation || result.occupation ? null : first(fields, FIELDS.rank)
   const ranks = rank ? parseOccupations(rank) : []
   if (ranks.length > 0)
-    result.occupation = [...new Set(ranks)].slice(0, 2)
+    result.occupation = [...new Set(ranks)]
   // Une créature hostile au joueur, sans métier : Prédateur
   const behavior = first(fields, FIELDS.behavior)
   if (!result.occupation && behavior && HOSTILE.test(firstItem(behavior)))
