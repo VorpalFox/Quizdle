@@ -14,6 +14,24 @@ import { cleanValue, wikiGender, wikiHair } from './wikipedia.js'
 import { addUnknowns, isUnknownValue, UNKNOWN_KEYS } from './unknownValues.js'
 import { internalNameSpecies, translateGender, translateOccupation, translatePlace, translateSpecies, weaponOccupations } from './pixeldleTranslate.js'
 import type { FranchiseWikis, Wiki } from './pixeldleWikis.js'
+import { OCCUPATION_FAMILIES } from './occupationFamilies.js'
+
+// Les métiers de l'infobox, au plus tant : la famille d'un métier déjà pris ne prend pas de place (remise à la fin par
+// mergeOccupations), et un métier précis remplace sa famille déjà prise. « Bartender/waitress » ne prend qu'une place,
+// Musician garde la sienne (Alex Chen, Life Is Strange).
+function firstOccupations(names: readonly string[], max: number): string[] {
+  const kept: string[] = []
+  for (const name of names) {
+    if (kept.some(taken => OCCUPATION_FAMILIES[taken]?.includes(name)))
+      continue
+    const family = kept.findIndex(taken => OCCUPATION_FAMILIES[name]?.includes(taken))
+    if (family >= 0)
+      kept[family] = name
+    else if (kept.length < max)
+      kept.push(name)
+  }
+  return kept
+}
 
 const USER_AGENT = 'quizdle-data/1.0'
 const TITLES_PER_REQUEST = 50
@@ -377,7 +395,7 @@ export function infoboxValues(fields: Record<string, string>, untranslated: Map<
         note('occupation', raw)
     }
     if (parsed.length > 0)
-      result.occupation = [...new Set(parsed)].slice(0, 3)
+      result.occupation = firstOccupations([...new Set(parsed)], 3)
   }
   // Le wiki dit qu'il n'en a pas : None (ni le grade, ni Prédateur)
   if (!result.occupation && NO_OCCUPATION.test(rawField(fields, FIELDS.occupation) ?? ''))
