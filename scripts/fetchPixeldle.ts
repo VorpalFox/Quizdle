@@ -642,7 +642,6 @@ const withTextHair = (entry: Entry): Entry => textHairs.has(entry.id) ? { ...ent
 
 // L'occupation que l'infobox ne donne pas : tirée de l'introduction de la page (« X is a Vietnam veteran »), à relire.
 // Pas celles corrigées à la main.
-const MAX_INTRO_OCCUPATIONS = 2
 const introsById = new Map([
   ...[...enriched.pageTexts].map(([id, text]) => [id, introText(text)] as const),
   ...fromWikis.flatMap(({ franchise, chosen }) => chosen.map(({ name, games }) => [wikiId(franchise, name), games.intro?.[0] ?? ''] as const)),
@@ -659,7 +658,7 @@ const withIntroOccupation = (entry: Entry): Entry => {
   const known = (entry.attributes.occupation as string[] | null) ?? []
   const fromIntro = (intro: string) => {
     const roles = introRoles(intro)
-    return { roles, occupation: [...new Set(roles.map(translateOccupation).filter((name): name is string => Boolean(name)))].slice(0, MAX_INTRO_OCCUPATIONS) }
+    return { roles, occupation: [...new Set(roles.map(translateOccupation).filter((name): name is string => Boolean(name)))] }
   }
   let { roles, occupation } = entry.attributes[FIRST_WIKI_OCCUPATION] === true ? { roles: [], occupation: [] as string[] } : fromIntro(introsById.get(entry.id) ?? '')
   let source = ''

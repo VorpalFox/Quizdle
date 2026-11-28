@@ -5512,7 +5512,8 @@
    "height": null,
    "occupation": [
     "Student",
-    "Leader"
+    "Leader",
+    "Servant"
    ],
    "hair": [
     "Blond",
@@ -17177,7 +17178,9 @@
    "height": null,
    "occupation": [
     "Student",
-    "Leader"
+    "Leader",
+    "Knight",
+    "Fighter"
    ],
    "hair": [
     "Red"
@@ -19102,7 +19105,9 @@
    "height": null,
    "occupation": [
     "Teacher",
-    "Leader"
+    "Leader",
+    "Officer",
+    "Soldier"
    ],
    "hair": [
     "Blond"

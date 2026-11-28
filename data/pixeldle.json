@@ -23768,6 +23768,7 @@
     "Mage",
     "Leader",
     "Royalty",
+    "Soldier",
     "Shooter",
     "Noble"
    ],
@@ -41290,6 +41291,7 @@
    "occupation": [
     "Adventurer",
     "Writer",
+    "Guide",
     "Artist"
    ],
    "hair": null,
@@ -43041,7 +43043,8 @@
    ],
    "occupation": [
     "Scientist",
-    "Leader"
+    "Leader",
+    "Businessperson"
    ],
    "hair": [
     "Brown"
@@ -61621,7 +61624,8 @@
    ],
    "occupation": [
     "Survivor",
-    "Guard"
+    "Guard",
+    "Leader"
    ],
    "hair": [
     "Black"
