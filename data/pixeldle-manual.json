@@ -4977,13 +4977,23 @@
     ]
    }
   },
-  "wiki-dredge-last-fisherman": {
-   "_nom": "Last Fisherman",
-   "occupation": {
-    "plus": [
-     "Sailor"
-    ]
-   }
+  "wiki-dredge-fisherman": {
+   "_nom": "Fisherman",
+   "nationality": [
+    "Greater Marrow"
+   ],
+   "occupation": [
+    "Farmer"
+   ]
+  },
+  "wiki-dredge-old-mayor": {
+   "_nom": "Old Mayor",
+   "nationality": [
+    "Little Marrow"
+   ],
+   "occupation": [
+    "Politician"
+   ]
   },
   "wiki-pillars-of-eternity-tekehu": {
    "_nom": "Tekēhu"
@@ -8460,6 +8470,7 @@
   }
  },
  "limits": {
-  "Zenless Zone Zero": 6
+  "Zenless Zone Zero": 6,
+  "Dredge": 2
  }
 }
