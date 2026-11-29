@@ -59686,12 +59686,15 @@
     "Human"
    ],
    "nationality": [
-    "Greater Marrow"
+    "Greater Marrow",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Farmer"
    ],
-   "hair": null,
+   "hair": [
+    "Black"
+   ],
    "franchise": "Dredge",
    "developer": "Black Salt Games",
    "genres": [
@@ -59715,12 +59718,15 @@
     "Human"
    ],
    "nationality": [
-    "Little Marrow"
+    "Little Marrow",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Politician"
    ],
-   "hair": null,
+   "hair": [
+    "Black"
+   ],
    "franchise": "Dredge",
    "developer": "Black Salt Games",
    "genres": [

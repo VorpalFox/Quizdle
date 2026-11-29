@@ -700,7 +700,7 @@ const finished = manualApplied.entries.map(entry => {
 })
 
 // La nationalité vide : Monde réel si la franchise s'y passe, vide sinon, et les univers
-// partagés (Lost in the Galaxy, Mythe de Cthulhu) pour tous, voir withWorld
+// partagés (Lost in the Galaxy, Lost in the Ocean, Mythe de Cthulhu) pour tous, voir withWorld
 const worlds = new Map([...Map.groupBy(finished, entry => String(entry.attributes.franchise))].map(([franchise, list]) => [franchise,
   franchise in FRANCHISE_WORLDS ? FRANCHISE_WORLDS[franchise]! : franchiseWorld(list.map(entry => entry.attributes.nationality as string[] | null))]))
 // Les nationalités de chaque franchise, pour les affiliations (« Humanity/Albion » : Albion). Une affiliation qui n'en est
