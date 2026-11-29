@@ -362,6 +362,7 @@ describe('franchiseUniverses', () => {
   it('EspaceEtMytheDeCthulhu', () => {
     expect(franchiseUniverses('Mass Effect')).toEqual(['Lost in the Galaxy'])
     expect(franchiseUniverses('Sundered')).toEqual(['Mythe de Cthulhu'])
+    expect(franchiseUniverses('Dredge')).toEqual(['Lost in the Ocean'])
     expect(franchiseUniverses('The Legend of Zelda')).toEqual([])
   })
 })

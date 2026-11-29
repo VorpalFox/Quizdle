@@ -454,12 +454,14 @@ export function translatePlace(label: string): string[] {
 // « Earth » : la science-fiction du système solaire (Mars, la Lune) est aussi notre monde. Plus loin (une planète d'une
 // autre étoile), ce n'est plus le monde réel. « Monde réel » s'ajoute aussi à tout personnage placé dans un lieu réel,
 // pour qu'il croise ceux qui n'ont que lui (United States face à Monde réel : partiel, pas faux). Les franchises qui se
-// passent dans l'espace ajoutent « Lost in the Galaxy » à tous leurs personnages, placés ou non (SPACE_FRANCHISES), et
+// passent dans l'espace ajoutent « Lost in the Galaxy » à tous leurs personnages, placés ou non (SPACE_FRANCHISES), celles
+// en pleine mer « Lost in the Ocean » (OCEAN_FRANCHISES), et
 // celles du mythe de Cthulhu « Mythe de Cthulhu » (MYTHOS_FRANCHISES) : les univers partagés, voir franchiseUniverses.
 // Le monde de la franchise : FRANCHISE_WORLDS, sinon les lieux des autres personnages (franchiseWorld).
 export const REAL_WORLD = 'Monde réel'
 export const SPACE = 'Lost in the Galaxy'
 export const CTHULHU_MYTHOS = 'Mythe de Cthulhu'
+export const OCEAN = 'Lost in the Ocean'
 export type World = 'real' | 'other'
 
 // Les pays d'aujourd'hui (noms anglais d'Intl), ceux d'histoire, et notre système solaire
@@ -551,9 +553,14 @@ export const SPACE_FRANCHISES = new Set([
 // propre univers (Dredge, Amnesia, Dead Space). À compléter à la main, rien dans Wikidata ne les repère bien.
 export const MYTHOS_FRANCHISES = new Set(['Call of Cthulhu', 'The Sinking City', 'Sundered'])
 
+// Les franchises qui se passent en pleine mer (îles, bateaux), loin de tout pays : Lost in the Ocean pour tous, comme
+// Lost in the Galaxy (validé avec FX)
+export const OCEAN_FRANCHISES = new Set(['Dredge'])
+
 // Les univers partagés d'une franchise, ajoutés aux lieux de tous ses personnages
 export function franchiseUniverses(franchise: string): string[] {
-  return [...SPACE_FRANCHISES.has(franchise) ? [SPACE] : [], ...MYTHOS_FRANCHISES.has(franchise) ? [CTHULHU_MYTHOS] : []]
+  return [...SPACE_FRANCHISES.has(franchise) ? [SPACE] : [], ...OCEAN_FRANCHISES.has(franchise) ? [OCEAN] : [],
+    ...MYTHOS_FRANCHISES.has(franchise) ? [CTHULHU_MYTHOS] : []]
 }
 
 // --- Occupation ---

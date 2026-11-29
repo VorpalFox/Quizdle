@@ -4979,8 +4979,13 @@
   },
   "wiki-dredge-fisherman": {
    "_nom": "Fisherman",
-   "nationality": [
-    "Greater Marrow"
+   "nationality": {
+    "plus": [
+     "Greater Marrow"
+    ]
+   },
+   "hair": [
+    "Black"
    ],
    "occupation": [
     "Farmer"
@@ -4988,8 +4993,13 @@
   },
   "wiki-dredge-old-mayor": {
    "_nom": "Old Mayor",
-   "nationality": [
-    "Little Marrow"
+   "nationality": {
+    "plus": [
+     "Little Marrow"
+    ]
+   },
+   "hair": [
+    "Black"
    ],
    "occupation": [
     "Politician"
