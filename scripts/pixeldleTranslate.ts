@@ -555,7 +555,7 @@ export const MYTHOS_FRANCHISES = new Set(['Call of Cthulhu', 'The Sinking City',
 
 // Les franchises qui se passent en pleine mer (îles, bateaux), loin de tout pays : Lost in the Ocean pour tous, comme
 // Lost in the Galaxy (validé avec FX)
-export const OCEAN_FRANCHISES = new Set(['Dredge'])
+export const OCEAN_FRANCHISES = new Set(['Dredge', 'Subnautica', 'BioShock'])
 
 // Les univers partagés d'une franchise, ajoutés aux lieux de tous ses personnages
 export function franchiseUniverses(franchise: string): string[] {
