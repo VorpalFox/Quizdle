@@ -174,6 +174,7 @@ describe('translateOccupation', () => {
     expect(translateOccupation('Bar owner')).toBe('Bartender')
     expect(translateOccupation('Miner')).toBe('Miner')
     expect(translateOccupation('Examiner')).toBeUndefined()
+    expect(translateOccupation('Deathbringer')).toBe('Assassin')
     expect(translateOccupation('Leader of the Horde')).toBe('Leader')
     expect(translateOccupation('CEO of Wayne Enterprises')).toBe("Businessperson")
     expect(translateOccupation('Gym Leader')).toBe('Trainer')

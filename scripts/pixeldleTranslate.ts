@@ -716,7 +716,8 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/doctor|physician|surgeon|nurse|medic\b|first responder|paramedic|healer|caregiver/, 'Doctor'],
   [/streamer|influencer|youtuber/, 'Artist'],
   // Crime
-  [/assassin|hitman|contract killer/, 'Assassin'],
+  // Deathbringer : les guerriers et assassins d'élite de Bhaal (Forgotten Realms), Fighter par la famille d'Assassin
+  [/assassin|hitman|contract killer|deathbringer/, 'Assassin'],
   [/serial killer|murderer|killer/, 'Killer'],
   [/thief|burglar|robber|pickpocket|fence|swindler|con artist|fraud/, 'Thief'],
   [/pirate|smuggler/, 'Pirate'],

@@ -5728,7 +5728,11 @@
      "Hamster",
      "Animal"
     ],
-    "nationality": null,
+    "nationality": [
+     "Rashemen",
+     "Baldur's Gate",
+     "Sword Coast"
+    ],
     "occupation": [
      "Companion"
     ],

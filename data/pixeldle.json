@@ -41289,7 +41289,11 @@
     "Baldur's Gate",
     "Sword Coast"
    ],
-   "occupation": null,
+   "occupation": [
+    "Assassin",
+    "Criminal",
+    "Fighter"
+   ],
    "hair": null,
    "franchise": "Baldur's Gate",
    "developer": "BioWare",
@@ -69337,7 +69341,11 @@
     "Hamster",
     "Animal"
    ],
-   "nationality": null,
+   "nationality": [
+    "Rashemen",
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
    "occupation": [
     "Companion"
    ],
