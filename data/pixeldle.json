@@ -1936,8 +1936,7 @@
   "name": "Blaze the Cat",
   "aliases": [
    "Cat the Blaze",
-   "Blaze",
-   "Cat"
+   "Blaze"
   ],
   "attributes": {
    "gender": "Female",
@@ -1964,8 +1963,7 @@
   "name": "Rouge the Bat",
   "aliases": [
    "Bat the Rouge",
-   "Rouge",
-   "Bat"
+   "Rouge"
   ],
   "attributes": {
    "gender": "Female",
@@ -5506,7 +5504,8 @@
   "name": "Revolver Ocelot",
   "aliases": [
    "Ocelot Revolver",
-   "Revolver"
+   "Revolver",
+   "Ocelot"
   ],
   "attributes": {
    "gender": "Male",
@@ -36843,36 +36842,6 @@
   }
  },
  {
-  "id": "Q110917977",
-  "name": "Alex (Minecraft)",
-  "aliases": [
-   "Alex",
-   "(Minecraft) Alex",
-   "MC Alex"
-  ],
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minecraft%20Alex%20and%20fauna.png?width=400",
-  "attributes": {
-   "gender": "Other",
-   "species": [
-    "Human"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "Ginger"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Action-adventure",
-    "Simulation",
-    "Survival",
-    "Sandbox"
-   ],
-   "year": 2011
-  }
- },
- {
   "id": "Q25591435",
   "name": "Enderman",
   "aliases": [
@@ -36902,458 +36871,12 @@
   }
  },
  {
-  "id": "Q114353574",
-  "name": "Pig",
-  "aliases": [
-   "MC Pig",
-   "Minecraft Pig",
-   "Pig (Minecraft)",
-   "Pig mob"
-  ],
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minecraft%20Pig.png?width=400",
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353670",
-  "name": "Skeleton",
-  "aliases": [
-   "MC Skeleton",
-   "Minecraft Skeleton",
-   "Skeleton (Minecraft)",
-   "Skeleton mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353680",
-  "name": "Wither Skeleton",
-  "aliases": [
-   "Skeleton Wither",
-   "MC Wither Skeleton",
-   "Minecraft Wither Skeleton",
-   "Wither Skeleton mob",
-   "Wither"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353557",
-  "name": "Chicken",
-  "aliases": [
-   "Chicken mob",
-   "MC Chicken",
-   "Minecraft Chicken"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353559",
-  "name": "Cow",
-  "aliases": [
-   "Cow mob",
-   "MC Cow",
-   "Minecraft Cow"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353571",
-  "name": "Mooshroom",
-  "aliases": [
-   "MC Mooshroom",
-   "Minecraft Mooshroom",
-   "Mooshroom Cow",
-   "Mooshroom mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353579",
-  "name": "sheep",
-  "aliases": [
-   "MC Sheep",
-   "Minecraft Sheep",
-   "Sheep mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353654",
-  "name": "Ghast",
-  "aliases": [
-   "Ghast (Minecraft)",
-   "Ghast mob",
-   "MC Ghast",
-   "Minecraft Ghast"
-  ],
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Otakuthon%202014-%20Ghast%20%2815029688875%29.jpg?width=400",
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
   "id": "Q114353682",
   "name": "Zombie",
   "aliases": [
    "MC Zombie",
    "Minecraft Zombie",
    "Zombie mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114351851",
-  "name": "Bee",
-  "aliases": [
-   "Bee mob",
-   "MC Bee",
-   "Minecraft Bee"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Action-adventure",
-    "Simulation",
-    "Survival",
-    "Sandbox"
-   ],
-   "year": 2019
-  }
- },
- {
-  "id": "Q114351862",
-  "name": "Zombified Piglin",
-  "aliases": [
-   "Piglin Zombified",
-   "MC Zombified Piglin",
-   "Minecraft Zombified Piglin",
-   "Zombified Piglin mob",
-   "Zombified",
-   "Piglin"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": [
-    "The Nether"
-   ],
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353558",
-  "name": "Cod",
-  "aliases": [
-   "Cod mob",
-   "MC Cod",
-   "Minecraft Cod"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353566",
-  "name": "Glow Squid",
-  "aliases": [
-   "Squid Glow",
-   "Glow Squid mob",
-   "MC Glow Squid",
-   "Minecraft Glow Squid",
-   "Glow",
-   "Squid"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Sandbox"
-   ],
-   "year": 2019
-  }
- },
- {
-  "id": "Q114353572",
-  "name": "Ocelot",
-  "aliases": [
-   "MC Ocelot",
-   "Minecraft Ocelot",
-   "Ocelot mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353585",
-  "name": "Tropical Fish",
-  "aliases": [
-   "Fish Tropical",
-   "MC Tropical Fish",
-   "Minecraft Tropical Fish",
-   "Tropical Fish mob",
-   "Tropical",
-   "Fish"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353655",
-  "name": "Guardian",
-  "aliases": [
-   "Guardian mob",
-   "MC Guardian",
-   "Minecraft Guardian"
   ],
   "attributes": {
    "gender": "Genderless",
@@ -56995,8 +56518,7 @@
   "name": "Mock Turtle",
   "aliases": [
    "Turtle Mock",
-   "Mock",
-   "Turtle"
+   "Mock"
   ],
   "attributes": {
    "gender": "Male",
@@ -69377,6 +68899,37 @@
     "Stealth"
    ],
    "year": 2022
+  }
+ },
+ {
+  "id": "wiki-minecraft-ender-dragon",
+  "name": "Ender Dragon",
+  "aliases": [
+   "Dragon",
+   "Dragon de l'Ender"
+  ],
+  "attributes": {
+   "gender": "Genderless",
+   "species": [
+    "Mob"
+   ],
+   "nationality": [
+    "The End"
+   ],
+   "occupation": [
+    "Predator"
+   ],
+   "hair": [
+    "N/A"
+   ],
+   "developer": "Mojang",
+   "genres": [
+    "Action-adventure",
+    "Survival",
+    "Sandbox"
+   ],
+   "year": 2011,
+   "franchise": "Minecraft"
   }
  },
  {
