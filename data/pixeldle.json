@@ -8905,65 +8905,6 @@
   }
  },
  {
-  "id": "Q11294748",
-  "name": "Camus",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Rigel",
-    "Grust"
-   ],
-   "occupation": [
-    "Knight",
-    "Soldier",
-    "Fighter"
-   ],
-   "hair": [
-    "Blond"
-   ],
-   "franchise": "Fire Emblem",
-   "developer": "Intelligent Systems",
-   "genres": [
-    "Tactical RPG"
-   ],
-   "year": 1990
-  }
- },
- {
-  "id": "Q11308833",
-  "name": "Shiida",
-  "aliases": [
-   "Caeda"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Talys"
-   ],
-   "occupation": [
-    "Noble",
-    "Royalty",
-    "Leader"
-   ],
-   "hair": [
-    "Blue"
-   ],
-   "franchise": "Fire Emblem",
-   "developer": "Intelligent Systems",
-   "genres": [
-    "Tactical RPG"
-   ],
-   "year": 1990
-  }
- },
- {
   "id": "Q115499096",
   "name": "Dimitri Alexandre Blaiddyd",
   "aliases": [
@@ -9026,6 +8967,65 @@
     "Tactical RPG"
    ],
    "year": 2019
+  }
+ },
+ {
+  "id": "Q65095449",
+  "name": "Rinkah",
+  "aliases": [],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Flame Tribe Village",
+    "Hoshido",
+    "Hoshidan"
+   ],
+   "occupation": [
+    "Fighter",
+    "Leader"
+   ],
+   "hair": null,
+   "franchise": "Fire Emblem",
+   "developer": "Intelligent Systems",
+   "genres": [
+    "Tactical RPG",
+    "Gacha"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "Q115384495",
+  "name": "Alear",
+  "aliases": [],
+  "attributes": {
+   "gender": "Player's choice",
+   "species": [
+    "manakete"
+   ],
+   "nationality": [
+    "Lythos",
+    "Somniel",
+    "Gradlon"
+   ],
+   "occupation": [
+    "Noble",
+    "Royalty",
+    "Leader"
+   ],
+   "hair": [
+    "Ginger",
+    "Blue"
+   ],
+   "franchise": "Fire Emblem",
+   "developer": "Intelligent Systems",
+   "genres": [
+    "Tactical RPG"
+   ],
+   "year": 2023
   }
  },
  {
