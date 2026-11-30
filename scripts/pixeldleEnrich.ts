@@ -311,6 +311,9 @@ export const disambiguationTitles =(page: string, name: string, franchise: strin
 
 function titlesFor(target: EnrichTarget, wiki: Wiki): string[] {
   const linked = linkedTitle(wiki, target.fandomLinks)
+  // Un wiki plus large que la franchise (forgottenrealms) : seulement la page que donne Wikidata, un nom y serait ambigu
+  if (wiki.linkedOnly)
+    return linked ? [linked] : []
   const names = target.names.filter(name => /[a-z]/i.test(name) && name.length >= 2 && !/[#<>[\]{}|]/.test(name))
   return [...new Set([...(linked ? [linked] : []), ...names])].slice(0, MAX_TITLES)
 }
