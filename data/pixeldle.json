@@ -2949,7 +2949,9 @@
     "Criminal",
     "Fighter",
     "Terrorist",
-    "Assassin"
+    "Assassin",
+    "Royalty",
+    "Noble"
    ],
    "hair": [
     "Brown",
@@ -37410,6 +37412,7 @@
     "Assassin",
     "Scientist",
     "Businessperson",
+    "Leader",
     "Criminal",
     "Fighter"
    ],
@@ -37610,6 +37613,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Leader",
     "Musician",
     "Artist"
    ],
@@ -37643,7 +37647,9 @@
     "United States",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Leader"
+   ],
    "hair": [
     "N/A"
    ],
@@ -37731,6 +37737,7 @@
     "Freddy Fazbear's Mega Pizzaplex"
    ],
    "occupation": [
+    "Athlete",
     "Musician",
     "Artist"
    ],
@@ -37831,8 +37838,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Artist",
-    "Musician"
+    "Musician",
+    "Artist"
    ],
    "hair": [
     "N/A"
@@ -37895,8 +37902,10 @@
     "Monde réel"
    ],
    "occupation": [
+    "Actor",
     "Artist",
-    "Musician"
+    "Musician",
+    "Celebrity"
    ],
    "hair": [
     "N/A"
@@ -37924,10 +37933,14 @@
     "Robot"
    ],
    "nationality": [
-    "Monde réel"
+    "Freddy Fazbear's Mega Pizzaplex"
    ],
    "occupation": [
-    "Servant"
+    "Worker",
+    "Actor",
+    "Servant",
+    "Celebrity",
+    "Artist"
    ],
    "hair": [
     "N/A"
@@ -41243,7 +41256,9 @@
     "Human"
    ],
    "nationality": [
-    "Rashemen"
+    "Rashemen",
+    "Baldur's Gate",
+    "Sword Coast"
    ],
    "occupation": [
     "Guard",
@@ -41270,7 +41285,10 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
    "occupation": null,
    "hair": null,
    "franchise": "Baldur's Gate",
@@ -41285,19 +41303,22 @@
   "id": "Q7940668",
   "name": "Volothamp Geddarm",
   "aliases": [
-   "Geddarm Volothamp",
+   "Volo",
    "Volothamp",
-   "Geddarm"
+   "Geddarm",
+   "Geddarm Volothamp"
   ],
   "attributes": {
    "gender": "Male",
    "species": [
     "Human"
    ],
-   "nationality": null,
+   "nationality": [
+    "Faerûn"
+   ],
    "occupation": [
-    "Adventurer",
     "Writer",
+    "Adventurer",
     "Guide",
     "Artist"
    ],
@@ -41320,7 +41341,8 @@
     "Human"
    ],
    "nationality": [
-    "Candlekeep"
+    "Candlekeep",
+    "West Faerûn"
    ],
    "occupation": [
     "Thief",
@@ -41349,7 +41371,10 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
+   "nationality": [
+    "Suzail",
+    "Cormyr"
+   ],
    "occupation": [
     "Mage",
     "Cleric"
@@ -41374,41 +41399,24 @@
    "species": [
     "Elf"
    ],
-   "nationality": null,
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
    "occupation": [
     "Thief",
     "Criminal"
    ],
-   "hair": null,
+   "hair": [
+    "Silver",
+    "White"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
     "RPG"
    ],
    "year": 2023
-  }
- },
- {
-  "id": "Q3605971",
-  "name": "Aerie",
-  "aliases": [],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Elf"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Cleric",
-    "Mage"
-   ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2000
   }
  },
  {
@@ -41422,12 +41430,17 @@
    "species": [
     "Elf"
    ],
-   "nationality": null,
+   "nationality": [
+    "Shattered Sanctum",
+    "Sword Coast"
+   ],
    "occupation": [
     "Knight",
+    "Leader",
     "Fighter"
    ],
    "hair": [
+    "Silver",
     "White"
    ],
    "franchise": "Baldur's Gate",
@@ -41436,62 +41449,6 @@
     "RPG"
    ],
    "year": 2023
-  }
- },
- {
-  "id": "Q124344976",
-  "name": "Dark Urge",
-  "aliases": [
-   "Urge Dark",
-   "The Dark Urge",
-   "Urge"
-  ],
-  "attributes": {
-   "gender": "Player's choice",
-   "species": [
-    "Dragonborn"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Mage"
-   ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "Larian Studios",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "Q112660812",
-  "name": "Jon Irenicus",
-  "aliases": [
-   "Irenicus Jon",
-   "Joneleth Irenicus",
-   "Irenicus",
-   "Jon"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Elf"
-   ],
-   "nationality": [
-    "Athkatla",
-    "Suldanessellar"
-   ],
-   "occupation": [
-    "Mage"
-   ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2000
   }
  },
  {
@@ -41504,11 +41461,17 @@
     "Human",
     "Elf"
    ],
-   "nationality": null,
-   "occupation": [
-    "Cleric"
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
    ],
-   "hair": null,
+   "occupation": [
+    "Cleric",
+    "Doctor"
+   ],
+   "hair": [
+    "Black"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41528,7 +41491,10 @@
    "species": [
     "Elf"
    ],
-   "nationality": null,
+   "nationality": [
+    "Baldur's Gate",
+    "West Faerûn"
+   ],
    "occupation": [
     "Cleric"
    ],
@@ -41552,60 +41518,15 @@
     "Elf"
    ],
    "nationality": [
-    "Tethyr"
+    "Tethyr",
+    "Baldur's Gate",
+    "Sword Coast"
    ],
    "occupation": [
     "Mage",
-    "Fighter"
-   ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
-   ],
-   "year": 1998
-  }
- },
- {
-  "id": "Q3217957",
-  "name": "Larloch",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Netheril"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "Beamdog",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2013
-  }
- },
- {
-  "id": "Q120766594",
-  "name": "Eltan",
-  "aliases": [
-   "Duke Eltan",
-   "Grand Duke Eltan"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Baldur's Gate"
-   ],
-   "occupation": [
-    "Fighter"
+    "Fighter",
+    "Adventurer",
+    "Spy"
    ],
    "hair": null,
    "franchise": "Baldur's Gate",
@@ -41625,11 +41546,18 @@
    "species": [
     "Githyanki"
    ],
-   "nationality": null,
-   "occupation": [
-    "Fighter"
+   "nationality": [
+    "Crèche K'liir",
+    "Stardock",
+    "Tears of Selûne"
    ],
-   "hair": null,
+   "occupation": [
+    "Fighter",
+    "Soldier"
+   ],
+   "hair": [
+    "Red"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41649,11 +41577,17 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
-   "occupation": [
-    "Mage"
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
    ],
-   "hair": null,
+   "occupation": [
+    "Mage",
+    "Monster hunter"
+   ],
+   "hair": [
+    "Black"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41673,11 +41607,20 @@
    "species": [
     "Tiefling"
    ],
-   "nationality": null,
-   "occupation": [
-    "Fighter"
+   "nationality": [
+    "Baldur's Gate",
+    "Western Heartlands"
    ],
-   "hair": null,
+   "occupation": [
+    "Fighter",
+    "Adventurer",
+    "Guard",
+    "Mercenary",
+    "Soldier"
+   ],
+   "hair": [
+    "Black"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41697,9 +41640,45 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
+   "nationality": [
+    "Sword Coast",
+    "Western Heartlands"
+   ],
    "occupation": [
     "Mage"
+   ],
+   "hair": [
+    "Brown"
+   ],
+   "franchise": "Baldur's Gate",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2023
+  }
+ },
+ {
+  "id": "Q130461833",
+  "name": "Lord Enver Gortash",
+  "aliases": [
+   "Gortash Enver Lord",
+   "Gortash",
+   "Enver Gortash",
+   "Enver"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
+   "occupation": [
+    "Soldier",
+    "Merchant"
    ],
    "hair": null,
    "franchise": "Baldur's Gate",
@@ -41708,6 +41687,34 @@
     "RPG"
    ],
    "year": 2023
+  }
+ },
+ {
+  "id": "Q137184307",
+  "name": "Yoshimo",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Athkatla",
+    "Baldur's Gate"
+   ],
+   "occupation": [
+    "Bounty hunter",
+    "Thief",
+    "Fighter",
+    "Criminal"
+   ],
+   "hair": null,
+   "franchise": "Baldur's Gate",
+   "developer": "BioWare",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2000
   }
  },
  {
@@ -70093,30 +70100,6 @@
    ],
    "year": 2016,
    "franchise": "Stardew Valley"
-  }
- },
- {
-  "id": "avatar-baldurs-gate",
-  "name": "Tav",
-  "aliases": [
-   "Baldur's Gate"
-  ],
-  "attributes": {
-   "gender": "Player's choice",
-   "species": [
-    "Player's choice"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Player's choice"
-   ],
-   "hair": null,
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2023,
-   "franchise": "Baldur's Gate"
   }
  },
  {

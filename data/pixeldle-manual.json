@@ -110,9 +110,24 @@
   "wiki-kirby-kracko",
   "wiki-kirby-queen-sectonia",
   "wiki-kirby-the-three-mage-sisters",
-  "wiki-kirby-marx"
+  "wiki-kirby-marx",
+  "Q3605971",
+  "Q124344976",
+  "Q112660812",
+  "Q3217957",
+  "Q120766594",
+  "avatar-baldurs-gate"
  ],
  "edit": {
+  "Q7940668": {
+   "_nom": "Volothamp Geddarm",
+   "aliases": [
+    "Volo",
+    "Volothamp",
+    "Geddarm",
+    "Geddarm Volothamp"
+   ]
+  },
   "Q136269347": {
    "_nom": "Wise"
   },

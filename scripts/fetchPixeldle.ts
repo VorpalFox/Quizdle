@@ -453,6 +453,7 @@ const wikis = await findWikis(franchises.map(franchise => ({
   title: franchise.title,
   wikidataWikis: [franchise.wikidataId, ...franchiseGames.get(franchise)!].flatMap(id => fandomIds[id] ?? []),
   characterLinks: [...linked.get(franchise)!.keys()].flatMap(id => characters[id]?.claims.fandom ?? []),
+  chosenLinks: selections.find(selection => selection.franchise === franchise)!.chosen.map(candidate => candidate.character.claims.fandom ?? []),
 })))
 const enriched = await enrichFromWikis(selections.flatMap(({ franchise, chosen }) => chosen.map(candidate => {
   const { labels: names, aliases: alternative } = candidate.character
@@ -486,7 +487,8 @@ for (const franchise of franchises) {
   const chosen: WikiCharacter[] = []
   const settings = manual.wikis?.[franchise.title] ?? {}
   const target = settings.limit ?? WIKI_TARGET
-  for (const wiki of wikis.get(franchise.title)?.order ?? []) {
+  // Pas le wiki plus large que citent les personnages (linkedOnly) : il a ceux d'autres jeux
+  for (const wiki of (wikis.get(franchise.title)?.order ?? []).filter(wiki => !wiki.linkedOnly)) {
     process.stdout.write(`\rPersonnages des wikis : ${franchise.title} (${wiki.id})`.padEnd(80))
     // Retiré à la main (exclude) : sa place revient au suivant
     const result = await wikiCharacters(wiki, target - inFranchise.length - chosen.length, known, wikiUntranslated, name => excludedIds.has(wikiId(franchise, name)), settings)
