@@ -69326,6 +69326,95 @@
   }
  },
  {
+  "id": "wiki-baldurs-gate-boo",
+  "name": "Boo",
+  "aliases": [
+   "Bouh"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Hamster",
+    "Animal"
+   ],
+   "nationality": null,
+   "occupation": [
+    "Companion"
+   ],
+   "hair": [
+    "N/A"
+   ],
+   "developer": "BioWare",
+   "genres": [
+    "RPG"
+   ],
+   "year": 1998,
+   "franchise": "Baldur's Gate"
+  }
+ },
+ {
+  "id": "wiki-baldurs-gate-halsin",
+  "name": "Halsin",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Elf"
+   ],
+   "nationality": [
+    "Emerald Grove",
+    "Sword Coast",
+    "Western Heartlands"
+   ],
+   "occupation": [
+    "Mage",
+    "Leader"
+   ],
+   "hair": [
+    "Brown"
+   ],
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2023,
+   "franchise": "Baldur's Gate"
+  }
+ },
+ {
+  "id": "wiki-baldurs-gate-orin",
+  "name": "Orin",
+  "aliases": [
+   "Orin the Red",
+   "Orin la Rouge"
+  ],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Changeling"
+   ],
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
+   "occupation": [
+    "Assassin",
+    "Cleric",
+    "Criminal",
+    "Fighter"
+   ],
+   "hair": [
+    "Blond"
+   ],
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2023,
+   "franchise": "Baldur's Gate"
+  }
+ },
+ {
   "id": "twnd-jun",
   "name": "Jun",
   "attributes": {
