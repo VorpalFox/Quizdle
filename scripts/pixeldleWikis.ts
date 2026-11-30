@@ -57,7 +57,9 @@ const FANDOM_WIKIS: Record<string, string> = {
 const ALTERNATIVE_FIRST = new Set(['Warcraft', 'The Elder Scrolls', 'Guilty Gear', 'Splatoon', 'Pikmin', 'Deep Rock Galactic',
   'Super Mario', 'Donkey Kong', 'Wario', 'Minecraft', 'Team Fortress',
   // Pas d'infobox de personnage, ni d'un côté ni de l'autre : le plus actif d'abord
-  'ARK', 'Satisfactory', 'Hunt: Showdown', 'Blue Prince'])
+  'ARK', 'Satisfactory', 'Hunt: Showdown', 'Blue Prince',
+  // bg3.wiki a presque tous les persos (BG1 et BG2 compris), avec leur ville et leur apparence ; le Fandom n'a que BG1 et BG2
+  "Baldur's Gate"])
 // Fandom d'abord, choisi alors qu'un autre wiki est plus actif : le wiki officiel de LoL n'a que le gameplay, pas le lore
 const FANDOM_FIRST = new Set(['League of Legends'])
 
@@ -86,6 +88,7 @@ const OTHER_WIKIS: Record<string, string> = {
   'League of Legends': 'https://wiki.leagueoflegends.com/en-us/api.php',
   'Hollow Knight': 'https://hollowknight.wiki/api.php',
   'Warhammer': 'https://warhammerfantasy.fandom.com/api.php',
+  "Baldur's Gate": 'https://bg3.wiki/w/api.php',
 }
 
 export interface Wiki {

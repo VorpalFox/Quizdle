@@ -210,7 +210,9 @@
     "Toad"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Servant"
+   ],
    "hair": [
     "N/A"
    ],
@@ -1144,7 +1146,8 @@
     "Trainer"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Pokémon",
    "developer": "DeNA",
@@ -1232,7 +1235,8 @@
     "Sandgem Town"
    ],
    "occupation": [
-    "Trainer"
+    "Trainer",
+    "Advisor"
    ],
    "hair": [
     "Grey",
@@ -1298,7 +1302,8 @@
     "Trainer"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Pokémon",
    "developer": "Game Freak",
@@ -1349,7 +1354,9 @@
     "Petalburg City",
     "Hoenn"
    ],
-   "occupation": null,
+   "occupation": [
+    "Trainer"
+   ],
    "hair": [
     "Blue"
    ],
@@ -1411,7 +1418,8 @@
     "Kanto"
    ],
    "occupation": [
-    "Criminal"
+    "Criminal",
+    "Leader"
    ],
    "hair": [
     "Black"
@@ -6667,7 +6675,9 @@
     "Donkey Kong and Diddy Kong's Treehouse",
     "Donkey Kong Island"
    ],
-   "occupation": null,
+   "occupation": [
+    "Athlete"
+   ],
    "hair": [
     "N/A"
    ],
@@ -7381,7 +7391,8 @@
    "nationality": null,
    "occupation": [
     "Politician",
-    "Businessperson"
+    "Businessperson",
+    "Advisor"
    ],
    "hair": [
     "Pink"
@@ -8776,7 +8787,8 @@
    ],
    "occupation": [
     "Soldier",
-    "Noble"
+    "Noble",
+    "Student"
    ],
    "hair": [
     "Purple"
@@ -8810,6 +8822,7 @@
    "occupation": [
     "Musician",
     "Soldier",
+    "Student",
     "Artist"
    ],
    "hair": [
@@ -8845,6 +8858,7 @@
     "Noble",
     "Soldier",
     "Royalty",
+    "Student",
     "Leader"
    ],
    "hair": [
@@ -9831,7 +9845,9 @@
    "nationality": [
     "Splatsville"
    ],
-   "occupation": null,
+   "occupation": [
+    "Merchant"
+   ],
    "hair": [
     "N/A"
    ],
@@ -13540,7 +13556,8 @@
     "Shooter"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "The Last of Us",
    "developer": "Naughty Dog",
@@ -22296,7 +22313,8 @@
     "Adventurer"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Overwatch",
    "developer": "Blizzard",
@@ -25295,7 +25313,8 @@
     "Fighter"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Persona",
    "developer": "Atlus",
@@ -25485,7 +25504,8 @@
     "Athlete"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Persona",
    "developer": "Atlus",
@@ -26851,7 +26871,8 @@
    ],
    "nationality": null,
    "occupation": [
-    "Soldier"
+    "Soldier",
+    "Advisor"
    ],
    "hair": [
     "Brown"
@@ -26875,7 +26896,8 @@
    ],
    "nationality": null,
    "occupation": [
-    "Soldier"
+    "Soldier",
+    "Pilot"
    ],
    "hair": [
     "Brown",
@@ -28415,7 +28437,8 @@
     "Monster hunter"
    ],
    "hair": [
-    "Blond"
+    "Blond",
+    "Red"
    ],
    "franchise": "Castlevania",
    "developer": "Eighting",
@@ -32344,7 +32367,8 @@
    ],
    "hair": [
     "Black",
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "The King of Fighters",
    "developer": "SNK",
@@ -39169,7 +39193,8 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
-    "Scientist"
+    "Scientist",
+    "Soldier"
    ],
    "hair": [
     "Green"
@@ -39225,7 +39250,8 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
-    "Doctor"
+    "Doctor",
+    "Soldier"
    ],
    "hair": [
     "Green"
@@ -41258,6 +41284,7 @@
    "nationality": [
     "Rashemen",
     "Baldur's Gate",
+    "Unapproachable East",
     "Sword Coast"
    ],
    "occupation": [
@@ -41290,9 +41317,9 @@
     "Sword Coast"
    ],
    "occupation": [
+    "Fighter",
     "Assassin",
-    "Criminal",
-    "Fighter"
+    "Criminal"
    ],
    "hair": null,
    "franchise": "Baldur's Gate",
@@ -41351,6 +41378,7 @@
    "occupation": [
     "Thief",
     "Mage",
+    "Adventurer",
     "Criminal"
    ],
    "hair": null,
@@ -41412,8 +41440,7 @@
     "Criminal"
    ],
    "hair": [
-    "Silver",
-    "White"
+    "Silver"
    ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
@@ -41435,6 +41462,8 @@
     "Elf"
    ],
    "nationality": [
+    "Menzoberranzan",
+    "Northdark",
     "Shattered Sanctum",
     "Sword Coast"
    ],
@@ -41445,7 +41474,7 @@
    ],
    "hair": [
     "Silver",
-    "White"
+    "Blond"
    ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
@@ -41466,6 +41495,7 @@
     "Elf"
    ],
    "nationality": [
+    "Moonhaven",
     "Baldur's Gate",
     "Sword Coast"
    ],
@@ -41496,7 +41526,10 @@
     "Elf"
    ],
    "nationality": [
+    "Cloister of Sombre Embrace",
     "Baldur's Gate",
+    "Menzoberranzan",
+    "Northdark",
     "West Faerûn"
    ],
    "occupation": [
@@ -41532,7 +41565,10 @@
     "Adventurer",
     "Spy"
    ],
-   "hair": null,
+   "hair": [
+    "Silver",
+    "Brown"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "BioWare",
    "genres": [
@@ -41560,6 +41596,7 @@
     "Soldier"
    ],
    "hair": [
+    "Brown",
     "Red"
    ],
    "franchise": "Baldur's Gate",
@@ -41590,7 +41627,7 @@
     "Monster hunter"
    ],
    "hair": [
-    "Black"
+    "Brown"
    ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
@@ -41613,6 +41650,8 @@
    ],
    "nationality": [
     "Baldur's Gate",
+    "Avernus",
+    "Nine Hells",
     "Western Heartlands"
    ],
    "occupation": [
@@ -41623,7 +41662,8 @@
     "Soldier"
    ],
    "hair": [
-    "Black"
+    "Brown",
+    "Red"
    ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
@@ -41645,6 +41685,7 @@
     "Human"
    ],
    "nationality": [
+    "Waterdeep",
     "Sword Coast",
     "Western Heartlands"
    ],
@@ -41682,7 +41723,9 @@
    ],
    "occupation": [
     "Soldier",
-    "Merchant"
+    "Merchant",
+    "Archer",
+    "Shooter"
    ],
    "hair": null,
    "franchise": "Baldur's Gate",
@@ -44181,6 +44224,7 @@
    ],
    "hair": [
     "Brown",
+    "Red",
     "Silver"
    ],
    "franchise": "Hogwarts Legacy",
@@ -48673,7 +48717,8 @@
     "Shooter"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "God of War",
    "developer": "Santa Monica Studio",
@@ -49723,7 +49768,8 @@
    ],
    "occupation": null,
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Devil May Cry",
    "developer": "Capcom",
@@ -49777,7 +49823,8 @@
     "Soldier"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Devil May Cry",
    "developer": "Capcom",
@@ -53336,7 +53383,8 @@
     "Student"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Life Is Strange",
    "developer": "Deck Nine",
@@ -57231,7 +57279,8 @@
     "Noble"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Alice: Madness Returns",
    "developer": "Rogue Entertainment",
@@ -60969,7 +61018,8 @@
     "Artist"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "My Time at Portia / Sandrock",
    "developer": "Pathea Games",

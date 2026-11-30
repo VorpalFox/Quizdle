@@ -60,7 +60,8 @@ export function textHair(wikitext: string, skip?: RegExp): { colors: string[], e
 // « purple (in the light novel it's often said her hair is black) »). La couleur doit finir la phrase ou être suivie
 // d'un mot de cheveux (« yellow tips », « pink highlights », « gray in color ») : pas celle d'un accessoire ou d'autre
 // chose (« a brown band », « two blue pins », « a blue tiara », « turquoise leaves », « smoky purple air »).
-const HAIR_SUBJECT = /\b(?:her|his|their|its)\s+hair\s+(?:is|are|was|were)\b([^.!?]*)/gi
+// Une incise entre « hair » et le verbe : « Her hair, kept shoulder-length, is auburn and straight » (Lae'zel)
+const HAIR_SUBJECT = /\b(?:her|his|their|its)\s+hair(?:,[^,.!?]*,)?\s+(?:is|are|was|were)\b([^.!?]*)/gi
 const END_OF_HAIR = /\(|\b(?:eyes?|skin)\b/i
 const SUBJECT_COLOR = new RegExp(String.raw`\b(?:${COLOR_WORDS})\b(?=\s*(?:$|[,;:]|(?:-|\s)(?:and|or|but|with|in|colou?r(?:ed)?|tips?|streaks?|highlights?|dreadlocks|locks|strands|bangs|tint|tone|hue|shade|dyed|ends?)\b))`, 'gi')
 function subjectHair(wikitext: string, skip?: RegExp): { colors: string[], excerpt: string } | null {

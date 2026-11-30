@@ -7,6 +7,10 @@ describe('infobox', () => {
     expect(infobox('{{Character|species = [[File:Nobody.png|20px]] Human / [[Nobody]]}}')?.species).toBe('Human / Nobody')
     expect(infobox('{{Infobox|nationality = {{flag|ch}} Swiss}}')?.nationality).toBe('Swiss')
   })
+
+  it('LienVersUnAutreWiki_SonTexte', () => {
+    expect(infobox('{{Infobox creature|hometown = {{FRWiki|Menzoberranzan}} in {{FRWiki|Northdark}}}}')?.hometown).toBe('Menzoberranzan, Northdark')
+  })
 })
 
 describe('disambiguationTitles', () => {

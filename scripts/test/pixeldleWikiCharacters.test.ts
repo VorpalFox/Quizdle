@@ -165,6 +165,12 @@ describe('textHair', () => {
     expect(textHair('Pauline has dark hair. Later art gives her long brown hair.')?.colors).toEqual(['Brown'])
   })
 
+  it('NuancesEtIncise_LuesAussi', () => {
+    expect(textHair('She wears her dark-brown and reddish-accented hair long and mussed.')?.colors).toEqual(['Brown', 'Red'])
+    expect(textHair('Jaheira wears her silvery-chestnut hair in neatly braided rows.')?.colors).toEqual(['Silver', 'Brown'])
+    expect(textHair('== Appearance ==\nHer hair, kept shoulder-length, is auburn and straight.\n== Other ==\nx')?.colors).toEqual(['Brown', 'Red'])
+  })
+
   it('AccessoireOuCitation_PasLesCheveux', () => {
     expect(textHair('Her fur is tied into a ponytail by a red hair tie.')).toBeNull()
     expect(textHair('{{quote|1=I like blue hair... and blue fire!|2=Gwendolin}} Gwendolin wears goggles.')).toBeNull()
