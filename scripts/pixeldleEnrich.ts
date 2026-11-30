@@ -156,6 +156,10 @@ export function stripImages(text: string): string {
   return text
     .replace(/\[\[\s*(?:file|image|fichier)\s*:[^[\]]*(?:\[\[[^\]]*\]\][^[\]]*)*\]\]/gi, '')
     .replace(/\{\{\s*(?:flag|flagicon|flagdeco|flag icon)\s*\|[^{}]*\}\}/gi, '')
+    // Les liens vers un autre wiki, écrits en modèle : « {{FRWiki|Menzoberranzan}} » (bg3.wiki) → Menzoberranzan
+    .replace(/\{\{\s*(?:frwiki|wp|wikipedia)\s*\|([^|{}]+)(?:\|[^{}]*)?\}\}/gi, '[[$1]]')
+    // Deux liens reliés par « in » : deux lieux (« [[Menzoberranzan]] in [[Northdark]] »)
+    .replace(/\]\]\s+in\s+\[\[/g, ']], [[')
 }
 
 // Mortal Kombat découpe ses valeurs par chronologie (« 1st Timeline: Edenian, 3rd Timeline: Human ») : on retire les
@@ -262,6 +266,8 @@ export interface EnrichReport {
   pageTexts: Map<string, string>
   // id → le wiki et le titre de cette page, pour la relire en entier (cheveux)
   pageRefs: Map<string, { api: string, title: string }>
+  // id → les pages des wikis suivants dont l'infobox n'a pas d'occupation : leur intro en donne peut-être une
+  laterTexts: Map<string, string[]>
 }
 
 // Les franchises dont le wiki couvre d'autres séries (Megami Tensei pour Persona) : un nom peut y être celui d'un
@@ -429,6 +435,7 @@ export async function enrichFromWikis(targets: EnrichTarget[], wikis: Map<string
   const doubtful: string[] = []
   const pageTexts = new Map<string, string>()
   const pageRefs = new Map<string, { api: string, title: string }>()
+  const laterTexts = new Map<string, string[]>()
 
   // Passe par passe : 1er wiki de chaque franchise, puis le 2e pour ce qui reste vide, etc. L'occupation, elle, se cumule
   // sur tous les wikis (champ multiple : plus on en a, plus on recoupe)
@@ -479,6 +486,8 @@ export async function enrichFromWikis(targets: EnrichTarget[], wikis: Map<string
             pageTexts.set(id, pages[bare]!)
             pageRefs.set(id, { api: wiki.api, title: bare })
           }
+          else if (bare)
+            laterTexts.set(id, [...laterTexts.get(id) ?? [], pages[bare]!])
           // Le 1er wiki n'a qu'une page sans infobox : son intro donnera l'occupation
           if (bare && current.get(target)!.attributes[FIRST_WIKI_OCCUPATION] === undefined)
             current.set(target, { ...current.get(target)!, attributes: { ...current.get(target)!.attributes, [FIRST_WIKI_OCCUPATION]: false } })
@@ -496,7 +505,9 @@ export async function enrichFromWikis(targets: EnrichTarget[], wikis: Map<string
           pageRefs.set(entry.id, { api: wiki.api, title })
         }
         const values = infoboxValues(fields, untranslated)
-        const firstWiki = entry.attributes[FIRST_WIKI_OCCUPATION] === undefined ? { [FIRST_WIKI_OCCUPATION]: !isEmpty(values.occupation) } : {}
+        if (pageTexts.get(entry.id) !== pages[title] && isEmpty(values.occupation))
+          laterTexts.set(entry.id, [...laterTexts.get(entry.id) ?? [], pages[title]!])
+        const firstWiki =entry.attributes[FIRST_WIKI_OCCUPATION] === undefined ? { [FIRST_WIKI_OCCUPATION]: !isEmpty(values.occupation) } : {}
         const added = Object.fromEntries(Object.entries(values).flatMap(([key, value]) => {
           if (isEmpty(value))
             return []
@@ -537,5 +548,5 @@ export async function enrichFromWikis(targets: EnrichTarget[], wikis: Map<string
     if (byApi.size > 0)
       console.log()
   }
-  return { entries: targets.map(target => current.get(target)!), byWiki, untranslated, fieldNames, details, doubtful, pageTexts, pageRefs }
+  return { entries: targets.map(target => current.get(target)!), byWiki, untranslated, fieldNames, details, doubtful, pageTexts, pageRefs, laterTexts }
 }
