@@ -135,7 +135,7 @@ const SPECIES_PARTS: Record<string, string[]> = {
   'AI': ['Robot'], 'Half-elf': ['Human', 'Elf'], 'Half-demon': ['Human', 'Demon'], 'Half-giant': ['Human', 'Giant'],
   'Demigod': ['Human', 'Deity'], 'Half-fairy': ['Human', 'Fairy'], 'Fallen angel': ['Angel', 'Demon'], 'Mutant human': ['Human', 'Mutant'],
   'Robot flower': ['Robot', 'Plant'], 'Brush god': ['Deity', 'Wolf'], 'Daedra': ['Daedra', 'Deity'],
-  'Hybrid': ['Human', 'Alien'], 'Forgotling': ['Object', 'Forgotling'],
+  'Hybrid': ['Human', 'Alien'], 'Forgotling': ['Object', 'Forgotling'], 'Traveller': ['Traveller', 'Android'],
 }
 
 // Les animaux gardent leur espèce, plus « Animal » : un renard et un singe se rejoignent
@@ -173,7 +173,7 @@ export function expandSpecies(value: unknown): string[] | null {
 export const NO_HAIR = 'N/A' // = NOT_APPLICABLE du moteur
 const HAIRLESS_SPECIES = new Set(['Robot', 'Animal', 'Monster', 'Mob', 'Insect', 'Plant', 'Object', 'Leviathan', 'Dragon', 'Fish',
   'Zerg', 'Slime', 'Golem', 'Skeleton', 'Koopa', 'Kremling', 'Yoshi', 'Waddle Dee', 'Dark Matter', 'Metroid', 'Parasite', 'Flood',
-  'Salmonid', 'Omnic', 'Pod', 'Coal', 'Toad'])
+  'Salmonid', 'Omnic', 'Pod', 'Coal', 'Toad', 'Gek', 'Korvax', 'Traveller'])
 
 // Les cheveux finaux : ceux trouvés, sinon N/A pour un robot, un animal, une créature (pas s'il est aussi humain)
 export function hairOrNone(hair: unknown, species: unknown): unknown {
@@ -454,12 +454,14 @@ export function translatePlace(label: string): string[] {
 // « Earth » : la science-fiction du système solaire (Mars, la Lune) est aussi notre monde. Plus loin (une planète d'une
 // autre étoile), ce n'est plus le monde réel. « Monde réel » s'ajoute aussi à tout personnage placé dans un lieu réel,
 // pour qu'il croise ceux qui n'ont que lui (United States face à Monde réel : partiel, pas faux). Les franchises qui se
-// passent dans l'espace ajoutent « Lost in the Galaxy » à tous leurs personnages, placés ou non (SPACE_FRANCHISES), et
+// passent dans l'espace ajoutent « Lost in the Galaxy » à tous leurs personnages, placés ou non (SPACE_FRANCHISES), celles
+// en pleine mer « Lost in the Ocean » (OCEAN_FRANCHISES), et
 // celles du mythe de Cthulhu « Mythe de Cthulhu » (MYTHOS_FRANCHISES) : les univers partagés, voir franchiseUniverses.
 // Le monde de la franchise : FRANCHISE_WORLDS, sinon les lieux des autres personnages (franchiseWorld).
 export const REAL_WORLD = 'Monde réel'
 export const SPACE = 'Lost in the Galaxy'
 export const CTHULHU_MYTHOS = 'Mythe de Cthulhu'
+export const OCEAN = 'Lost in the Ocean'
 export type World = 'real' | 'other'
 
 // Les pays d'aujourd'hui (noms anglais d'Intl), ceux d'histoire, et notre système solaire
@@ -503,13 +505,19 @@ export function franchiseWorld(places: (string[] | null)[]): World | null {
   return real === 0 && placed.length >= MIN_PLACED_OTHER ? 'other' : null
 }
 
+// Monde réel ajouté aux lieux de notre monde (« Italy » → Italy, Monde réel). Aussi après les corrections à la main,
+// qui remplacent la nationalité en entier : pas besoin d'y écrire Monde réel
+export function withRealWorld(places: string[]): string[] {
+  return places.some(isRealPlace) && !places.includes(REAL_WORLD) ? [...places, REAL_WORLD] : places
+}
+
 // Les lieux d'un personnage avec son monde : Monde réel ajouté s'il est placé dans notre monde ; sans lieu, Monde réel
 // si sa franchise s'y passe (pas pour un dieu ou un extraterrestre : vide). Les univers partagés de la franchise en
 // plus (Lost in the Galaxy, Mythe de Cthulhu : franchiseUniverses). null si on ne sait rien.
 export function withWorld(places: string[] | null, species: unknown, world: World | null, universes: readonly string[] = []): string[] | null {
   const spaced = (list: string[]) => [...list, ...universes.filter(universe => !list.includes(universe))]
   if (places && places.length > 0)
-    return spaced(places.some(isRealPlace) && !places.includes(REAL_WORLD) ? [...places, REAL_WORLD] : places)
+    return spaced(withRealWorld(places))
   const list = Array.isArray(species) ? species.map(String) : []
   const ours = list.length === 0 || list.some(name => OUR_WORLD_SPECIES.has(name))
   const found = spaced(world === 'real' && ours ? [REAL_WORLD] : [])
@@ -551,9 +559,14 @@ export const SPACE_FRANCHISES = new Set([
 // propre univers (Dredge, Amnesia, Dead Space). À compléter à la main, rien dans Wikidata ne les repère bien.
 export const MYTHOS_FRANCHISES = new Set(['Call of Cthulhu', 'The Sinking City', 'Sundered'])
 
+// Les franchises qui se passent en pleine mer (îles, bateaux), loin de tout pays : Lost in the Ocean pour tous, comme
+// Lost in the Galaxy (validé avec FX)
+export const OCEAN_FRANCHISES = new Set(['Dredge', 'Subnautica', 'BioShock'])
+
 // Les univers partagés d'une franchise, ajoutés aux lieux de tous ses personnages
 export function franchiseUniverses(franchise: string): string[] {
-  return [...SPACE_FRANCHISES.has(franchise) ? [SPACE] : [], ...MYTHOS_FRANCHISES.has(franchise) ? [CTHULHU_MYTHOS] : []]
+  return [...SPACE_FRANCHISES.has(franchise) ? [SPACE] : [], ...OCEAN_FRANCHISES.has(franchise) ? [OCEAN] : [],
+    ...MYTHOS_FRANCHISES.has(franchise) ? [CTHULHU_MYTHOS] : []]
 }
 
 // --- Occupation ---
@@ -709,7 +722,8 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/doctor|physician|surgeon|nurse|medic\b|first responder|paramedic|healer|caregiver/, 'Doctor'],
   [/streamer|influencer|youtuber/, 'Artist'],
   // Crime
-  [/assassin|hitman|contract killer/, 'Assassin'],
+  // Deathbringer : les guerriers et assassins d'élite de Bhaal (Forgotten Realms), Fighter par la famille d'Assassin
+  [/assassin|hitman|contract killer|deathbringer/, 'Assassin'],
   [/serial killer|murderer|killer/, 'Killer'],
   [/thief|burglar|robber|pickpocket|fence|swindler|con artist|fraud/, 'Thief'],
   [/pirate|smuggler/, 'Pirate'],
@@ -725,7 +739,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/sailor|navigator|boat captain|seaman|lord admiral/, 'Sailor'],
   [/\bspy\b|^agent|operative|informant|interrogator|mi6/, 'Spy'],
   [/soldier|army|navy|marine|military|commander|^general$|general of|admiral|captain|corporal|sergeant|lieutenant|colonel|\bmajor\b|officer|warlord|warmonger|seals|s\.t\.a\.r\.s|u\.b\.c\.s|bsaa|tekken force|squire|serviceman/, 'Soldier'],
-  [/martial artist|fighter|boxer|wrestler|luchador|gladiator|brawler|karate|kung fu|thunderdome/, 'Fighter'],
+  [/martial artist|fighter|boxer|wrestler|luchador|gladiator|brawler|karate|kung fu|thunderdome|\bspunky\b/, 'Fighter'],
   [/knight|paladin|templar/, 'Knight'],
   [/samurai|ronin/, 'Samurai'],
   [/swordsman|swordswoman|swordmaster|blademaster/, 'Swordsman'],
@@ -739,7 +753,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   // Pouvoir
   // Au pluriel aussi : « the last of the Slayer Kings » (Ungrim Ironfist, Warhammer)
   [/\bkings?\b|\bqueens?\b|emperor|empress|monarch|sultan|pharaoh|exalt|head of state|tyrant|dictator|maharajah/, 'Royalty'],
-  [/prince|princess|duke|duchess|count\b|countess|marquess|^baron|lord|lady|noble|royal|socialite|sheikh/, 'Noble'],
+  [/prince|princess|duke|duchess|count\b|countess|marquess|^baron|(?<!land)lord|(?<!land)lady|noble|royal|socialite|sheikh/, 'Noble'],
   // Le chef d'un clan ou d'une tribu, pas un simple membre (« Yo-kai of the Charming tribe », Jibanyan)
   [/chieftain|warchief|chief of the|^(?:clan|tribe)$|\b(?:leader|head|chief|elder) of (?:the |a |his |her )?[\w' -]*\b(?:clan|tribe)\b/, 'Clan leader'],
   [/politician|president|mayor|governor|minister|senator|ambassador|diplomat|head of government|government|bailiff|vizier|council+or/, 'Politician'],
@@ -762,7 +776,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/student|pupil/, 'Student'],
   [/athlete|player|racer|racing|apex games|scout leader|yoga/, 'Athlete'],
   // Arts, médias
-  [/singer|songstress|musician|guitarist|drummer|\bdj\b|rock ?star|punk|rocker|bard|idol/, 'Musician'],
+  [/singer|songstress|musician|guitarist|drummer|\bdj\b|rock ?star|\bpunk\b|rocker|bard|idol/, 'Musician'],
   [/actor|actress|filmmaker|director of films|tv personality|entertainer|performer|harlequin|clown|stage show/, 'Actor'],
   [/journalist|reporter|correspondent|columnist|interviewer|editor/, 'Journalist'],
   [/writer|author|novelist|poet/, 'Writer'],
@@ -775,7 +789,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   // Le barman à part, Serveur en plus (occupationFamilies.ts) ; le patron du bar aussi (Gabriele Mirai, Saturnalia)
   [/bartender|barmaid|barman|bar owner|bar keeper|barkeep/, 'Bartender'],
   [/waiter|waitress|dishwasher/, 'Waiter'],
-  [/merchant|vendor|shopkeeper|trader|seller|store|shop|florist|haberdasher|milliner/, 'Merchant'],
+  [/merchant|vendor|shopkeeper|trader|seller|store|\bshop\b|florist|haberdasher|milliner/, 'Merchant'],
   [/farmer|farmhand|rancher|ranch hand|gardener|fisherman|cowboy|herbalist/, 'Farmer'],
   [/\bmaid\b|butler|servant|housekeeper|house-elf|valet|nanny|house cleaning|cleaner|caretaker/, 'Servant'],
   [/driver|chauffeur|courier|delivery|conductor|mover/, 'Driver'],
@@ -883,6 +897,22 @@ const OCCUPATION_MERGES: Record<string, string | null> = {
 
 // Les occupations finales d'un personnage : regroupées, puis leur famille (Épéiste + Combattant, Tireur…), la même table
 // que l'Animedle et le Weebdle (occupationFamilies.ts), sans doublon
+// Le titre en tête du nom, ou d'un alias qui finit par le nom (« Priest Entity Nada », « Constable Neyla ») : son
+// occupation, en tout dernier recours. Pas « Lord of Games » : un titre est suivi d'un nom. Les faux positifs
+// (« Photoshop Flowey ») se corrigent au cas par cas.
+export function nameTitleOccupations(name: string, aliases: readonly string[] = []): string[] {
+  for (const candidate of [name, ...aliases.filter(alias => alias.endsWith(` ${name}`))]) {
+    const [title, next] = candidate.split(/\s+/)
+    // « Dr. » / « Doctor » : déjà Scientifique par doctorRole (fetchPixeldle.ts), le savant plus souvent que le médecin
+    if (!title || !next || /^(?:of|the|de|du|des)$/i.test(next) || /^(?:dr\.?|doctor|docteur)$/i.test(title))
+      continue
+    const found = translateOccupation(title.replace(/\.$/, ''))
+    if (found)
+      return [found]
+  }
+  return []
+}
+
 export function mergeOccupations(value: unknown): string[] | null {
   const list = (Array.isArray(value) ? value : value ? [value] : []).map(String)
     .map(name => name in OCCUPATION_MERGES ? OCCUPATION_MERGES[name] : name)

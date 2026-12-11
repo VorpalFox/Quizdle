@@ -110,9 +110,49 @@
   "wiki-kirby-kracko",
   "wiki-kirby-queen-sectonia",
   "wiki-kirby-the-three-mage-sisters",
-  "wiki-kirby-marx"
+  "wiki-kirby-marx",
+  "Q3605971",
+  "Q124344976",
+  "Q112660812",
+  "Q3217957",
+  "Q120766594",
+  "avatar-baldurs-gate",
+  "Q114353574",
+  "Q114353670",
+  "Q114353680",
+  "Q114353557",
+  "Q114353559",
+  "Q114353571",
+  "Q114353579",
+  "Q114353654",
+  "Q114351851",
+  "Q114351862",
+  "Q114353558",
+  "Q114353566",
+  "Q114353572",
+  "Q114353585",
+  "Q114353655",
+  "Q11294748",
+  "Q11308833",
+  "Q65115340",
+  "Q101210245",
+  "wiki-saturnalia-idir-izem",
+  "wiki-saturnalia-tecla-murgia",
+  "Q73152840"
  ],
  "edit": {
+  "Q104901351": {
+   "_nom": "Steve"
+  },
+  "Q7940668": {
+   "_nom": "Volothamp Geddarm",
+   "aliases": [
+    "Volo",
+    "Volothamp",
+    "Geddarm",
+    "Geddarm Volothamp"
+   ]
+  },
   "Q136269347": {
    "_nom": "Wise"
   },
@@ -596,7 +636,13 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "nationality": [
+    "Italy"
+   ],
+   "hair": [
+    "Blond"
+   ]
   },
   "wiki-saturnalia-paul-izem": {
    "_raison": "humain",
@@ -604,7 +650,10 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "hair": [
+    "Black"
+   ]
   },
   "wiki-saturnalia-claudia-mirai": {
    "_raison": "humaine",
@@ -612,7 +661,14 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "hair": [
+    "Black"
+   ],
+   "occupation": [
+    "Unemployed",
+    "Revolutionary"
+   ]
   },
   "wiki-saturnalia-sergio-aulas": {
    "_raison": "humain",
@@ -620,7 +676,10 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "hair": [
+    "Black"
+   ]
   },
   "wiki-green-hell-jake-higgins": {
    "_nom": "Jake Higgins",
@@ -729,92 +788,6 @@
    "_raison": "robot de la coop",
    "gender": "Genderless"
   },
-  "wiki-saturnalia-the-creature": {
-   "_raison": "le monstre",
-   "name": "La Créature",
-   "aliases": [
-    "The Creature",
-    "Créature"
-   ],
-   "gender": "Genderless",
-   "species": {
-    "plus": [
-     "Monster"
-    ]
-   }
-  },
-  "wiki-saturnalia-gabriele-mirai": {
-   "_raison": "père de Claudia",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-umberto-aulas": {
-   "_raison": "père de Sergio",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-damiano-orsi": {
-   "_raison": "sacristain",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-bruno-bissani": {
-   "_raison": "seigneur du château",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-eliana-murgia": {
-   "_raison": "sœur de Tecla",
-   "gender": "Female",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-mara-mirai": {
-   "_raison": "tante de Claudia",
-   "gender": "Female",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-leone": {
-   "_raison": "mineur",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-rupert-crowley": {
-   "_raison": "pilote de la RAF",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
   "wiki-chernobylite-semonov": {
    "_raison": "professeur",
    "occupation": {
@@ -888,7 +861,10 @@
      "Korvax"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Cleric"
+   ]
   },
   "wiki-no-man-s-sky-specialist-polo": {
    "_raison": "titre gek dans le nom ; le wiki dit « they »",
@@ -901,7 +877,10 @@
      "Gek"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Guide"
+   ]
   },
   "wiki-no-man-s-sky-null": {
    "_raison": "nom de page « -null- » ; le wiki dit « they »",
@@ -924,7 +903,10 @@
      "Traveller"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Adventurer"
+   ]
   },
   "wiki-no-man-s-sky-apollo": {
    "_raison": "un Voyageur au corps robotisé ; le wiki dit « they »",
@@ -933,7 +915,10 @@
      "Traveller"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Adventurer"
+   ]
   },
   "wiki-no-man-s-sky-the-atlas": {
    "_raison": "entité cosmique",
@@ -947,7 +932,10 @@
     "plus": [
      "Deity"
     ]
-   }
+   },
+   "hair": [
+    "N/A"
+   ]
   },
   "wiki-chernobylite-sashko": {
    "species": {
@@ -971,20 +959,6 @@
    }
   },
   "wiki-chernobylite-anton": {
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-idir-izem": {
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-tecla-murgia": {
    "species": {
     "plus": [
      "Human"
@@ -3166,70 +3140,8 @@
    "_nom": "Enderman",
    "gender": "Genderless"
   },
-  "Q114353574": {
-   "_nom": "Pig",
-   "gender": "Genderless"
-  },
-  "Q114353670": {
-   "_nom": "Skeleton",
-   "gender": "Genderless"
-  },
-  "Q114353680": {
-   "_nom": "Wither Skeleton",
-   "gender": "Genderless"
-  },
-  "Q114353557": {
-   "_nom": "Chicken",
-   "gender": "Genderless"
-  },
-  "Q114353559": {
-   "_nom": "Cow",
-   "gender": "Genderless"
-  },
-  "Q114353571": {
-   "_nom": "Mooshroom",
-   "gender": "Genderless"
-  },
-  "Q114353579": {
-   "_nom": "sheep",
-   "gender": "Genderless"
-  },
-  "Q114353654": {
-   "_nom": "Ghast",
-   "gender": "Genderless"
-  },
   "Q114353682": {
    "_nom": "Zombie",
-   "gender": "Genderless"
-  },
-  "Q114351851": {
-   "_nom": "Bee",
-   "gender": "Genderless",
-   "_raison": "année : Minecraft 1.15 (abeilles)",
-   "year": 2019
-  },
-  "Q114351862": {
-   "_nom": "Zombified Piglin",
-   "gender": "Genderless"
-  },
-  "Q114353558": {
-   "_nom": "Cod",
-   "gender": "Genderless"
-  },
-  "Q114353566": {
-   "_nom": "Glow Squid",
-   "gender": "Genderless"
-  },
-  "Q114353572": {
-   "_nom": "Ocelot",
-   "gender": "Genderless"
-  },
-  "Q114353585": {
-   "_nom": "Tropical Fish",
-   "gender": "Genderless"
-  },
-  "Q114353655": {
-   "_nom": "Guardian",
    "gender": "Genderless"
   },
   "Q115856840": {
@@ -4260,6 +4172,17 @@
     "moins": [
      "Frog"
     ]
+   },
+   "occupation": [
+    "Servant"
+   ]
+  },
+  "Q3260247": {
+   "_nom": "Louie",
+   "occupation": {
+    "moins": [
+     "Worker"
+    ]
    }
   },
   "Q2609744": {
@@ -4977,13 +4900,33 @@
     ]
    }
   },
-  "wiki-dredge-last-fisherman": {
-   "_nom": "Last Fisherman",
-   "occupation": {
+  "wiki-dredge-fisherman": {
+   "_nom": "Fisherman",
+   "nationality": {
     "plus": [
-     "Sailor"
+     "Greater Marrow"
     ]
-   }
+   },
+   "hair": [
+    "Black"
+   ],
+   "occupation": [
+    "Farmer"
+   ]
+  },
+  "wiki-dredge-old-mayor": {
+   "_nom": "Old Mayor",
+   "nationality": {
+    "plus": [
+     "Little Marrow"
+    ]
+   },
+   "hair": [
+    "Black"
+   ],
+   "occupation": [
+    "Politician"
+   ]
   },
   "wiki-pillars-of-eternity-tekehu": {
    "_nom": "Tekēhu"
@@ -5681,6 +5624,130 @@
   }
  },
  "add": [
+  {
+   "id": "wiki-minecraft-ender-dragon",
+   "name": "Ender Dragon",
+   "aliases": [
+    "Dragon",
+    "Dragon de l'Ender"
+   ],
+   "attributes": {
+    "gender": "Genderless",
+    "species": [
+     "Mob"
+    ],
+    "nationality": [
+     "The End"
+    ],
+    "occupation": [
+     "Predator"
+    ],
+    "hair": [
+     "N/A"
+    ],
+    "franchise": "Minecraft",
+    "developer": "Mojang",
+    "genres": [
+     "Action-adventure",
+     "Survival",
+     "Sandbox"
+    ],
+    "year": 2011
+   }
+  },
+  {
+   "id": "wiki-baldurs-gate-boo",
+   "name": "Boo",
+   "aliases": [
+    "Bouh"
+   ],
+   "attributes": {
+    "gender": "Male",
+    "species": [
+     "Hamster",
+     "Animal"
+    ],
+    "nationality": [
+     "Rashemen",
+     "Baldur's Gate",
+     "Sword Coast"
+    ],
+    "occupation": [
+     "Companion"
+    ],
+    "hair": [
+     "N/A"
+    ],
+    "franchise": "Baldur's Gate",
+    "developer": "BioWare",
+    "genres": [
+     "RPG"
+    ],
+    "year": 1998
+   }
+  },
+  {
+   "id": "wiki-baldurs-gate-halsin",
+   "name": "Halsin",
+   "aliases": [],
+   "attributes": {
+    "gender": "Male",
+    "species": [
+     "Elf"
+    ],
+    "nationality": [
+     "Emerald Grove",
+     "Sword Coast",
+     "Western Heartlands"
+    ],
+    "occupation": [
+     "Mage",
+     "Leader"
+    ],
+    "hair": [
+     "Brown"
+    ],
+    "franchise": "Baldur's Gate",
+    "developer": "Larian Studios",
+    "genres": [
+     "RPG"
+    ],
+    "year": 2023
+   }
+  },
+  {
+   "id": "wiki-baldurs-gate-orin",
+   "name": "Orin",
+   "aliases": [
+    "Orin the Red",
+    "Orin la Rouge"
+   ],
+   "attributes": {
+    "gender": "Female",
+    "species": [
+     "Changeling"
+    ],
+    "nationality": [
+     "Baldur's Gate",
+     "Sword Coast"
+    ],
+    "occupation": [
+     "Assassin",
+     "Cleric",
+     "Criminal",
+     "Fighter"
+    ],
+    "hair": [
+     "Blond"
+    ],
+    "franchise": "Baldur's Gate",
+    "developer": "Larian Studios",
+    "genres": [
+     "RPG"
+    ],
+    "year": 2023
+   }
+  },
   {
    "id": "twnd-jun",
    "name": "Jun",
@@ -6658,7 +6725,9 @@
      "Traveller"
     ],
     "gender": "Player's choice",
-    "occupation": null,
+    "occupation": [
+     "Adventurer"
+    ],
     "year": 2016,
     "franchise": "No Man's Sky"
    }
@@ -7704,23 +7773,6 @@
    ],
    "limit": 20
   },
-  "Saturnalia": {
-   "_raison": "la Créature hors de la catégorie ; les PNJ (fiches d'indices) n'ont pas de sexe dans le wiki",
-   "pages": [
-    "The Creature"
-   ],
-   "preferred": [
-    "Gabriele Mirai",
-    "Umberto Aulas",
-    "Damiano Orsi",
-    "Bruno Bissani",
-    "Eliana Murgia",
-    "Mara Mirai",
-    "Leone",
-    "Rupert Crowley"
-   ],
-   "limit": 15
-  },
   "Chernobylite": {
    "_raison": "la catégorie ne range que 2 personnages",
    "pages": [
@@ -8432,7 +8484,6 @@
   },
   "Saturnalia": {
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy"
    ]
@@ -8460,6 +8511,8 @@
   }
  },
  "limits": {
-  "Zenless Zone Zero": 6
+  "Zenless Zone Zero": 6,
+  "Dredge": 2,
+  "Minecraft": 5
  }
 }

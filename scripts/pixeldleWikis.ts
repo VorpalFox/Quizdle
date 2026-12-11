@@ -18,6 +18,9 @@ const MIN_SHARE = 0.4
 const MIN_LINKS = 3
 // Un wiki plus petit est une coquille vide (zenlesszonezero.wiki.gg : 0 article)
 const MIN_ARTICLES = 10
+// Le wiki Fandom cité par au moins cette part des personnages tirés, quand ce n'est pas déjà celui de la franchise : il
+// s'ajoute en dernier pour remplir les cases vides (forgottenrealms pour Baldur's Gate, dont le wiki n'a pas BG3)
+const CHARACTER_WIKI_SHARE = 0.7
 
 // Le wiki Fandom choisi à la main, quand Wikidata ne le donne pas et que le titre ne le devine pas
 const FANDOM_WIKIS: Record<string, string> = {
@@ -54,7 +57,9 @@ const FANDOM_WIKIS: Record<string, string> = {
 const ALTERNATIVE_FIRST = new Set(['Warcraft', 'The Elder Scrolls', 'Guilty Gear', 'Splatoon', 'Pikmin', 'Deep Rock Galactic',
   'Super Mario', 'Donkey Kong', 'Wario', 'Minecraft', 'Team Fortress',
   // Pas d'infobox de personnage, ni d'un côté ni de l'autre : le plus actif d'abord
-  'ARK', 'Satisfactory', 'Hunt: Showdown', 'Blue Prince'])
+  'ARK', 'Satisfactory', 'Hunt: Showdown', 'Blue Prince',
+  // bg3.wiki a presque tous les persos (BG1 et BG2 compris), avec leur ville et leur apparence ; le Fandom n'a que BG1 et BG2
+  "Baldur's Gate"])
 // Fandom d'abord, choisi alors qu'un autre wiki est plus actif : le wiki officiel de LoL n'a que le gameplay, pas le lore
 const FANDOM_FIRST = new Set(['League of Legends'])
 
@@ -83,6 +88,7 @@ const OTHER_WIKIS: Record<string, string> = {
   'League of Legends': 'https://wiki.leagueoflegends.com/en-us/api.php',
   'Hollow Knight': 'https://hollowknight.wiki/api.php',
   'Warhammer': 'https://warhammerfantasy.fandom.com/api.php',
+  "Baldur's Gate": 'https://bg3.wiki/w/api.php',
 }
 
 export interface Wiki {
@@ -96,6 +102,9 @@ export interface Wiki {
   source: string
   // l'adresse de son API
   api: string
+  // Lu seulement à la page que Wikidata donne pour chaque personnage (P6262), sans chercher par nom ni y tirer de
+  // personnages : un wiki plus large que la franchise (characterWiki)
+  linkedOnly?: boolean
 }
 
 export interface FranchiseWikis {
@@ -103,6 +112,8 @@ export interface FranchiseWikis {
   fandomFr: Wiki | null
   wikigg: Wiki | null
   other: Wiki | null
+  // Le wiki que citent la plupart des personnages tirés (CHARACTER_WIKI_SHARE), en dernier dans l'ordre
+  characterWiki: Wiki | null
   // Les wikis à interroger, dans l'ordre (sans le Fandom FR : presque vides, 0 à 2 contributeurs)
   order: Wiki[]
 }
@@ -171,6 +182,23 @@ function citedWikis(characterLinks: Map<string, string[]>): Map<string, Map<stri
   return result
 }
 
+// Le wiki Fandom que citent au moins CHARACTER_WIKI_SHARE des personnages tirés, parmi ceux propres à la franchise
+// (`allowed` : MIN_SHARE, pas gamicus ni villains), hors langues et wikis déjà dans l'ordre
+async function mostCitedWiki(chosenLinks: string[][], allowed: string[], order: Wiki[]): Promise<Wiki | null> {
+  if (chosenLinks.length === 0)
+    return null
+  const taken = new Set(order.map(wiki => wiki.api))
+  const characters = new Map<string, number>()
+  for (const links of chosenLinks) {
+    for (const wiki of new Set(links.map(link => link.split(':')[0]!.toLowerCase())))
+      characters.set(wiki, (characters.get(wiki) ?? 0) + 1)
+  }
+  const candidates = [...characters].filter(([wiki, count]) => allowed.includes(wiki) && !isLanguage(wiki) && !taken.has(fandomApi(wiki))
+    && count / chosenLinks.length >= CHARACTER_WIKI_SHARE).toSorted((a, b) => b[1] - a[1])
+  const found = await first(candidates.map(([wiki, count]) => ({ wiki, source: `personnages (${count}/${chosenLinks.length} tirés)` })), fandomApi)
+  return found ? { ...found, linkedOnly: true } : null
+}
+
 async function first(candidates: { wiki: string, source: string }[], api: (wiki: string) => string): Promise<Wiki | null> {
   for (const { wiki, source } of candidates) {
     const info = await siteinfo(api(wiki), wiki)
@@ -181,7 +209,8 @@ async function first(candidates: { wiki: string, source: string }[], api: (wiki:
 }
 
 // `wikidataWikis` : les P4073 de la franchise et de ses jeux. `characterLinks` : les P6262 de ses personnages.
-export async function findWikis(franchises: { title: string, wikidataWikis: string[], characterLinks: string[] }[]): Promise<Map<string, FranchiseWikis>> {
+// `chosenLinks` : ceux de chaque personnage tiré, pour son wiki le plus cité (characterWiki)
+export async function findWikis(franchises: { title: string, wikidataWikis: string[], characterLinks: string[], chosenLinks: string[][] }[]): Promise<Map<string, FranchiseWikis>> {
   const cited = citedWikis(new Map(franchises.map(({ title, characterLinks }) => [title, characterLinks])))
   const totals = new Map<string, number>()
   for (const counts of cited.values()) {
@@ -190,7 +219,7 @@ export async function findWikis(franchises: { title: string, wikidataWikis: stri
   }
 
   const result = new Map<string, FranchiseWikis>()
-  for (const [index, { title, wikidataWikis }] of franchises.entries()) {
+  for (const [index, { title, wikidataWikis, chosenLinks }] of franchises.entries()) {
     process.stdout.write(`\rWikis : ${index + 1}/${franchises.length} franchises`.padEnd(60))
     const counts = [...cited.get(title)!].filter(([wiki, count]) => count >= MIN_LINKS && count / totals.get(wiki)! >= MIN_SHARE).toSorted((a, b) => b[1] - a[1])
     const byFrequency = (list: string[]) => [...list.reduce((map, wiki) => map.set(wiki, (map.get(wiki) ?? 0) + 1), new Map<string, number>())]
@@ -211,8 +240,9 @@ export async function findWikis(franchises: { title: string, wikidataWikis: stri
     const wikigg = await first(guesses(title).slice(0, 4).map(wiki => ({ wiki, source: 'titre' })), wiki => `https://${wiki}.wiki.gg/api.php`)
     const other = OTHER_WIKIS[title] ? await first([{ wiki: OTHER_WIKIS[title]!, source: 'table' }], wiki => wiki) : null
     const alternatives = [wikigg, other].filter((wiki): wiki is Wiki => Boolean(wiki))
-    const order = ALTERNATIVE_FIRST.has(title) ? [...alternatives, fandom] : [fandom, ...alternatives]
-    result.set(title, { fandom, fandomFr, wikigg, other, order: order.filter((wiki): wiki is Wiki => Boolean(wiki)) })
+    const order = (ALTERNATIVE_FIRST.has(title) ? [...alternatives, fandom] : [fandom, ...alternatives]).filter((wiki): wiki is Wiki => Boolean(wiki))
+    const characterWiki = await mostCitedWiki(chosenLinks, counts.map(([wiki]) => wiki), order)
+    result.set(title, { fandom, fandomFr, wikigg, other, characterWiki, order: [...order, ...characterWiki ? [characterWiki] : []] })
   }
   console.log()
   return result

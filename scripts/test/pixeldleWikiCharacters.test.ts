@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { characterName, DEVELOPMENT, citedYear, introText, templateGames, isCharacterCategory, isCharacterPage, introAlignment, introFunction, introRoles, listedCharacters, pronounGender, sameCharacter, textHair } from '../pixeldleWikiCharacters.js'
+import { characterName, DEVELOPMENT, citedYear, introText, templateGames, isCharacterCategory, isCharacterPage, introAlignment, introFunction, introRoles, listedCharacters, pageIntro, pronounGender, sameCharacter, textHair } from '../pixeldleWikiCharacters.js'
 
 describe('pages des personnages', () => {
   it('retire la précision entre parenthèses du nom', () => {
@@ -165,6 +165,12 @@ describe('textHair', () => {
     expect(textHair('Pauline has dark hair. Later art gives her long brown hair.')?.colors).toEqual(['Brown'])
   })
 
+  it('NuancesEtIncise_LuesAussi', () => {
+    expect(textHair('She wears her dark-brown and reddish-accented hair long and mussed.')?.colors).toEqual(['Brown', 'Red'])
+    expect(textHair('Jaheira wears her silvery-chestnut hair in neatly braided rows.')?.colors).toEqual(['Silver', 'Brown'])
+    expect(textHair('== Appearance ==\nHer hair, kept shoulder-length, is auburn and straight.\n== Other ==\nx')?.colors).toEqual(['Brown', 'Red'])
+  })
+
   it('AccessoireOuCitation_PasLesCheveux', () => {
     expect(textHair('Her fur is tied into a ponytail by a red hair tie.')).toBeNull()
     expect(textHair('{{quote|1=I like blue hair... and blue fire!|2=Gwendolin}} Gwendolin wears goggles.')).toBeNull()
@@ -250,5 +256,22 @@ The Valkyries were founded by soldiers.
 
   it('rien sans infobox', () => {
     expect(listedCharacters("'''Bob''' is a character.")).toEqual([])
+  })
+})
+
+describe('pageIntro', () => {
+  it('SansIntro_DescriptionDuModèle', () => {
+    const clueBox = '\n{{ClueBox\n| name = {{PAGENAME}}\n| description = A geologist assaying viability of Gravoi\'s mines.\n| location = The Villa\n}}\n\n{{CharacterQuote\n|text="Smart, kind."\n}}'
+    expect(introRoles(pageIntro(clueBox))).toEqual(["geologist assaying viability of Gravoi's mines"])
+    const twoSentences = '{{ClueBox\n| description = Sergio\'s father. One of the old miners of Gravoi.\n}}'
+    expect(introRoles(pageIntro(twoSentences))).toContain('old miners of Gravoi')
+  })
+
+  it('AvecIntro_DescriptionIgnorée', () => {
+    expect(pageIntro('{{Infobox\n| description = A pilot.\n}}\nBob is a farmer.')).toBe('Bob is a farmer.')
+  })
+
+  it('PhraseAvecVerbe_PasDePréfixe', () => {
+    expect(pageIntro('{{Box\n| description = A homeless man. He is dirty.\n}}')).toBe('It is A homeless man. He is dirty.')
   })
 })

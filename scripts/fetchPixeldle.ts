@@ -50,11 +50,11 @@ import { pixeldle } from '../src/subjects/pixeldle/index.js'
 import { applyManual, finishManual, manualFile, readManual } from '../src/subjects/manual.js'
 import { aliases, uniqueNameParts, type CharacterName } from './anilist.js'
 import { wikidataGender, wikidataHair, wikidataOccupation } from './wikidata.js'
-import { FRANCHISE_DEVELOPERS, FRANCHISE_GENRES, FRANCHISE_WORLDS, REAL_WORLD, expandSpecies, franchiseUniverses, franchiseWorld, hairOrNone, mergeOccupations, occupationOrChoice, translateDeveloper, translateGender, translateGenre, translateOccupation, translatePlace, translateSpecies, withWorld } from './pixeldleTranslate.js'
+import { FRANCHISE_DEVELOPERS, FRANCHISE_GENRES, FRANCHISE_WORLDS, REAL_WORLD, expandSpecies, franchiseUniverses, franchiseWorld, hairOrNone, mergeOccupations, nameTitleOccupations, occupationOrChoice, translateDeveloper, translateGender, translateGenre, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from './pixeldleTranslate.js'
 import { findWikis, wikisRecap } from './pixeldleWikis.js'
 import { AFFILIATIONS, cumulatedOccupations, enrichFromWikis, FIRST_WIKI_OCCUPATION, INTERNAL_SPECIES, NAME_TITLE } from './pixeldleEnrich.js'
 import { fillUnknowns } from './unknownValues.js'
-import { citedGame, DEVELOPMENT, fullPages, introAlignment, introFunction, introRoles, introText, pageGames, textHair, wikiCharacters, type WikiCharacter } from './pixeldleWikiCharacters.js'
+import { citedGame, DEVELOPMENT, fullPages, introAlignment, introFunction, introRoles, introText, pageGames, pageIntro, textHair, wikiCharacters, type WikiCharacter } from './pixeldleWikiCharacters.js'
 import { fetchCharacters, fetchClasses, fetchEnglishLabels, fetchFandomWikiIds, fetchFranchises, fetchGames, fetchLabels, fetchNames, type Character, type Game } from './pixeldleWikidata.js'
 
 const MAX_PER_FRANCHISE = 20
@@ -453,6 +453,7 @@ const wikis = await findWikis(franchises.map(franchise => ({
   title: franchise.title,
   wikidataWikis: [franchise.wikidataId, ...franchiseGames.get(franchise)!].flatMap(id => fandomIds[id] ?? []),
   characterLinks: [...linked.get(franchise)!.keys()].flatMap(id => characters[id]?.claims.fandom ?? []),
+  chosenLinks: selections.find(selection => selection.franchise === franchise)!.chosen.map(candidate => candidate.character.claims.fandom ?? []),
 })))
 const enriched = await enrichFromWikis(selections.flatMap(({ franchise, chosen }) => chosen.map(candidate => {
   const { labels: names, aliases: alternative } = candidate.character
@@ -486,7 +487,8 @@ for (const franchise of franchises) {
   const chosen: WikiCharacter[] = []
   const settings = manual.wikis?.[franchise.title] ?? {}
   const target = settings.limit ?? WIKI_TARGET
-  for (const wiki of wikis.get(franchise.title)?.order ?? []) {
+  // Pas le wiki plus large que citent les personnages (linkedOnly) : il a ceux d'autres jeux
+  for (const wiki of (wikis.get(franchise.title)?.order ?? []).filter(wiki => !wiki.linkedOnly)) {
     process.stdout.write(`\rPersonnages des wikis : ${franchise.title} (${wiki.id})`.padEnd(80))
     // Retiré à la main (exclude) : sa place revient au suivant
     const result = await wikiCharacters(wiki, target - inFranchise.length - chosen.length, known, wikiUntranslated, name => excludedIds.has(wikiId(franchise, name)), settings)
@@ -643,9 +645,10 @@ const withTextHair = (entry: Entry): Entry => textHairs.has(entry.id) ? { ...ent
 // L'occupation que l'infobox ne donne pas : tirée de l'introduction de la page (« X is a Vietnam veteran »), à relire.
 // Pas celles corrigées à la main.
 const introsById = new Map([
-  ...[...enriched.pageTexts].map(([id, text]) => [id, introText(text)] as const),
+  ...[...enriched.pageTexts].map(([id, text]) => [id, pageIntro(text)] as const),
   ...fromWikis.flatMap(({ franchise, chosen }) => chosen.map(({ name, games }) => [wikiId(franchise, name), games.intro?.[0] ?? ''] as const)),
 ])
+const laterIntros = new Map([...enriched.laterTexts, ...wikiEnriched.laterTexts].map(([id, texts]) => [id, texts.map(pageIntro)] as const))
 const occupationExcerpts: string[] = []
 const entityRoles: string[] = []
 const ENTITY_SPECIES = new Set(['Deity', 'Demon', 'Angel'])
@@ -661,6 +664,13 @@ const withIntroOccupation = (entry: Entry): Entry => {
     return { roles, occupation: [...new Set(roles.map(translateOccupation).filter((name): name is string => Boolean(name)))] }
   }
   let { roles, occupation } = entry.attributes[FIRST_WIKI_OCCUPATION] === true ? { roles: [], occupation: [] as string[] } : fromIntro(introsById.get(entry.id) ?? '')
+  // Et l'intro des pages des wikis suivants dont l'infobox n'a pas d'occupation (« a powerful Deathbringer », Sarevok sur
+  // forgottenrealms, après bg3.wiki)
+  for (const later of laterIntros.get(entry.id) ?? []) {
+    const found = fromIntro(later)
+    roles = [...roles, ...found.roles]
+    occupation = [...new Set([...occupation, ...found.occupation])]
+  }
   let source = ''
   if (occupation.length > 0 && known.length > 0) {
     const merged = cumulatedOccupations(known, occupation)
@@ -674,8 +684,10 @@ const withIntroOccupation = (entry: Entry): Entry => {
     ({ roles, occupation } = fromIntro(wikipediaIntros.get(entry.id)!))
     source = WIKIPEDIA
   }
-  // Rien dans l'intro : le titre de noblesse du nom (« Lord Hammond »), en tout dernier recours
-  const titled = (entry.attributes[NAME_TITLE] as string[] | null | undefined) ?? []
+  // Rien dans l'intro : le titre de noblesse du nom de l'infobox (« Lord Hammond »), sinon le titre en tête du nom ou
+  // d'un alias (« Priest Entity Nada »), en tout dernier recours
+  const nobleTitle = (entry.attributes[NAME_TITLE] as string[] | null | undefined) ?? []
+  const titled = nobleTitle.length > 0 ? nobleTitle : nameTitleOccupations(entry.name, entry.aliases)
   if (occupation.length === 0 && titled.length > 0)
     return { ...entry, attributes: { ...entry.attributes, occupation: titled } }
   if (occupation.length === 0)
@@ -700,7 +712,7 @@ const finished = manualApplied.entries.map(entry => {
 })
 
 // La nationalité vide : Monde réel si la franchise s'y passe, vide sinon, et les univers
-// partagés (Lost in the Galaxy, Mythe de Cthulhu) pour tous, voir withWorld
+// partagés (Lost in the Galaxy, Lost in the Ocean, Mythe de Cthulhu) pour tous, voir withWorld
 const worlds = new Map([...Map.groupBy(finished, entry => String(entry.attributes.franchise))].map(([franchise, list]) => [franchise,
   franchise in FRANCHISE_WORLDS ? FRANCHISE_WORLDS[franchise]! : franchiseWorld(list.map(entry => entry.attributes.nationality as string[] | null))]))
 // Les nationalités de chaque franchise, pour les affiliations (« Humanity/Albion » : Albion). Une affiliation qui n'en est
@@ -725,7 +737,13 @@ const placed = finished.map(entry => {
 // Unknown dans les cases restées vides que le wiki disait inconnues (fillUnknowns), puis les corrections encore une
 // fois, à la fin : une valeur retirée à la main reste retirée (une arme redonnerait l'occupation)
 const removedByLimit: string[] = []
-const entries = limitPerFranchise(finishManual(fillUnknowns(placed, pixeldle.attributes), manual, pixeldle.attributes.map(({ key }) => key)), manual.limits ?? {})
+const entries = limitPerFranchise(finishManual(fillUnknowns(placed, pixeldle.attributes), manual, pixeldle.attributes.map(({ key }) => key)).map(withManualWorld), manual.limits ?? {})
+
+// Une nationalité corrigée à la main (« Italy ») : Monde réel s'y ajoute comme aux autres
+function withManualWorld(entry: Entry): Entry {
+  const nationality = entry.attributes.nationality as string[] | null
+  return nationality ? { ...entry, attributes: { ...entry.attributes, nationality: withRealWorld(nationality) } } : entry
+}
 
 // Un nombre voulu sous 20 (« limits » des corrections), à la fin, toutes les sources passées : sortent les persos les
 // moins remplis (les derniers du tirage à égalité), jamais un perso corrigé ou ajouté à la main. Comme au Weebdle.

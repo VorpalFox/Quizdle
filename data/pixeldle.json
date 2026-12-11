@@ -186,7 +186,8 @@
     "Bounty hunter",
     "Adventurer",
     "Programmer",
-    "Fighter"
+    "Fighter",
+    "Scientist"
    ],
    "hair": [
     "Black",
@@ -210,7 +211,9 @@
     "Toad"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Servant"
+   ],
    "hair": [
     "N/A"
    ],
@@ -832,7 +835,9 @@
     "Zora"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": null,
    "franchise": "The Legend of Zelda",
    "developer": "Nintendo",
@@ -891,6 +896,27 @@
     "Action-adventure"
    ],
    "year": 1993
+  }
+ },
+ {
+  "id": "Q73154682",
+  "name": "Revali",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Piaf"
+   ],
+   "nationality": null,
+   "occupation": null,
+   "hair": null,
+   "franchise": "The Legend of Zelda",
+   "developer": "Nintendo",
+   "genres": [
+    "Action-adventure",
+    "RPG"
+   ],
+   "year": 2017
   }
  },
  {
@@ -989,33 +1015,6 @@
     "Action-adventure"
    ],
    "year": 1998
-  }
- },
- {
-  "id": "Q73152840",
-  "name": "Sidon",
-  "aliases": [
-   "King Sidon",
-   "Prince Sidon"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Zora"
-   ],
-   "nationality": [
-    "Zora Domain",
-    "Hyrule"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "The Legend of Zelda",
-   "developer": "Nintendo",
-   "genres": [
-    "Action-adventure",
-    "RPG"
-   ],
-   "year": 2017
   }
  },
  {
@@ -1144,7 +1143,8 @@
     "Trainer"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Pokémon",
    "developer": "DeNA",
@@ -1232,7 +1232,8 @@
     "Sandgem Town"
    ],
    "occupation": [
-    "Trainer"
+    "Trainer",
+    "Advisor"
    ],
    "hair": [
     "Grey",
@@ -1298,7 +1299,8 @@
     "Trainer"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Pokémon",
    "developer": "Game Freak",
@@ -1349,7 +1351,9 @@
     "Petalburg City",
     "Hoenn"
    ],
-   "occupation": null,
+   "occupation": [
+    "Trainer"
+   ],
    "hair": [
     "Blue"
    ],
@@ -1411,7 +1415,8 @@
     "Kanto"
    ],
    "occupation": [
-    "Criminal"
+    "Criminal",
+    "Leader"
    ],
    "hair": [
     "Black"
@@ -1928,8 +1933,7 @@
   "name": "Blaze the Cat",
   "aliases": [
    "Cat the Blaze",
-   "Blaze",
-   "Cat"
+   "Blaze"
   ],
   "attributes": {
    "gender": "Female",
@@ -1956,8 +1960,7 @@
   "name": "Rouge the Bat",
   "aliases": [
    "Bat the Rouge",
-   "Rouge",
-   "Bat"
+   "Rouge"
   ],
   "attributes": {
    "gender": "Female",
@@ -2949,7 +2952,9 @@
     "Criminal",
     "Fighter",
     "Terrorist",
-    "Assassin"
+    "Assassin",
+    "Royalty",
+    "Noble"
    ],
    "hair": [
     "Brown",
@@ -5496,7 +5501,8 @@
   "name": "Revolver Ocelot",
   "aliases": [
    "Ocelot Revolver",
-   "Revolver"
+   "Revolver",
+   "Ocelot"
   ],
   "attributes": {
    "gender": "Male",
@@ -6665,7 +6671,9 @@
     "Donkey Kong and Diddy Kong's Treehouse",
     "Donkey Kong Island"
    ],
-   "occupation": null,
+   "occupation": [
+    "Athlete"
+   ],
    "hair": [
     "N/A"
    ],
@@ -7379,7 +7387,8 @@
    "nationality": null,
    "occupation": [
     "Politician",
-    "Businessperson"
+    "Businessperson",
+    "Advisor"
    ],
    "hair": [
     "Pink"
@@ -8774,7 +8783,8 @@
    ],
    "occupation": [
     "Soldier",
-    "Noble"
+    "Noble",
+    "Student"
    ],
    "hair": [
     "Purple"
@@ -8808,6 +8818,7 @@
    "occupation": [
     "Musician",
     "Soldier",
+    "Student",
     "Artist"
    ],
    "hair": [
@@ -8843,6 +8854,7 @@
     "Noble",
     "Soldier",
     "Royalty",
+    "Student",
     "Leader"
    ],
    "hair": [
@@ -8887,65 +8899,6 @@
     "Tactical RPG"
    ],
    "year": 2019
-  }
- },
- {
-  "id": "Q11294748",
-  "name": "Camus",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Rigel",
-    "Grust"
-   ],
-   "occupation": [
-    "Knight",
-    "Soldier",
-    "Fighter"
-   ],
-   "hair": [
-    "Blond"
-   ],
-   "franchise": "Fire Emblem",
-   "developer": "Intelligent Systems",
-   "genres": [
-    "Tactical RPG"
-   ],
-   "year": 1990
-  }
- },
- {
-  "id": "Q11308833",
-  "name": "Shiida",
-  "aliases": [
-   "Caeda"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Talys"
-   ],
-   "occupation": [
-    "Noble",
-    "Royalty",
-    "Leader"
-   ],
-   "hair": [
-    "Blue"
-   ],
-   "franchise": "Fire Emblem",
-   "developer": "Intelligent Systems",
-   "genres": [
-    "Tactical RPG"
-   ],
-   "year": 1990
   }
  },
  {
@@ -9011,6 +8964,65 @@
     "Tactical RPG"
    ],
    "year": 2019
+  }
+ },
+ {
+  "id": "Q65095449",
+  "name": "Rinkah",
+  "aliases": [],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Flame Tribe Village",
+    "Hoshido",
+    "Hoshidan"
+   ],
+   "occupation": [
+    "Fighter",
+    "Leader"
+   ],
+   "hair": null,
+   "franchise": "Fire Emblem",
+   "developer": "Intelligent Systems",
+   "genres": [
+    "Tactical RPG",
+    "Gacha"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "Q115384495",
+  "name": "Alear",
+  "aliases": [],
+  "attributes": {
+   "gender": "Player's choice",
+   "species": [
+    "manakete"
+   ],
+   "nationality": [
+    "Lythos",
+    "Somniel",
+    "Gradlon"
+   ],
+   "occupation": [
+    "Noble",
+    "Royalty",
+    "Leader"
+   ],
+   "hair": [
+    "Ginger",
+    "Blue"
+   ],
+   "franchise": "Fire Emblem",
+   "developer": "Intelligent Systems",
+   "genres": [
+    "Tactical RPG"
+   ],
+   "year": 2023
   }
  },
  {
@@ -9829,7 +9841,9 @@
    "nationality": [
     "Splatsville"
    ],
-   "occupation": null,
+   "occupation": [
+    "Merchant"
+   ],
    "hair": [
     "N/A"
    ],
@@ -9913,7 +9927,9 @@
     "Salmonid"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": [
     "N/A"
    ],
@@ -10760,7 +10776,9 @@
     "Animal"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Spy"
+   ],
    "hair": [
     "N/A"
    ],
@@ -11148,7 +11166,9 @@
     "Quartu",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Leader"
+   ],
    "hair": null,
    "franchise": "Ratchet & Clank",
    "developer": "Insomniac Games",
@@ -11206,7 +11226,9 @@
     "Teraklon Six",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": null,
    "franchise": "Ratchet & Clank",
    "developer": "Insomniac Games",
@@ -11808,6 +11830,7 @@
     "Haven City"
    ],
    "occupation": [
+    "Noble",
     "Marksman",
     "Mage",
     "Shooter"
@@ -12375,7 +12398,9 @@
     "India",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Police officer"
+   ],
    "hair": [
     "Black"
    ],
@@ -13538,7 +13563,8 @@
     "Shooter"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "The Last of Us",
    "developer": "Naughty Dog",
@@ -20374,6 +20400,7 @@
     "Revolutionary",
     "Programmer",
     "Sniper",
+    "Scientist",
     "Shooter"
    ],
    "hair": [
@@ -22259,7 +22286,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -22294,7 +22322,8 @@
     "Adventurer"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Overwatch",
    "developer": "Blizzard",
@@ -25293,7 +25322,8 @@
     "Fighter"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Persona",
    "developer": "Atlus",
@@ -25450,7 +25480,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Student"
+    "Student",
+    "Scientist"
    ],
    "hair": [
     "Ginger"
@@ -25483,7 +25514,8 @@
     "Athlete"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Persona",
    "developer": "Atlus",
@@ -26849,7 +26881,8 @@
    ],
    "nationality": null,
    "occupation": [
-    "Soldier"
+    "Soldier",
+    "Advisor"
    ],
    "hair": [
     "Brown"
@@ -26873,7 +26906,8 @@
    ],
    "nationality": null,
    "occupation": [
-    "Soldier"
+    "Soldier",
+    "Pilot"
    ],
    "hair": [
     "Brown",
@@ -28413,7 +28447,8 @@
     "Monster hunter"
    ],
    "hair": [
-    "Blond"
+    "Blond",
+    "Red"
    ],
    "franchise": "Castlevania",
    "developer": "Eighting",
@@ -29532,7 +29567,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Student"
+    "Student",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -32277,6 +32313,7 @@
     "Programmer",
     "Mercenary",
     "Athlete",
+    "Scientist",
     "Fighter"
    ],
    "hair": [
@@ -32342,7 +32379,8 @@
    ],
    "hair": [
     "Black",
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "The King of Fighters",
    "developer": "SNK",
@@ -34762,7 +34800,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Criminal"
+    "Criminal",
+    "Scientist"
    ],
    "hair": [
     "Silver"
@@ -36817,36 +36856,6 @@
   }
  },
  {
-  "id": "Q110917977",
-  "name": "Alex (Minecraft)",
-  "aliases": [
-   "Alex",
-   "(Minecraft) Alex",
-   "MC Alex"
-  ],
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minecraft%20Alex%20and%20fauna.png?width=400",
-  "attributes": {
-   "gender": "Other",
-   "species": [
-    "Human"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "Ginger"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Action-adventure",
-    "Simulation",
-    "Survival",
-    "Sandbox"
-   ],
-   "year": 2011
-  }
- },
- {
   "id": "Q25591435",
   "name": "Enderman",
   "aliases": [
@@ -36876,458 +36885,12 @@
   }
  },
  {
-  "id": "Q114353574",
-  "name": "Pig",
-  "aliases": [
-   "MC Pig",
-   "Minecraft Pig",
-   "Pig (Minecraft)",
-   "Pig mob"
-  ],
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minecraft%20Pig.png?width=400",
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353670",
-  "name": "Skeleton",
-  "aliases": [
-   "MC Skeleton",
-   "Minecraft Skeleton",
-   "Skeleton (Minecraft)",
-   "Skeleton mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353680",
-  "name": "Wither Skeleton",
-  "aliases": [
-   "Skeleton Wither",
-   "MC Wither Skeleton",
-   "Minecraft Wither Skeleton",
-   "Wither Skeleton mob",
-   "Wither"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353557",
-  "name": "Chicken",
-  "aliases": [
-   "Chicken mob",
-   "MC Chicken",
-   "Minecraft Chicken"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353559",
-  "name": "Cow",
-  "aliases": [
-   "Cow mob",
-   "MC Cow",
-   "Minecraft Cow"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353571",
-  "name": "Mooshroom",
-  "aliases": [
-   "MC Mooshroom",
-   "Minecraft Mooshroom",
-   "Mooshroom Cow",
-   "Mooshroom mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353579",
-  "name": "sheep",
-  "aliases": [
-   "MC Sheep",
-   "Minecraft Sheep",
-   "Sheep mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353654",
-  "name": "Ghast",
-  "aliases": [
-   "Ghast (Minecraft)",
-   "Ghast mob",
-   "MC Ghast",
-   "Minecraft Ghast"
-  ],
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Otakuthon%202014-%20Ghast%20%2815029688875%29.jpg?width=400",
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
   "id": "Q114353682",
   "name": "Zombie",
   "aliases": [
    "MC Zombie",
    "Minecraft Zombie",
    "Zombie mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Predator"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114351851",
-  "name": "Bee",
-  "aliases": [
-   "Bee mob",
-   "MC Bee",
-   "Minecraft Bee"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Action-adventure",
-    "Simulation",
-    "Survival",
-    "Sandbox"
-   ],
-   "year": 2019
-  }
- },
- {
-  "id": "Q114351862",
-  "name": "Zombified Piglin",
-  "aliases": [
-   "Piglin Zombified",
-   "MC Zombified Piglin",
-   "Minecraft Zombified Piglin",
-   "Zombified Piglin mob",
-   "Zombified",
-   "Piglin"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": [
-    "The Nether"
-   ],
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353558",
-  "name": "Cod",
-  "aliases": [
-   "Cod mob",
-   "MC Cod",
-   "Minecraft Cod"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353566",
-  "name": "Glow Squid",
-  "aliases": [
-   "Squid Glow",
-   "Glow Squid mob",
-   "MC Glow Squid",
-   "Minecraft Glow Squid",
-   "Glow",
-   "Squid"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Sandbox"
-   ],
-   "year": 2019
-  }
- },
- {
-  "id": "Q114353572",
-  "name": "Ocelot",
-  "aliases": [
-   "MC Ocelot",
-   "Minecraft Ocelot",
-   "Ocelot mob"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353585",
-  "name": "Tropical Fish",
-  "aliases": [
-   "Fish Tropical",
-   "MC Tropical Fish",
-   "Minecraft Tropical Fish",
-   "Tropical Fish mob",
-   "Tropical",
-   "Fish"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Mob"
-   ],
-   "nationality": null,
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Minecraft",
-   "developer": "Mojang",
-   "genres": [
-    "Adventure",
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2020
-  }
- },
- {
-  "id": "Q114353655",
-  "name": "Guardian",
-  "aliases": [
-   "Guardian mob",
-   "MC Guardian",
-   "Minecraft Guardian"
   ],
   "attributes": {
    "gender": "Genderless",
@@ -37410,6 +36973,7 @@
     "Assassin",
     "Scientist",
     "Businessperson",
+    "Leader",
     "Criminal",
     "Fighter"
    ],
@@ -37548,7 +37112,8 @@
     "Guard",
     "Programmer",
     "Criminal",
-    "Fighter"
+    "Fighter",
+    "Scientist"
    ],
    "hair": [
     "Blond"
@@ -37610,6 +37175,7 @@
     "Monde réel"
    ],
    "occupation": [
+    "Leader",
     "Musician",
     "Artist"
    ],
@@ -37643,7 +37209,9 @@
     "United States",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Leader"
+   ],
    "hair": [
     "N/A"
    ],
@@ -37731,6 +37299,7 @@
     "Freddy Fazbear's Mega Pizzaplex"
    ],
    "occupation": [
+    "Athlete",
     "Musician",
     "Artist"
    ],
@@ -37831,8 +37400,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Artist",
-    "Musician"
+    "Musician",
+    "Artist"
    ],
    "hair": [
     "N/A"
@@ -37895,8 +37464,10 @@
     "Monde réel"
    ],
    "occupation": [
+    "Actor",
     "Artist",
-    "Musician"
+    "Musician",
+    "Celebrity"
    ],
    "hair": [
     "N/A"
@@ -37924,10 +37495,14 @@
     "Robot"
    ],
    "nationality": [
-    "Monde réel"
+    "Freddy Fazbear's Mega Pizzaplex"
    ],
    "occupation": [
-    "Servant"
+    "Worker",
+    "Actor",
+    "Servant",
+    "Celebrity",
+    "Artist"
    ],
    "hair": [
     "N/A"
@@ -37985,7 +37560,8 @@
     "Human"
    ],
    "nationality": [
-    "Columbia"
+    "Columbia",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": [
@@ -38013,7 +37589,8 @@
     "Human"
    ],
    "nationality": [
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Scientist"
@@ -38042,7 +37619,8 @@
     "Human"
    ],
    "nationality": [
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Scientist"
@@ -38073,7 +37651,8 @@
    ],
    "nationality": [
     "Russia",
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Businessperson",
@@ -38106,7 +37685,8 @@
     "Mutant"
    ],
    "nationality": [
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Guard",
@@ -38140,7 +37720,8 @@
    "nationality": [
     "Germany",
     "Belarus",
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Scientist"
@@ -38174,7 +37755,8 @@
    "nationality": [
     "United States",
     "Columbia",
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Royalty",
@@ -38237,7 +37819,8 @@
    ],
    "occupation": [
     "Businessperson",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "Borderlands",
@@ -39149,7 +38732,8 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
-    "Scientist"
+    "Scientist",
+    "Soldier"
    ],
    "hair": [
     "Green"
@@ -39205,7 +38789,8 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
-    "Doctor"
+    "Doctor",
+    "Soldier"
    ],
    "hair": [
     "Green"
@@ -40999,7 +40584,8 @@
    ],
    "occupation": [
     "Worker",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black"
@@ -41236,7 +40822,10 @@
     "Human"
    ],
    "nationality": [
-    "Rashemen"
+    "Rashemen",
+    "Baldur's Gate",
+    "Unapproachable East",
+    "Sword Coast"
    ],
    "occupation": [
     "Guard",
@@ -41263,8 +40852,15 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
-   "occupation": null,
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
+   "occupation": [
+    "Fighter",
+    "Assassin",
+    "Criminal"
+   ],
    "hair": null,
    "franchise": "Baldur's Gate",
    "developer": "BioWare",
@@ -41278,19 +40874,22 @@
   "id": "Q7940668",
   "name": "Volothamp Geddarm",
   "aliases": [
-   "Geddarm Volothamp",
+   "Volo",
    "Volothamp",
-   "Geddarm"
+   "Geddarm",
+   "Geddarm Volothamp"
   ],
   "attributes": {
    "gender": "Male",
    "species": [
     "Human"
    ],
-   "nationality": null,
+   "nationality": [
+    "Faerûn"
+   ],
    "occupation": [
-    "Adventurer",
     "Writer",
+    "Adventurer",
     "Guide",
     "Artist"
    ],
@@ -41313,11 +40912,13 @@
     "Human"
    ],
    "nationality": [
-    "Candlekeep"
+    "Candlekeep",
+    "West Faerûn"
    ],
    "occupation": [
     "Thief",
     "Mage",
+    "Adventurer",
     "Criminal"
    ],
    "hair": null,
@@ -41342,7 +40943,10 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
+   "nationality": [
+    "Suzail",
+    "Cormyr"
+   ],
    "occupation": [
     "Mage",
     "Cleric"
@@ -41367,41 +40971,23 @@
    "species": [
     "Elf"
    ],
-   "nationality": null,
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
    "occupation": [
     "Thief",
     "Criminal"
    ],
-   "hair": null,
+   "hair": [
+    "Silver"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
     "RPG"
    ],
    "year": 2023
-  }
- },
- {
-  "id": "Q3605971",
-  "name": "Aerie",
-  "aliases": [],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Elf"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Cleric",
-    "Mage"
-   ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2000
   }
  },
  {
@@ -41415,13 +41001,20 @@
    "species": [
     "Elf"
    ],
-   "nationality": null,
+   "nationality": [
+    "Menzoberranzan",
+    "Northdark",
+    "Shattered Sanctum",
+    "Sword Coast"
+   ],
    "occupation": [
     "Knight",
+    "Leader",
     "Fighter"
    ],
    "hair": [
-    "White"
+    "Silver",
+    "Blond"
    ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
@@ -41429,62 +41022,6 @@
     "RPG"
    ],
    "year": 2023
-  }
- },
- {
-  "id": "Q124344976",
-  "name": "Dark Urge",
-  "aliases": [
-   "Urge Dark",
-   "The Dark Urge",
-   "Urge"
-  ],
-  "attributes": {
-   "gender": "Player's choice",
-   "species": [
-    "Dragonborn"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Mage"
-   ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "Larian Studios",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "Q112660812",
-  "name": "Jon Irenicus",
-  "aliases": [
-   "Irenicus Jon",
-   "Joneleth Irenicus",
-   "Irenicus",
-   "Jon"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Elf"
-   ],
-   "nationality": [
-    "Athkatla",
-    "Suldanessellar"
-   ],
-   "occupation": [
-    "Mage"
-   ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2000
   }
  },
  {
@@ -41497,11 +41034,18 @@
     "Human",
     "Elf"
    ],
-   "nationality": null,
-   "occupation": [
-    "Cleric"
+   "nationality": [
+    "Moonhaven",
+    "Baldur's Gate",
+    "Sword Coast"
    ],
-   "hair": null,
+   "occupation": [
+    "Cleric",
+    "Doctor"
+   ],
+   "hair": [
+    "Black"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41521,7 +41065,13 @@
    "species": [
     "Elf"
    ],
-   "nationality": null,
+   "nationality": [
+    "Cloister of Sombre Embrace",
+    "Baldur's Gate",
+    "Menzoberranzan",
+    "Northdark",
+    "West Faerûn"
+   ],
    "occupation": [
     "Cleric"
    ],
@@ -41545,62 +41095,20 @@
     "Elf"
    ],
    "nationality": [
-    "Tethyr"
+    "Tethyr",
+    "Baldur's Gate",
+    "Sword Coast"
    ],
    "occupation": [
     "Mage",
-    "Fighter"
+    "Fighter",
+    "Adventurer",
+    "Spy"
    ],
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
+   "hair": [
+    "Silver",
+    "Brown"
    ],
-   "year": 1998
-  }
- },
- {
-  "id": "Q3217957",
-  "name": "Larloch",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Netheril"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Baldur's Gate",
-   "developer": "Beamdog",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2013
-  }
- },
- {
-  "id": "Q120766594",
-  "name": "Eltan",
-  "aliases": [
-   "Duke Eltan",
-   "Grand Duke Eltan"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Baldur's Gate"
-   ],
-   "occupation": [
-    "Fighter"
-   ],
-   "hair": null,
    "franchise": "Baldur's Gate",
    "developer": "BioWare",
    "genres": [
@@ -41618,11 +41126,19 @@
    "species": [
     "Githyanki"
    ],
-   "nationality": null,
-   "occupation": [
-    "Fighter"
+   "nationality": [
+    "Crèche K'liir",
+    "Stardock",
+    "Tears of Selûne"
    ],
-   "hair": null,
+   "occupation": [
+    "Fighter",
+    "Soldier"
+   ],
+   "hair": [
+    "Brown",
+    "Red"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41642,11 +41158,17 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
-   "occupation": [
-    "Mage"
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
    ],
-   "hair": null,
+   "occupation": [
+    "Mage",
+    "Monster hunter"
+   ],
+   "hair": [
+    "Brown"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41666,11 +41188,23 @@
    "species": [
     "Tiefling"
    ],
-   "nationality": null,
-   "occupation": [
-    "Fighter"
+   "nationality": [
+    "Baldur's Gate",
+    "Avernus",
+    "Nine Hells",
+    "Western Heartlands"
    ],
-   "hair": null,
+   "occupation": [
+    "Fighter",
+    "Adventurer",
+    "Guard",
+    "Mercenary",
+    "Soldier"
+   ],
+   "hair": [
+    "Brown",
+    "Red"
+   ],
    "franchise": "Baldur's Gate",
    "developer": "Larian Studios",
    "genres": [
@@ -41690,9 +41224,48 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
+   "nationality": [
+    "Waterdeep",
+    "Sword Coast",
+    "Western Heartlands"
+   ],
    "occupation": [
     "Mage"
+   ],
+   "hair": [
+    "Brown"
+   ],
+   "franchise": "Baldur's Gate",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2023
+  }
+ },
+ {
+  "id": "Q130461833",
+  "name": "Lord Enver Gortash",
+  "aliases": [
+   "Gortash Enver Lord",
+   "Gortash",
+   "Enver Gortash",
+   "Enver"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
+   "occupation": [
+    "Soldier",
+    "Merchant",
+    "Archer",
+    "Shooter"
    ],
    "hair": null,
    "franchise": "Baldur's Gate",
@@ -41701,6 +41274,34 @@
     "RPG"
    ],
    "year": 2023
+  }
+ },
+ {
+  "id": "Q137184307",
+  "name": "Yoshimo",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Athkatla",
+    "Baldur's Gate"
+   ],
+   "occupation": [
+    "Bounty hunter",
+    "Thief",
+    "Fighter",
+    "Criminal"
+   ],
+   "hair": null,
+   "franchise": "Baldur's Gate",
+   "developer": "BioWare",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2000
   }
  },
  {
@@ -42194,6 +41795,7 @@
    "occupation": [
     "Programmer",
     "Marksman",
+    "Scientist",
     "Shooter"
    ],
    "hair": [
@@ -42286,7 +41888,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Fighter"
+    "Fighter",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -42520,7 +42123,8 @@
     "Programmer",
     "Police officer",
     "Guard",
-    "Spy"
+    "Spy",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -43575,7 +43179,8 @@
     "Programmer",
     "Worker",
     "Celebrity",
-    "Artist"
+    "Artist",
+    "Scientist"
    ],
    "hair": [
     "Ginger"
@@ -43635,7 +43240,8 @@
    ],
    "occupation": [
     "Artist",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black",
@@ -43664,7 +43270,8 @@
    ],
    "occupation": [
     "Driver",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Ginger"
@@ -43692,7 +43299,8 @@
    "occupation": [
     "Student",
     "Programmer",
-    "Gamer"
+    "Gamer",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -43718,7 +43326,8 @@
     "Diamond City"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Red"
@@ -43747,6 +43356,7 @@
     "Programmer",
     "Student",
     "Ninja",
+    "Scientist",
     "Fighter"
    ],
    "hair": [
@@ -43894,7 +43504,8 @@
    ],
    "nationality": [
     "Planet 4546B",
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": [
@@ -43923,7 +43534,8 @@
    ],
    "nationality": [
     "Planet 4546B",
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": [
@@ -43951,7 +43563,8 @@
    ],
    "nationality": [
     "Planet 4546B",
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": [
@@ -43979,7 +43592,8 @@
    ],
    "nationality": [
     "Planet 4546B",
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": [
@@ -44009,7 +43623,8 @@
    ],
    "nationality": [
     "Planet 4546B",
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Predator"
@@ -44042,7 +43657,8 @@
    ],
    "nationality": [
     "Planet 4546B",
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": [
@@ -44072,7 +43688,8 @@
    ],
    "nationality": [
     "Proteus",
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": [
@@ -44156,6 +43773,7 @@
    ],
    "hair": [
     "Brown",
+    "Red",
     "Silver"
    ],
    "franchise": "Hogwarts Legacy",
@@ -48432,7 +48050,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black"
@@ -48648,7 +48267,8 @@
     "Shooter"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "God of War",
    "developer": "Santa Monica Studio",
@@ -49698,7 +49318,8 @@
    ],
    "occupation": null,
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Devil May Cry",
    "developer": "Capcom",
@@ -49752,7 +49373,8 @@
     "Soldier"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Devil May Cry",
    "developer": "Capcom",
@@ -50562,7 +50184,10 @@
     "Human"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Knight",
+    "Fighter"
+   ],
    "hair": null,
    "franchise": "Dark Souls",
    "developer": "FromSoftware",
@@ -53311,7 +52936,8 @@
     "Student"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Life Is Strange",
    "developer": "Deck Nine",
@@ -53637,7 +53263,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "ARK",
@@ -54811,7 +54438,8 @@
    ],
    "nationality": null,
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "N/A"
@@ -55131,13 +54759,18 @@
   "attributes": {
    "gender": "Other",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Adventurer"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -55163,8 +54796,12 @@
     "Space Anomaly",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Cleric"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -55190,8 +54827,12 @@
     "Space Anomaly",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Guide"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -55212,7 +54853,8 @@
   "attributes": {
    "gender": "Other",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
@@ -55220,7 +54862,9 @@
    "occupation": [
     "Adventurer"
    ],
-   "hair": null,
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -55238,13 +54882,18 @@
   "attributes": {
    "gender": "Other",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Adventurer"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -55271,7 +54920,9 @@
     "Lost in the Galaxy"
    ],
    "occupation": null,
-   "hair": null,
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -56793,7 +56444,8 @@
     "Anchor"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black"
@@ -56922,8 +56574,7 @@
   "name": "Mock Turtle",
   "aliases": [
    "Turtle Mock",
-   "Mock",
-   "Turtle"
+   "Mock"
   ],
   "attributes": {
    "gender": "Male",
@@ -57206,7 +56857,8 @@
     "Noble"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "Alice: Madness Returns",
    "developer": "Rogue Entertainment",
@@ -59685,9 +59337,16 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
-   "occupation": null,
-   "hair": null,
+   "nationality": [
+    "Greater Marrow",
+    "Lost in the Ocean"
+   ],
+   "occupation": [
+    "Farmer"
+   ],
+   "hair": [
+    "Black"
+   ],
    "franchise": "Dredge",
    "developer": "Black Salt Games",
    "genres": [
@@ -59710,263 +59369,16 @@
    "species": [
     "Human"
    ],
-   "nationality": null,
-   "occupation": null,
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-hermit",
-  "name": "Hermit",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
    "nationality": [
-    "Gale Cliffs"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-last-fisherman",
-  "name": "Last Fisherman",
-  "aliases": [
-   "Fisherman Last"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "The Marrows"
+    "Little Marrow",
+    "Lost in the Ocean"
    ],
    "occupation": [
-    "Sailor"
+    "Politician"
    ],
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
+   "hair": [
+    "Black"
    ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-airman",
-  "name": "Airman",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Twisted Strand"
-   ],
-   "occupation": [
-    "Soldier"
-   ],
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-fanatic",
-  "name": "Fanatic",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Devil's Spine"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-grieving-father",
-  "name": "Grieving Father",
-  "aliases": [
-   "Father Grieving"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Little Marrow"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-retired-whaler",
-  "name": "Retired Whaler",
-  "aliases": [
-   "Whaler Retired",
-   "Retired",
-   "Whaler"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gale Cliffs"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-fishmonger",
-  "name": "Fishmonger",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Greater Marrow"
-   ],
-   "occupation": [
-    "Merchant"
-   ],
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-founder",
-  "name": "Founder",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "The Iron Rig"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-castaway",
-  "name": "Castaway",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "The Marrows"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Dredge",
-   "developer": "Black Salt Games",
-   "genres": [
-    "Adventure",
-    "Horror",
-    "Simulation"
-   ],
-   "year": 2023
-  }
- },
- {
-  "id": "wiki-dredge-dockworker",
-  "name": "Dockworker",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Little Marrow"
-   ],
-   "occupation": null,
-   "hair": null,
    "franchise": "Dredge",
    "developer": "Black Salt Games",
    "genres": [
@@ -60548,7 +59960,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "SOMA",
@@ -61184,7 +60597,8 @@
     "Artist"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Red"
    ],
    "franchise": "My Time at Portia / Sandrock",
    "developer": "Pathea Games",
@@ -62843,7 +62257,8 @@
     "Actor",
     "Programmer",
     "Celebrity",
-    "Artist"
+    "Artist",
+    "Scientist"
    ],
    "hair": [
     "Bald"
@@ -63604,7 +63019,8 @@
    "nationality": null,
    "occupation": [
     "Programmer",
-    "Leader"
+    "Leader",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "Blue Prince",
@@ -64028,7 +63444,8 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -64486,7 +63903,9 @@
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Worker"
+   ],
    "hair": [
     "N/A"
    ],
@@ -64554,7 +63973,9 @@
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Driver"
+   ],
    "hair": [
     "N/A"
    ],
@@ -64603,7 +64024,9 @@
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Businessperson"
+   ],
    "hair": null,
    "franchise": "Breathedge",
    "developer": "RedRuins Softworks",
@@ -66172,7 +65595,9 @@
     "United Kingdom",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": [
     "Purple",
     "Grey"
@@ -66295,6 +65720,7 @@
   "name": "Bruno Ostvald",
   "aliases": [
    "Ostvald Bruno",
+   "Bruno",
    "Ostvald"
   ],
   "attributes": {
@@ -67266,7 +66692,9 @@
     "Habitat Ring",
     "Elysium"
    ],
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": [
     "Ginger"
    ],
@@ -67293,7 +66721,9 @@
    "nationality": [
     "Elysium"
    ],
-   "occupation": null,
+   "occupation": [
+    "Fighter"
+   ],
    "hair": [
     "Ginger"
    ],
@@ -67958,267 +67388,6 @@
   }
  },
  {
-  "id": "wiki-saturnalia-the-creature",
-  "name": "La Créature",
-  "aliases": [
-   "The Creature",
-   "Créature"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Monster"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-gabriele-mirai",
-  "name": "Gabriele Mirai",
-  "aliases": [
-   "Mirai Gabriele",
-   "Gabriele"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-umberto-aulas",
-  "name": "Umberto Aulas",
-  "aliases": [
-   "Aulas Umberto",
-   "Umberto"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-damiano-orsi",
-  "name": "Damiano Orsi",
-  "aliases": [
-   "Orsi Damiano",
-   "Damiano",
-   "Orsi"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-bruno-bissani",
-  "name": "Bruno Bissani",
-  "aliases": [
-   "Bissani Bruno",
-   "Bissani"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-eliana-murgia",
-  "name": "Eliana Murgia",
-  "aliases": [
-   "Murgia Eliana",
-   "Eliana"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-mara-mirai",
-  "name": "Mara Mirai",
-  "aliases": [
-   "Mirai Mara"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-leone",
-  "name": "Leone",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-rupert-crowley",
-  "name": "Rupert Crowley",
-  "aliases": [
-   "Crowley Rupert",
-   "Rupert",
-   "Crowley"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
   "id": "wiki-saturnalia-anita-giannini",
   "name": "Anita Giannini",
   "aliases": [
@@ -68232,42 +67401,15 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
-    "Sardinia",
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
+   "occupation": [
+    "Scientist"
    ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-idir-izem",
-  "name": "Idir Izem",
-  "aliases": [
-   "Izem Idir",
-   "Idir"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
+   "hair": [
+    "Blond"
    ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
@@ -68281,7 +67423,8 @@
   "id": "wiki-saturnalia-paul-izem",
   "name": "Paul Izem",
   "aliases": [
-   "Izem Paul"
+   "Izem Paul",
+   "Izem"
   ],
   "attributes": {
    "gender": "Male",
@@ -68289,13 +67432,16 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Journalist"
+   ],
+   "hair": [
+    "Black"
+   ],
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
@@ -68309,7 +67455,8 @@
   "id": "wiki-saturnalia-claudia-mirai",
   "name": "Claudia Mirai",
   "aliases": [
-   "Mirai Claudia"
+   "Mirai Claudia",
+   "Mirai"
   ],
   "attributes": {
    "gender": "Female",
@@ -68317,13 +67464,17 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Unemployed",
+    "Revolutionary"
+   ],
+   "hair": [
+    "Black"
+   ],
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
@@ -68338,7 +67489,8 @@
   "name": "Sergio Aulas",
   "aliases": [
    "Aulas Sergio",
-   "Sergio"
+   "Sergio",
+   "Aulas"
   ],
   "attributes": {
    "gender": "Male",
@@ -68346,42 +67498,17 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
+   "occupation": [
+    "Programmer",
+    "Scientist"
    ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-tecla-murgia",
-  "name": "Tecla Murgia",
-  "aliases": [
-   "Murgia Tecla",
-   "Tecla"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
+   "hair": [
+    "Black"
    ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
@@ -69545,6 +68672,130 @@
   }
  },
  {
+  "id": "wiki-minecraft-ender-dragon",
+  "name": "Ender Dragon",
+  "aliases": [
+   "Dragon",
+   "Dragon de l'Ender"
+  ],
+  "attributes": {
+   "gender": "Genderless",
+   "species": [
+    "Mob"
+   ],
+   "nationality": [
+    "The End"
+   ],
+   "occupation": [
+    "Predator"
+   ],
+   "hair": [
+    "N/A"
+   ],
+   "developer": "Mojang",
+   "genres": [
+    "Action-adventure",
+    "Survival",
+    "Sandbox"
+   ],
+   "year": 2011,
+   "franchise": "Minecraft"
+  }
+ },
+ {
+  "id": "wiki-baldurs-gate-boo",
+  "name": "Boo",
+  "aliases": [
+   "Bouh"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Hamster",
+    "Animal"
+   ],
+   "nationality": [
+    "Rashemen",
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
+   "occupation": [
+    "Companion"
+   ],
+   "hair": [
+    "N/A"
+   ],
+   "developer": "BioWare",
+   "genres": [
+    "RPG"
+   ],
+   "year": 1998,
+   "franchise": "Baldur's Gate"
+  }
+ },
+ {
+  "id": "wiki-baldurs-gate-halsin",
+  "name": "Halsin",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Elf"
+   ],
+   "nationality": [
+    "Emerald Grove",
+    "Sword Coast",
+    "Western Heartlands"
+   ],
+   "occupation": [
+    "Mage",
+    "Leader"
+   ],
+   "hair": [
+    "Brown"
+   ],
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2023,
+   "franchise": "Baldur's Gate"
+  }
+ },
+ {
+  "id": "wiki-baldurs-gate-orin",
+  "name": "Orin",
+  "aliases": [
+   "Orin the Red",
+   "Orin la Rouge"
+  ],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Changeling"
+   ],
+   "nationality": [
+    "Baldur's Gate",
+    "Sword Coast"
+   ],
+   "occupation": [
+    "Assassin",
+    "Cleric",
+    "Criminal",
+    "Fighter"
+   ],
+   "hair": [
+    "Blond"
+   ],
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2023,
+   "franchise": "Baldur's Gate"
+  }
+ },
+ {
   "id": "twnd-jun",
   "name": "Jun",
   "attributes": {
@@ -70322,30 +69573,6 @@
   }
  },
  {
-  "id": "avatar-baldurs-gate",
-  "name": "Tav",
-  "aliases": [
-   "Baldur's Gate"
-  ],
-  "attributes": {
-   "gender": "Player's choice",
-   "species": [
-    "Player's choice"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Player's choice"
-   ],
-   "hair": null,
-   "developer": "BioWare",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2023,
-   "franchise": "Baldur's Gate"
-  }
- },
- {
   "id": "avatar-hogwarts-legacy",
   "name": "Élève de cinquième année",
   "aliases": [
@@ -70705,13 +69932,18 @@
   "attributes": {
    "gender": "Player's choice",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Adventurer"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "developer": "Hello Games",
    "genres": [
     "Action-adventure",
@@ -70936,7 +70168,8 @@
     "Human"
    ],
    "nationality": [
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": null,
    "hair": null,
@@ -70963,7 +70196,8 @@
    ],
    "nationality": [
     "United States",
-    "Monde réel"
+    "Monde réel",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Detective",
@@ -71104,7 +70338,8 @@
     "Human"
    ],
    "nationality": [
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Mechanic"
@@ -71135,7 +70370,8 @@
     "Human"
    ],
    "nationality": [
-    "Lost in the Galaxy"
+    "Lost in the Galaxy",
+    "Lost in the Ocean"
    ],
    "occupation": [
     "Scientist"

@@ -216,11 +216,12 @@ function capitalize(text: string): string {
 }
 
 // Les mots anglais (AniList, Wikipédia EN) et français (Wikipédia FR)
-// Maroon (bordeaux) : noir et rouge, les deux couleurs qu'on y voit (Sora, No Game, No Life : noir à mèches rouges)
+// Maroon (bordeaux) : noir et rouge, les deux couleurs qu'on y voit (Sora, No Game, No Life : noir à mèches rouges).
+// Auburn (châtain roux) : brun et roux de même (Lae'zel)
 const HAIR_COLORS: [RegExp, string][] = [
   [/black|raven|ebony|noir|maroon/i, 'Black'], [/white|snow|blanc/i, 'White'], [/silver|platinum|argent/i, 'Silver'], [/gr[ae]y|gris/i, 'Grey'],
   [/blond|golden|gold|yellow|flax|dor[ée]|jaune/i, 'Blond'], [/brown|brunette|chestnut|auburn|\bbrun|ch[âa]tain/i, 'Brown'], [/orange|ginger|roux|rousse/i, 'Ginger'],
-  [/\bred|crimson|scarlet|rouge|maroon/i, 'Red'], [/pink|\brose|magenta|fuchsia/i, 'Pink'], [/blue|cyan|teal|turquoise|bleu/i, 'Blue'], [/green|\bvert/i, 'Green'],
+  [/\bred|crimson|scarlet|rouge|maroon|auburn/i, 'Red'], [/pink|\brose|magenta|fuchsia/i, 'Pink'], [/blue|cyan|teal|turquoise|bleu/i, 'Blue'], [/green|\bvert/i, 'Green'],
   [/purple|violet|lavender|lilac|mauve|pourpre/i, 'Purple'], [/bald|shaved|chauve/i, 'Bald'],
 ]
 export const COLOR_WORDS = 'black|raven|ebony|maroon|white|snow|silver|platinum|gr[ae]y|blonde?|golden|gold|yellow|brown|brunette|chestnut|auburn|orange|ginger|red|crimson|scarlet|pink|magenta|fuchsia|blue|cyan|teal|turquoise|green|purple|violet|lavender|lilac|flax(?:en)?'
@@ -229,7 +230,12 @@ export const COLOR_WORDS = 'black|raven|ebony|maroon|white|snow|silver|platinum|
 // (« a black and white wavy, shoulder length hair », Victor Ashford) : pas « black coat, long hair ».
 const HAIR_ACCESSORY = String.raw`(?![- ]?(?:ties?|bands?|clips?|pins?|ornaments?|accessor(?:y|ies)|pieces?|bows?|ribbons?|dye)\b)`
 const HAIR_ADJECTIVES = 'long|short|wavy|curly|straight|messy|spiky|spikey|thick|thin|silky|braided|flowing|shaggy|unkempt|tousled|fluffy|cropped|layered|loose|neat|slicked(?:-back)?|medium|(?:shoulder|waist|chin|neck|ear)(?:[- ]length)?|length'
-export const HAIR_IN_TEXT = new RegExp(String.raw`\b((?:${COLOR_WORDS})(?:[- ](?:and|or)?[- ]?(?:${COLOR_WORDS}))*)(?:[- ]colou?red)?(?:,?\s+(?:${HAIR_ADJECTIVES})\b)*,?(?:\s+[a-z-]+)?[\s-]+hair\b${HAIR_ACCESSORY}`, 'i')
+// Une couleur, avec sa nuance (« silvery-chestnut », Jaheira ; « dark-brown and reddish-accented hair », Karlach). Une
+// nuance en « -ish » seulement après une vraie couleur : seule, elle ne dit rien (« dark reddish hair »)
+const HAIR_COLOR_SUFFIX = String.raw`(?:-(?:accented|tinted|tipped|streaked|highlighted))?`
+const HAIR_COLOR_WORD = String.raw`(?:${COLOR_WORDS})y?${HAIR_COLOR_SUFFIX}`
+const NEXT_HAIR_COLOR_WORD = String.raw`(?:${COLOR_WORDS})(?:d?ish|y)?${HAIR_COLOR_SUFFIX}`
+export const HAIR_IN_TEXT = new RegExp(String.raw`\b(${HAIR_COLOR_WORD}(?:[- ](?:and|or)?[- ]?${NEXT_HAIR_COLOR_WORD})*)(?:[- ]colou?red)?(?:,?\s+(?:${HAIR_ADJECTIVES})\b)*,?(?:\s+[a-z-]+)?[\s-]+hair\b${HAIR_ACCESSORY}`, 'i')
 // « dark hair », « short, dark hair » dans un texte : noirs (validé avec FX, quitte à compter quelques bruns foncés :
 // Nabuca, Reg, Bertolt…). En dernier recours, si le texte ne cite aucune vraie couleur (Pauline a « dark hair » avant
 // « brown hair »). Pas une nuance en « -ish » (« dark reddish hair »), ni un champ d'infobox (« Dark Gunmetal », Arata).

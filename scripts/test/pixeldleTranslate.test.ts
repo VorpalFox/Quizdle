@@ -1,10 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { expandSpecies, internalNameSpecies, franchiseUniverses, franchiseWorld, hairOrNone, isRealPlace, mergeOccupations, occupationOrChoice, weaponOccupations, placeCountry, translateDeveloper, translateGender, translateGenre, translateNationality, translateOccupation, translatePlace, translateSpecies, withWorld } from '../pixeldleTranslate.js'
+import { expandSpecies, internalNameSpecies, franchiseUniverses, franchiseWorld, hairOrNone, isRealPlace, mergeOccupations, nameTitleOccupations, occupationOrChoice, weaponOccupations, placeCountry, translateDeveloper, translateGender, translateGenre, translateNationality, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from '../pixeldleTranslate.js'
 
 describe('expandSpecies', () => {
   it('Animal_AjouteAnimal', () => {
     expect(expandSpecies('Fox')).toEqual(['Fox', 'Animal'])
     expect(expandSpecies(['Deity', 'Wolf'])).toEqual(['Deity', 'Wolf', 'Animal'])
+    expect(expandSpecies('Traveller')).toEqual(['Traveller', 'Android'])
   })
 
   it('EspeceComposee_SesDeuxParts', () => {
@@ -67,6 +68,9 @@ describe('hairOrNone', () => {
   it('RobotSansCheveux_NA', () => {
     expect(hairOrNone(null, ['Robot'])).toEqual(['N/A'])
     expect(hairOrNone(null, ['Fox', 'Animal'])).toEqual(['N/A'])
+    expect(hairOrNone(null, ['Gek'])).toEqual(['N/A'])
+    expect(hairOrNone(null, ['Korvax'])).toEqual(['N/A'])
+    expect(hairOrNone(null, ['Traveller', 'Android'])).toEqual(['N/A'])
   })
 
   it('HumainSansCheveux_Vide', () => {
@@ -172,8 +176,12 @@ describe('translateOccupation', () => {
   it('OccupationsAnglaises_NosFamilles', () => {
     expect(translateOccupation('Bartender')).toBe('Bartender')
     expect(translateOccupation('Bar owner')).toBe('Bartender')
+    expect(translateOccupation('Landlord to Anita and Paul')).not.toBe('Noble')
+    expect(translateOccupation('Landlady')).not.toBe('Noble')
+    expect(translateOccupation('Lord of the castle')).toBe('Noble')
     expect(translateOccupation('Miner')).toBe('Miner')
     expect(translateOccupation('Examiner')).toBeUndefined()
+    expect(translateOccupation('Deathbringer')).toBe('Assassin')
     expect(translateOccupation('Leader of the Horde')).toBe('Leader')
     expect(translateOccupation('CEO of Wayne Enterprises')).toBe("Businessperson")
     expect(translateOccupation('Gym Leader')).toBe('Trainer')
@@ -335,6 +343,8 @@ describe('franchiseWorld', () => {
 describe('withWorld', () => {
   it('PlaceDansNotreMonde_AjouteMondeReel', () => {
     expect(withWorld(['Boston', 'United States'], ['Human'], null)).toEqual(['Boston', 'United States', 'Monde réel'])
+    expect(withRealWorld(['Italy'])).toEqual(['Italy', 'Monde réel'])
+    expect(withRealWorld(['Gravoi'])).toEqual(['Gravoi'])
     expect(withWorld(['Hyrule'], ['Hylian'], 'other')).toEqual(['Hyrule'])
   })
 
@@ -362,6 +372,7 @@ describe('franchiseUniverses', () => {
   it('EspaceEtMytheDeCthulhu', () => {
     expect(franchiseUniverses('Mass Effect')).toEqual(['Lost in the Galaxy'])
     expect(franchiseUniverses('Sundered')).toEqual(['Mythe de Cthulhu'])
+    expect(franchiseUniverses('Dredge')).toEqual(['Lost in the Ocean'])
     expect(franchiseUniverses('The Legend of Zelda')).toEqual([])
   })
 })
@@ -373,5 +384,23 @@ describe('internalNameSpecies', () => {
     expect(internalNameSpecies('BlackGriffon')).toEqual(['Griffin'])
     expect(internalNameSpecies('MoonQueen')).toEqual([])
     expect(internalNameSpecies('')).toEqual([])
+  })
+})
+
+describe('nameTitleOccupations', () => {
+  it('TitreEnTête_Occupation', () => {
+    expect(nameTitleOccupations('Nada', ['Priest Entity Nada'])).toEqual(['Cleric'])
+    expect(nameTitleOccupations('Constable Neyla')).toEqual(['Police officer'])
+  })
+
+  it('Spunky_Fighter', () => {
+    expect(nameTitleOccupations('Spunky Goal')).toEqual(['Fighter'])
+  })
+
+  it('PasUnTitre_Rien', () => {
+    expect(nameTitleOccupations('Lord of Games')).toEqual([])
+    expect(nameTitleOccupations('Flowey', ['Photoshop Flowey'])).toEqual([])
+    expect(nameTitleOccupations('Mario', ['Super Mario Bros'])).toEqual([])
+    expect(nameTitleOccupations('Doctor Nefarious Tropy')).toEqual([])
   })
 })
