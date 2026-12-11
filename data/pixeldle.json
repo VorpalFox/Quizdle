@@ -67402,7 +67402,9 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Unemployed"
+   ],
    "hair": [
     "Black"
    ],
