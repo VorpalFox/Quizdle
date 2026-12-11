@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { characterName, DEVELOPMENT, citedYear, introText, templateGames, isCharacterCategory, isCharacterPage, introAlignment, introFunction, introRoles, listedCharacters, pronounGender, sameCharacter, textHair } from '../pixeldleWikiCharacters.js'
+import { characterName, DEVELOPMENT, citedYear, introText, templateGames, isCharacterCategory, isCharacterPage, introAlignment, introFunction, introRoles, listedCharacters, pageIntro, pronounGender, sameCharacter, textHair } from '../pixeldleWikiCharacters.js'
 
 describe('pages des personnages', () => {
   it('retire la précision entre parenthèses du nom', () => {
@@ -256,5 +256,22 @@ The Valkyries were founded by soldiers.
 
   it('rien sans infobox', () => {
     expect(listedCharacters("'''Bob''' is a character.")).toEqual([])
+  })
+})
+
+describe('pageIntro', () => {
+  it('SansIntro_DescriptionDuModèle', () => {
+    const clueBox = '\n{{ClueBox\n| name = {{PAGENAME}}\n| description = A geologist assaying viability of Gravoi\'s mines.\n| location = The Villa\n}}\n\n{{CharacterQuote\n|text="Smart, kind."\n}}'
+    expect(introRoles(pageIntro(clueBox))).toEqual(["geologist assaying viability of Gravoi's mines"])
+    const twoSentences = '{{ClueBox\n| description = Sergio\'s father. One of the old miners of Gravoi.\n}}'
+    expect(introRoles(pageIntro(twoSentences))).toContain('old miners of Gravoi')
+  })
+
+  it('AvecIntro_DescriptionIgnorée', () => {
+    expect(pageIntro('{{Infobox\n| description = A pilot.\n}}\nBob is a farmer.')).toBe('Bob is a farmer.')
+  })
+
+  it('PhraseAvecVerbe_PasDePréfixe', () => {
+    expect(pageIntro('{{Box\n| description = A homeless man. He is dirty.\n}}')).toBe('It is A homeless man. He is dirty.')
   })
 })

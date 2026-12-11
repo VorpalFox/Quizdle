@@ -54,7 +54,7 @@ import { FRANCHISE_DEVELOPERS, FRANCHISE_GENRES, FRANCHISE_WORLDS, REAL_WORLD, e
 import { findWikis, wikisRecap } from './pixeldleWikis.js'
 import { AFFILIATIONS, cumulatedOccupations, enrichFromWikis, FIRST_WIKI_OCCUPATION, INTERNAL_SPECIES, NAME_TITLE } from './pixeldleEnrich.js'
 import { fillUnknowns } from './unknownValues.js'
-import { citedGame, DEVELOPMENT, fullPages, introAlignment, introFunction, introRoles, introText, pageGames, textHair, wikiCharacters, type WikiCharacter } from './pixeldleWikiCharacters.js'
+import { citedGame, DEVELOPMENT, fullPages, introAlignment, introFunction, introRoles, introText, pageGames, pageIntro, textHair, wikiCharacters, type WikiCharacter } from './pixeldleWikiCharacters.js'
 import { fetchCharacters, fetchClasses, fetchEnglishLabels, fetchFandomWikiIds, fetchFranchises, fetchGames, fetchLabels, fetchNames, type Character, type Game } from './pixeldleWikidata.js'
 
 const MAX_PER_FRANCHISE = 20
@@ -645,10 +645,10 @@ const withTextHair = (entry: Entry): Entry => textHairs.has(entry.id) ? { ...ent
 // L'occupation que l'infobox ne donne pas : tirée de l'introduction de la page (« X is a Vietnam veteran »), à relire.
 // Pas celles corrigées à la main.
 const introsById = new Map([
-  ...[...enriched.pageTexts].map(([id, text]) => [id, introText(text)] as const),
+  ...[...enriched.pageTexts].map(([id, text]) => [id, pageIntro(text)] as const),
   ...fromWikis.flatMap(({ franchise, chosen }) => chosen.map(({ name, games }) => [wikiId(franchise, name), games.intro?.[0] ?? ''] as const)),
 ])
-const laterIntros = new Map([...enriched.laterTexts, ...wikiEnriched.laterTexts].map(([id, texts]) => [id, texts.map(introText)] as const))
+const laterIntros = new Map([...enriched.laterTexts, ...wikiEnriched.laterTexts].map(([id, texts]) => [id, texts.map(pageIntro)] as const))
 const occupationExcerpts: string[] = []
 const entityRoles: string[] = []
 const ENTITY_SPECIES = new Set(['Deity', 'Demon', 'Angel'])
