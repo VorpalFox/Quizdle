@@ -747,7 +747,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   // Pouvoir
   // Au pluriel aussi : « the last of the Slayer Kings » (Ungrim Ironfist, Warhammer)
   [/\bkings?\b|\bqueens?\b|emperor|empress|monarch|sultan|pharaoh|exalt|head of state|tyrant|dictator|maharajah/, 'Royalty'],
-  [/prince|princess|duke|duchess|count\b|countess|marquess|^baron|lord|lady|noble|royal|socialite|sheikh/, 'Noble'],
+  [/prince|princess|duke|duchess|count\b|countess|marquess|^baron|(?<!land)lord|(?<!land)lady|noble|royal|socialite|sheikh/, 'Noble'],
   // Le chef d'un clan ou d'une tribu, pas un simple membre (« Yo-kai of the Charming tribe », Jibanyan)
   [/chieftain|warchief|chief of the|^(?:clan|tribe)$|\b(?:leader|head|chief|elder) of (?:the |a |his |her )?[\w' -]*\b(?:clan|tribe)\b/, 'Clan leader'],
   [/politician|president|mayor|governor|minister|senator|ambassador|diplomat|head of government|government|bailiff|vizier|council+or/, 'Politician'],
