@@ -635,7 +635,14 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "nationality": [
+    "Italy",
+    "Monde réel"
+   ],
+   "hair": [
+    "Blond"
+   ]
   },
   "wiki-saturnalia-paul-izem": {
    "_raison": "humain",
@@ -643,7 +650,10 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "hair": [
+    "Black"
+   ]
   },
   "wiki-saturnalia-claudia-mirai": {
    "_raison": "humaine",
@@ -651,7 +661,10 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "hair": [
+    "Black"
+   ]
   },
   "wiki-saturnalia-sergio-aulas": {
    "_raison": "humain",
@@ -659,7 +672,10 @@
     "plus": [
      "Human"
     ]
-   }
+   },
+   "hair": [
+    "Black"
+   ]
   },
   "wiki-green-hell-jake-higgins": {
    "_nom": "Jake Higgins",
@@ -8447,7 +8463,6 @@
   },
   "Saturnalia": {
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy"
    ]

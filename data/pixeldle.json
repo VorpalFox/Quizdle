@@ -67335,15 +67335,15 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
-    "Sardinia",
     "Italy",
     "Monde réel"
    ],
    "occupation": [
     "Scientist"
    ],
-   "hair": null,
+   "hair": [
+    "Blond"
+   ],
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
@@ -67366,7 +67366,6 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy",
     "Monde réel"
@@ -67374,7 +67373,9 @@
    "occupation": [
     "Journalist"
    ],
-   "hair": null,
+   "hair": [
+    "Black"
+   ],
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
@@ -67397,13 +67398,14 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy",
     "Monde réel"
    ],
    "occupation": null,
-   "hair": null,
+   "hair": [
+    "Black"
+   ],
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
@@ -67427,13 +67429,14 @@
     "Human"
    ],
    "nationality": [
-    "Gravoi",
     "Sardinia",
     "Italy",
     "Monde réel"
    ],
    "occupation": null,
-   "hair": null,
+   "hair": [
+    "Black"
+   ],
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
    "genres": [
