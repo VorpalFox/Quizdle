@@ -54781,8 +54781,12 @@
     "Space Anomaly",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Cleric"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -54809,7 +54813,9 @@
     "Lost in the Galaxy"
    ],
    "occupation": null,
-   "hair": null,
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [

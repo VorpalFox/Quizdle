@@ -860,7 +860,10 @@
      "Korvax"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Cleric"
+   ]
   },
   "wiki-no-man-s-sky-specialist-polo": {
    "_raison": "titre gek dans le nom ; le wiki dit « they »",
