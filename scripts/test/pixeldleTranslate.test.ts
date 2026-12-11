@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { expandSpecies, internalNameSpecies, franchiseUniverses, franchiseWorld, hairOrNone, isRealPlace, mergeOccupations, occupationOrChoice, weaponOccupations, placeCountry, translateDeveloper, translateGender, translateGenre, translateNationality, translateOccupation, translatePlace, translateSpecies, withWorld } from '../pixeldleTranslate.js'
+import { expandSpecies, internalNameSpecies, franchiseUniverses, franchiseWorld, hairOrNone, isRealPlace, mergeOccupations, occupationOrChoice, weaponOccupations, placeCountry, translateDeveloper, translateGender, translateGenre, translateNationality, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from '../pixeldleTranslate.js'
 
 describe('expandSpecies', () => {
   it('Animal_AjouteAnimal', () => {
@@ -339,6 +339,8 @@ describe('franchiseWorld', () => {
 describe('withWorld', () => {
   it('PlaceDansNotreMonde_AjouteMondeReel', () => {
     expect(withWorld(['Boston', 'United States'], ['Human'], null)).toEqual(['Boston', 'United States', 'Monde réel'])
+    expect(withRealWorld(['Italy'])).toEqual(['Italy', 'Monde réel'])
+    expect(withRealWorld(['Gravoi'])).toEqual(['Gravoi'])
     expect(withWorld(['Hyrule'], ['Hylian'], 'other')).toEqual(['Hyrule'])
   })
 
