@@ -776,7 +776,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/student|pupil/, 'Student'],
   [/athlete|player|racer|racing|apex games|scout leader|yoga/, 'Athlete'],
   // Arts, médias
-  [/singer|songstress|musician|guitarist|drummer|\bdj\b|rock ?star|punk|rocker|bard|idol/, 'Musician'],
+  [/singer|songstress|musician|guitarist|drummer|\bdj\b|rock ?star|\bpunk\b|rocker|bard|idol/, 'Musician'],
   [/actor|actress|filmmaker|director of films|tv personality|entertainer|performer|harlequin|clown|stage show/, 'Actor'],
   [/journalist|reporter|correspondent|columnist|interviewer|editor/, 'Journalist'],
   [/writer|author|novelist|poet/, 'Writer'],
@@ -789,7 +789,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   // Le barman à part, Serveur en plus (occupationFamilies.ts) ; le patron du bar aussi (Gabriele Mirai, Saturnalia)
   [/bartender|barmaid|barman|bar owner|bar keeper|barkeep/, 'Bartender'],
   [/waiter|waitress|dishwasher/, 'Waiter'],
-  [/merchant|vendor|shopkeeper|trader|seller|store|shop|florist|haberdasher|milliner/, 'Merchant'],
+  [/merchant|vendor|shopkeeper|trader|seller|store|\bshop\b|florist|haberdasher|milliner/, 'Merchant'],
   [/farmer|farmhand|rancher|ranch hand|gardener|fisherman|cowboy|herbalist/, 'Farmer'],
   [/\bmaid\b|butler|servant|housekeeper|house-elf|valet|nanny|house cleaning|cleaner|caretaker/, 'Servant'],
   [/driver|chauffeur|courier|delivery|conductor|mover/, 'Driver'],
@@ -897,6 +897,22 @@ const OCCUPATION_MERGES: Record<string, string | null> = {
 
 // Les occupations finales d'un personnage : regroupées, puis leur famille (Épéiste + Combattant, Tireur…), la même table
 // que l'Animedle et le Weebdle (occupationFamilies.ts), sans doublon
+// Le titre en tête du nom, ou d'un alias qui finit par le nom (« Priest Entity Nada », « Constable Neyla ») : son
+// occupation, en tout dernier recours. Pas « Lord of Games » : un titre est suivi d'un nom. Les faux positifs
+// (« Photoshop Flowey ») se corrigent au cas par cas.
+export function nameTitleOccupations(name: string, aliases: readonly string[] = []): string[] {
+  for (const candidate of [name, ...aliases.filter(alias => alias.endsWith(` ${name}`))]) {
+    const [title, next] = candidate.split(/\s+/)
+    // « Dr. » / « Doctor » : déjà Scientifique par doctorRole (fetchPixeldle.ts), le savant plus souvent que le médecin
+    if (!title || !next || /^(?:of|the|de|du|des)$/i.test(next) || /^(?:dr\.?|doctor|docteur)$/i.test(title))
+      continue
+    const found = translateOccupation(title.replace(/\.$/, ''))
+    if (found)
+      return [found]
+  }
+  return []
+}
+
 export function mergeOccupations(value: unknown): string[] | null {
   const list = (Array.isArray(value) ? value : value ? [value] : []).map(String)
     .map(name => name in OCCUPATION_MERGES ? OCCUPATION_MERGES[name] : name)
