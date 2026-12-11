@@ -67,6 +67,8 @@ describe('hairOrNone', () => {
   it('RobotSansCheveux_NA', () => {
     expect(hairOrNone(null, ['Robot'])).toEqual(['N/A'])
     expect(hairOrNone(null, ['Fox', 'Animal'])).toEqual(['N/A'])
+    expect(hairOrNone(null, ['Gek'])).toEqual(['N/A'])
+    expect(hairOrNone(null, ['Korvax'])).toEqual(['N/A'])
   })
 
   it('HumainSansCheveux_Vide', () => {

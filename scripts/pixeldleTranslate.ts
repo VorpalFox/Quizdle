@@ -173,7 +173,7 @@ export function expandSpecies(value: unknown): string[] | null {
 export const NO_HAIR = 'N/A' // = NOT_APPLICABLE du moteur
 const HAIRLESS_SPECIES = new Set(['Robot', 'Animal', 'Monster', 'Mob', 'Insect', 'Plant', 'Object', 'Leviathan', 'Dragon', 'Fish',
   'Zerg', 'Slime', 'Golem', 'Skeleton', 'Koopa', 'Kremling', 'Yoshi', 'Waddle Dee', 'Dark Matter', 'Metroid', 'Parasite', 'Flood',
-  'Salmonid', 'Omnic', 'Pod', 'Coal', 'Toad'])
+  'Salmonid', 'Omnic', 'Pod', 'Coal', 'Toad', 'Gek', 'Korvax'])
 
 // Les cheveux finaux : ceux trouvés, sinon N/A pour un robot, un animal, une créature (pas s'il est aussi humain)
 export function hairOrNone(hair: unknown, species: unknown): unknown {
