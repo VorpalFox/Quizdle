@@ -186,7 +186,8 @@
     "Bounty hunter",
     "Adventurer",
     "Programmer",
-    "Fighter"
+    "Fighter",
+    "Scientist"
    ],
    "hair": [
     "Black",
@@ -20392,6 +20393,7 @@
     "Revolutionary",
     "Programmer",
     "Sniper",
+    "Scientist",
     "Shooter"
    ],
    "hair": [
@@ -22277,7 +22279,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -25470,7 +25473,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Student"
+    "Student",
+    "Scientist"
    ],
    "hair": [
     "Ginger"
@@ -29556,7 +29560,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Student"
+    "Student",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -32301,6 +32306,7 @@
     "Programmer",
     "Mercenary",
     "Athlete",
+    "Scientist",
     "Fighter"
    ],
    "hair": [
@@ -34787,7 +34793,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Criminal"
+    "Criminal",
+    "Scientist"
    ],
    "hair": [
     "Silver"
@@ -37098,7 +37105,8 @@
     "Guard",
     "Programmer",
     "Criminal",
-    "Fighter"
+    "Fighter",
+    "Scientist"
    ],
    "hair": [
     "Blond"
@@ -37804,7 +37812,8 @@
    ],
    "occupation": [
     "Businessperson",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "Borderlands",
@@ -40568,7 +40577,8 @@
    ],
    "occupation": [
     "Worker",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black"
@@ -41778,6 +41788,7 @@
    "occupation": [
     "Programmer",
     "Marksman",
+    "Scientist",
     "Shooter"
    ],
    "hair": [
@@ -41870,7 +41881,8 @@
    ],
    "occupation": [
     "Programmer",
-    "Fighter"
+    "Fighter",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -42104,7 +42116,8 @@
     "Programmer",
     "Police officer",
     "Guard",
-    "Spy"
+    "Spy",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -43159,7 +43172,8 @@
     "Programmer",
     "Worker",
     "Celebrity",
-    "Artist"
+    "Artist",
+    "Scientist"
    ],
    "hair": [
     "Ginger"
@@ -43219,7 +43233,8 @@
    ],
    "occupation": [
     "Artist",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black",
@@ -43248,7 +43263,8 @@
    ],
    "occupation": [
     "Driver",
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Ginger"
@@ -43276,7 +43292,8 @@
    "occupation": [
     "Student",
     "Programmer",
-    "Gamer"
+    "Gamer",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -43302,7 +43319,8 @@
     "Diamond City"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Red"
@@ -43331,6 +43349,7 @@
     "Programmer",
     "Student",
     "Ninja",
+    "Scientist",
     "Fighter"
    ],
    "hair": [
@@ -48024,7 +48043,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black"
@@ -53233,7 +53253,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "ARK",
@@ -54407,7 +54428,8 @@
    ],
    "nationality": null,
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "N/A"
@@ -56389,7 +56411,8 @@
     "Anchor"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black"
@@ -59904,7 +59927,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "SOMA",
@@ -62200,7 +62224,8 @@
     "Actor",
     "Programmer",
     "Celebrity",
-    "Artist"
+    "Artist",
+    "Scientist"
    ],
    "hair": [
     "Bald"
@@ -62961,7 +62986,8 @@
    "nationality": null,
    "occupation": [
     "Programmer",
-    "Leader"
+    "Leader",
+    "Scientist"
    ],
    "hair": null,
    "franchise": "Blue Prince",
@@ -63385,7 +63411,8 @@
     "Lost in the Galaxy"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -67437,7 +67464,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Programmer"
+    "Programmer",
+    "Scientist"
    ],
    "hair": [
     "Black"

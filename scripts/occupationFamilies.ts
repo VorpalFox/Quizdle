@@ -25,6 +25,7 @@ export const OCCUPATION_FAMILIES: Record<string, readonly string[]> = {
   'Company president': ['Businessperson', 'Leader'],
   // Sciences, santé
   'Surgeon': ['Doctor'], 'Psychiatrist': ['Doctor'], 'Engineer': ['Scientist'], 'Inventor': ['Scientist'],
+  'Programmer': ['Scientist'],
   'Archaeologist': ['Scientist'], 'Oceanographer': ['Scientist'], 'Astronomer': ['Scientist'], 'Alchemist': ['Scientist'],
   // Arts, spectacle
   'Singer': ['Musician', 'Artist'], 'Musician': ['Artist'], 'Idol': ['Singer', 'Celebrity', 'Artist'],
