@@ -172,6 +172,9 @@ describe('translateOccupation', () => {
   it('OccupationsAnglaises_NosFamilles', () => {
     expect(translateOccupation('Bartender')).toBe('Bartender')
     expect(translateOccupation('Bar owner')).toBe('Bartender')
+    expect(translateOccupation('Landlord to Anita and Paul')).not.toBe('Noble')
+    expect(translateOccupation('Landlady')).not.toBe('Noble')
+    expect(translateOccupation('Lord of the castle')).toBe('Noble')
     expect(translateOccupation('Miner')).toBe('Miner')
     expect(translateOccupation('Examiner')).toBeUndefined()
     expect(translateOccupation('Deathbringer')).toBe('Assassin')
