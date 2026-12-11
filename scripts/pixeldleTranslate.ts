@@ -135,7 +135,7 @@ const SPECIES_PARTS: Record<string, string[]> = {
   'AI': ['Robot'], 'Half-elf': ['Human', 'Elf'], 'Half-demon': ['Human', 'Demon'], 'Half-giant': ['Human', 'Giant'],
   'Demigod': ['Human', 'Deity'], 'Half-fairy': ['Human', 'Fairy'], 'Fallen angel': ['Angel', 'Demon'], 'Mutant human': ['Human', 'Mutant'],
   'Robot flower': ['Robot', 'Plant'], 'Brush god': ['Deity', 'Wolf'], 'Daedra': ['Daedra', 'Deity'],
-  'Hybrid': ['Human', 'Alien'], 'Forgotling': ['Object', 'Forgotling'],
+  'Hybrid': ['Human', 'Alien'], 'Forgotling': ['Object', 'Forgotling'], 'Traveller': ['Traveller', 'Android'],
 }
 
 // Les animaux gardent leur espèce, plus « Animal » : un renard et un singe se rejoignent
@@ -173,7 +173,7 @@ export function expandSpecies(value: unknown): string[] | null {
 export const NO_HAIR = 'N/A' // = NOT_APPLICABLE du moteur
 const HAIRLESS_SPECIES = new Set(['Robot', 'Animal', 'Monster', 'Mob', 'Insect', 'Plant', 'Object', 'Leviathan', 'Dragon', 'Fish',
   'Zerg', 'Slime', 'Golem', 'Skeleton', 'Koopa', 'Kremling', 'Yoshi', 'Waddle Dee', 'Dark Matter', 'Metroid', 'Parasite', 'Flood',
-  'Salmonid', 'Omnic', 'Pod', 'Coal', 'Toad', 'Gek', 'Korvax'])
+  'Salmonid', 'Omnic', 'Pod', 'Coal', 'Toad', 'Gek', 'Korvax', 'Traveller'])
 
 // Les cheveux finaux : ceux trouvés, sinon N/A pour un robot, un animal, une créature (pas s'il est aussi humain)
 export function hairOrNone(hair: unknown, species: unknown): unknown {

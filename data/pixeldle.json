@@ -54759,13 +54759,18 @@
   "attributes": {
    "gender": "Other",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Adventurer"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -54822,7 +54827,9 @@
     "Space Anomaly",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Guide"
+   ],
    "hair": [
     "N/A"
    ],
@@ -54846,7 +54853,8 @@
   "attributes": {
    "gender": "Other",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
@@ -54854,7 +54862,9 @@
    "occupation": [
     "Adventurer"
    ],
-   "hair": null,
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -54872,13 +54882,18 @@
   "attributes": {
    "gender": "Other",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Adventurer"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -54905,7 +54920,9 @@
     "Lost in the Galaxy"
    ],
    "occupation": null,
-   "hair": null,
+   "hair": [
+    "N/A"
+   ],
    "franchise": "No Man's Sky",
    "developer": "Hello Games",
    "genres": [
@@ -69915,13 +69932,18 @@
   "attributes": {
    "gender": "Player's choice",
    "species": [
-    "Traveller"
+    "Traveller",
+    "Android"
    ],
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
-   "hair": null,
+   "occupation": [
+    "Adventurer"
+   ],
+   "hair": [
+    "N/A"
+   ],
    "developer": "Hello Games",
    "genres": [
     "Action-adventure",
