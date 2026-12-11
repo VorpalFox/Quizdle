@@ -505,13 +505,19 @@ export function franchiseWorld(places: (string[] | null)[]): World | null {
   return real === 0 && placed.length >= MIN_PLACED_OTHER ? 'other' : null
 }
 
+// Monde réel ajouté aux lieux de notre monde (« Italy » → Italy, Monde réel). Aussi après les corrections à la main,
+// qui remplacent la nationalité en entier : pas besoin d'y écrire Monde réel
+export function withRealWorld(places: string[]): string[] {
+  return places.some(isRealPlace) && !places.includes(REAL_WORLD) ? [...places, REAL_WORLD] : places
+}
+
 // Les lieux d'un personnage avec son monde : Monde réel ajouté s'il est placé dans notre monde ; sans lieu, Monde réel
 // si sa franchise s'y passe (pas pour un dieu ou un extraterrestre : vide). Les univers partagés de la franchise en
 // plus (Lost in the Galaxy, Mythe de Cthulhu : franchiseUniverses). null si on ne sait rien.
 export function withWorld(places: string[] | null, species: unknown, world: World | null, universes: readonly string[] = []): string[] | null {
   const spaced = (list: string[]) => [...list, ...universes.filter(universe => !list.includes(universe))]
   if (places && places.length > 0)
-    return spaced(places.some(isRealPlace) && !places.includes(REAL_WORLD) ? [...places, REAL_WORLD] : places)
+    return spaced(withRealWorld(places))
   const list = Array.isArray(species) ? species.map(String) : []
   const ours = list.length === 0 || list.some(name => OUR_WORLD_SPECIES.has(name))
   const found = spaced(world === 'real' && ours ? [REAL_WORLD] : [])

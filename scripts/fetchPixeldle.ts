@@ -50,7 +50,7 @@ import { pixeldle } from '../src/subjects/pixeldle/index.js'
 import { applyManual, finishManual, manualFile, readManual } from '../src/subjects/manual.js'
 import { aliases, uniqueNameParts, type CharacterName } from './anilist.js'
 import { wikidataGender, wikidataHair, wikidataOccupation } from './wikidata.js'
-import { FRANCHISE_DEVELOPERS, FRANCHISE_GENRES, FRANCHISE_WORLDS, REAL_WORLD, expandSpecies, franchiseUniverses, franchiseWorld, hairOrNone, mergeOccupations, occupationOrChoice, translateDeveloper, translateGender, translateGenre, translateOccupation, translatePlace, translateSpecies, withWorld } from './pixeldleTranslate.js'
+import { FRANCHISE_DEVELOPERS, FRANCHISE_GENRES, FRANCHISE_WORLDS, REAL_WORLD, expandSpecies, franchiseUniverses, franchiseWorld, hairOrNone, mergeOccupations, occupationOrChoice, translateDeveloper, translateGender, translateGenre, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from './pixeldleTranslate.js'
 import { findWikis, wikisRecap } from './pixeldleWikis.js'
 import { AFFILIATIONS, cumulatedOccupations, enrichFromWikis, FIRST_WIKI_OCCUPATION, INTERNAL_SPECIES, NAME_TITLE } from './pixeldleEnrich.js'
 import { fillUnknowns } from './unknownValues.js'
@@ -735,7 +735,13 @@ const placed = finished.map(entry => {
 // Unknown dans les cases restées vides que le wiki disait inconnues (fillUnknowns), puis les corrections encore une
 // fois, à la fin : une valeur retirée à la main reste retirée (une arme redonnerait l'occupation)
 const removedByLimit: string[] = []
-const entries = limitPerFranchise(finishManual(fillUnknowns(placed, pixeldle.attributes), manual, pixeldle.attributes.map(({ key }) => key)), manual.limits ?? {})
+const entries = limitPerFranchise(finishManual(fillUnknowns(placed, pixeldle.attributes), manual, pixeldle.attributes.map(({ key }) => key)).map(withManualWorld), manual.limits ?? {})
+
+// Une nationalité corrigée à la main (« Italy ») : Monde réel s'y ajoute comme aux autres
+function withManualWorld(entry: Entry): Entry {
+  const nationality = entry.attributes.nationality as string[] | null
+  return nationality ? { ...entry, attributes: { ...entry.attributes, nationality: withRealWorld(nationality) } } : entry
+}
 
 // Un nombre voulu sous 20 (« limits » des corrections), à la fin, toutes les sources passées : sortent les persos les
 // moins remplis (les derniers du tirage à égalité), jamais un perso corrigé ou ajouté à la main. Comme au Weebdle.
