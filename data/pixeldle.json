@@ -67436,7 +67436,9 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Programmer"
+   ],
    "hair": [
     "Black"
    ],
