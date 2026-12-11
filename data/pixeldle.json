@@ -63843,7 +63843,9 @@
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Worker"
+   ],
    "hair": [
     "N/A"
    ],
@@ -63911,7 +63913,9 @@
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Driver"
+   ],
    "hair": [
     "N/A"
    ],
@@ -63960,7 +63964,9 @@
    "nationality": [
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Businessperson"
+   ],
    "hair": null,
    "franchise": "Breathedge",
    "developer": "RedRuins Softworks",
@@ -67363,7 +67369,10 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Bartender",
+    "Waiter"
+   ],
    "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
@@ -67392,7 +67401,10 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Miner",
+    "Worker"
+   ],
    "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
@@ -67422,7 +67434,9 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Cleric"
+   ],
    "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
@@ -67451,7 +67465,9 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
@@ -67564,7 +67580,9 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Pilot"
+   ],
    "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
@@ -67594,7 +67612,9 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Scientist"
+   ],
    "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",
@@ -67651,7 +67671,9 @@
     "Italy",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Journalist"
+   ],
    "hair": null,
    "franchise": "Saturnalia",
    "developer": "Santa Ragione",

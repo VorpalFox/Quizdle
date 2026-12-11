@@ -9,6 +9,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { normalize } from '../src/engine/search.js'
 import type { AttributeValue } from '../src/engine/types.js'
 import { fetchPages, infobox, infoboxValues, request, type EnrichKey } from './pixeldleEnrich.js'
+import { templateFields } from './fandom.js'
 import { introRoles, introText, MAX_INTRO_SENTENCES, WHAT_HE_IS } from './intro.js'
 import { DEVELOPMENT, textHair } from './wikiText.js'
 import type { WikiSettings } from '../src/subjects/manual.js'
@@ -105,6 +106,30 @@ export function introAlignment(intro: string): 'hostile' | 'friendly' | null {
   return hostile > friendly ? 'hostile' : 'friendly'
 }
 
+// L'introduction d'une page, ou à défaut le champ « description » de son 1er modèle qui en a un : la ClueBox du wiki
+// de Saturnalia (« A geologist assaying viability of Gravoi's mines. »), la fiche des persos de Breathedge. Ses phrases
+// sans verbe d'état lues comme « It is … », pour que introRoles y trouve le rôle (« It is a geologist… » → Scientifique).
+// Les cheveux n'en ont pas besoin : textHair lit déjà toute la page, modèles compris.
+export function pageIntro(wikitext: string): string {
+  const intro = introText(wikitext)
+  if (intro.trim())
+    return intro
+  const description = templateDescription(wikitext)
+  if (!description)
+    return intro
+  return introText(description).split(/(?<=[.!?])\s+/)
+    .map(sentence => WHAT_HE_IS.test(sentence) ? sentence : `It is ${sentence}`)
+    .join(' ')
+}
+
+function templateDescription(wikitext: string): string | null {
+  for (const match of wikitext.matchAll(/\{\{\s*[^|{}\n]+/g)) {
+    const description = templateFields(wikitext, match.index!).description?.trim()
+    if (description)
+      return description
+  }
+  return null
+}
 
 export { DEVELOPMENT, introRoles, introText, textHair }
 
@@ -341,7 +366,7 @@ export async function wikiCharacters(wiki: Wiki, max: number, known: Set<string>
     for (const [key, list] of pageUntranslated)
       untranslated.set(key, [...untranslated.get(key) ?? [], ...list])
     names.add(normalize(name))
-    chosen.push({ title, name, length, values, games: { ...pageGames(text, fields), intro: [introText(full || text)] }, ...section ? { section } : {} })
+    chosen.push({ title, name, length, values, games: { ...pageGames(text, fields), intro: [pageIntro(full || text)] }, ...section ? { section } : {} })
   }
   // Les pages qui présentent plusieurs personnages d'abord, lues en entier : un personnage par infobox
   let listed = 0
