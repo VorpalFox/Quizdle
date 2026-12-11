@@ -5,6 +5,7 @@ describe('expandSpecies', () => {
   it('Animal_AjouteAnimal', () => {
     expect(expandSpecies('Fox')).toEqual(['Fox', 'Animal'])
     expect(expandSpecies(['Deity', 'Wolf'])).toEqual(['Deity', 'Wolf', 'Animal'])
+    expect(expandSpecies('Traveller')).toEqual(['Traveller', 'Android'])
   })
 
   it('EspeceComposee_SesDeuxParts', () => {
@@ -69,6 +70,7 @@ describe('hairOrNone', () => {
     expect(hairOrNone(null, ['Fox', 'Animal'])).toEqual(['N/A'])
     expect(hairOrNone(null, ['Gek'])).toEqual(['N/A'])
     expect(hairOrNone(null, ['Korvax'])).toEqual(['N/A'])
+    expect(hairOrNone(null, ['Traveller', 'Android'])).toEqual(['N/A'])
   })
 
   it('HumainSansCheveux_Vide', () => {

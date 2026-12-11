@@ -877,7 +877,10 @@
      "Gek"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Guide"
+   ]
   },
   "wiki-no-man-s-sky-null": {
    "_raison": "nom de page « -null- » ; le wiki dit « they »",
@@ -900,7 +903,10 @@
      "Traveller"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Adventurer"
+   ]
   },
   "wiki-no-man-s-sky-apollo": {
    "_raison": "un Voyageur au corps robotisé ; le wiki dit « they »",
@@ -909,7 +915,10 @@
      "Traveller"
     ]
    },
-   "gender": "Other"
+   "gender": "Other",
+   "occupation": [
+    "Adventurer"
+   ]
   },
   "wiki-no-man-s-sky-the-atlas": {
    "_raison": "entité cosmique",
@@ -923,7 +932,10 @@
     "plus": [
      "Deity"
     ]
-   }
+   },
+   "hair": [
+    "N/A"
+   ]
   },
   "wiki-chernobylite-sashko": {
    "species": {
@@ -6713,7 +6725,9 @@
      "Traveller"
     ],
     "gender": "Player's choice",
-    "occupation": null,
+    "occupation": [
+     "Adventurer"
+    ],
     "year": 2016,
     "franchise": "No Man's Sky"
    }
