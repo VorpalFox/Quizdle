@@ -50,7 +50,7 @@ import { pixeldle } from '../src/subjects/pixeldle/index.js'
 import { applyManual, finishManual, manualFile, readManual } from '../src/subjects/manual.js'
 import { aliases, uniqueNameParts, type CharacterName } from './anilist.js'
 import { wikidataGender, wikidataHair, wikidataOccupation } from './wikidata.js'
-import { FRANCHISE_DEVELOPERS, FRANCHISE_GENRES, FRANCHISE_WORLDS, REAL_WORLD, expandSpecies, franchiseUniverses, franchiseWorld, hairOrNone, mergeOccupations, occupationOrChoice, translateDeveloper, translateGender, translateGenre, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from './pixeldleTranslate.js'
+import { FRANCHISE_DEVELOPERS, FRANCHISE_GENRES, FRANCHISE_WORLDS, REAL_WORLD, expandSpecies, franchiseUniverses, franchiseWorld, hairOrNone, mergeOccupations, nameTitleOccupations, occupationOrChoice, translateDeveloper, translateGender, translateGenre, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from './pixeldleTranslate.js'
 import { findWikis, wikisRecap } from './pixeldleWikis.js'
 import { AFFILIATIONS, cumulatedOccupations, enrichFromWikis, FIRST_WIKI_OCCUPATION, INTERNAL_SPECIES, NAME_TITLE } from './pixeldleEnrich.js'
 import { fillUnknowns } from './unknownValues.js'
@@ -684,8 +684,10 @@ const withIntroOccupation = (entry: Entry): Entry => {
     ({ roles, occupation } = fromIntro(wikipediaIntros.get(entry.id)!))
     source = WIKIPEDIA
   }
-  // Rien dans l'intro : le titre de noblesse du nom (« Lord Hammond »), en tout dernier recours
-  const titled = (entry.attributes[NAME_TITLE] as string[] | null | undefined) ?? []
+  // Rien dans l'intro : le titre de noblesse du nom de l'infobox (« Lord Hammond »), sinon le titre en tête du nom ou
+  // d'un alias (« Priest Entity Nada »), en tout dernier recours
+  const nobleTitle = (entry.attributes[NAME_TITLE] as string[] | null | undefined) ?? []
+  const titled = nobleTitle.length > 0 ? nobleTitle : nameTitleOccupations(entry.name, entry.aliases)
   if (occupation.length === 0 && titled.length > 0)
     return { ...entry, attributes: { ...entry.attributes, occupation: titled } }
   if (occupation.length === 0)

@@ -835,7 +835,9 @@
     "Zora"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": null,
    "franchise": "The Legend of Zelda",
    "developer": "Nintendo",
@@ -894,6 +896,27 @@
     "Action-adventure"
    ],
    "year": 1993
+  }
+ },
+ {
+  "id": "Q73154682",
+  "name": "Revali",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Piaf"
+   ],
+   "nationality": null,
+   "occupation": null,
+   "hair": null,
+   "franchise": "The Legend of Zelda",
+   "developer": "Nintendo",
+   "genres": [
+    "Action-adventure",
+    "RPG"
+   ],
+   "year": 2017
   }
  },
  {
@@ -992,33 +1015,6 @@
     "Action-adventure"
    ],
    "year": 1998
-  }
- },
- {
-  "id": "Q73152840",
-  "name": "Sidon",
-  "aliases": [
-   "King Sidon",
-   "Prince Sidon"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Zora"
-   ],
-   "nationality": [
-    "Zora Domain",
-    "Hyrule"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "The Legend of Zelda",
-   "developer": "Nintendo",
-   "genres": [
-    "Action-adventure",
-    "RPG"
-   ],
-   "year": 2017
   }
  },
  {
@@ -9931,7 +9927,9 @@
     "Salmonid"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": [
     "N/A"
    ],
@@ -10778,7 +10776,9 @@
     "Animal"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Spy"
+   ],
    "hair": [
     "N/A"
    ],
@@ -11166,7 +11166,9 @@
     "Quartu",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Leader"
+   ],
    "hair": null,
    "franchise": "Ratchet & Clank",
    "developer": "Insomniac Games",
@@ -11224,7 +11226,9 @@
     "Teraklon Six",
     "Lost in the Galaxy"
    ],
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": null,
    "franchise": "Ratchet & Clank",
    "developer": "Insomniac Games",
@@ -11826,6 +11830,7 @@
     "Haven City"
    ],
    "occupation": [
+    "Noble",
     "Marksman",
     "Mage",
     "Shooter"
@@ -12393,7 +12398,9 @@
     "India",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Police officer"
+   ],
    "hair": [
     "Black"
    ],
@@ -50177,7 +50184,10 @@
     "Human"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Knight",
+    "Fighter"
+   ],
    "hair": null,
    "franchise": "Dark Souls",
    "developer": "FromSoftware",
@@ -65568,7 +65578,9 @@
     "United Kingdom",
     "Monde réel"
    ],
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": [
     "Purple",
     "Grey"
@@ -66663,7 +66675,9 @@
     "Habitat Ring",
     "Elysium"
    ],
-   "occupation": null,
+   "occupation": [
+    "Noble"
+   ],
    "hair": [
     "Ginger"
    ],

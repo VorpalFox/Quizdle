@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { expandSpecies, internalNameSpecies, franchiseUniverses, franchiseWorld, hairOrNone, isRealPlace, mergeOccupations, occupationOrChoice, weaponOccupations, placeCountry, translateDeveloper, translateGender, translateGenre, translateNationality, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from '../pixeldleTranslate.js'
+import { expandSpecies, internalNameSpecies, franchiseUniverses, franchiseWorld, hairOrNone, isRealPlace, mergeOccupations, nameTitleOccupations, occupationOrChoice, weaponOccupations, placeCountry, translateDeveloper, translateGender, translateGenre, translateNationality, translateOccupation, translatePlace, translateSpecies, withRealWorld, withWorld } from '../pixeldleTranslate.js'
 
 describe('expandSpecies', () => {
   it('Animal_AjouteAnimal', () => {
@@ -382,5 +382,20 @@ describe('internalNameSpecies', () => {
     expect(internalNameSpecies('BlackGriffon')).toEqual(['Griffin'])
     expect(internalNameSpecies('MoonQueen')).toEqual([])
     expect(internalNameSpecies('')).toEqual([])
+  })
+})
+
+describe('nameTitleOccupations', () => {
+  it('TitreEnTête_Occupation', () => {
+    expect(nameTitleOccupations('Nada', ['Priest Entity Nada'])).toEqual(['Cleric'])
+    expect(nameTitleOccupations('Constable Neyla')).toEqual(['Police officer'])
+  })
+
+  it('PasUnTitre_Rien', () => {
+    expect(nameTitleOccupations('Lord of Games')).toEqual([])
+    expect(nameTitleOccupations('Spunky Goal')).toEqual([])
+    expect(nameTitleOccupations('Flowey', ['Photoshop Flowey'])).toEqual([])
+    expect(nameTitleOccupations('Mario', ['Super Mario Bros'])).toEqual([])
+    expect(nameTitleOccupations('Doctor Nefarious Tropy')).toEqual([])
   })
 })
