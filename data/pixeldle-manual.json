@@ -135,7 +135,9 @@
   "Q11294748",
   "Q11308833",
   "Q65115340",
-  "Q101210245"
+  "Q101210245",
+  "wiki-saturnalia-idir-izem",
+  "wiki-saturnalia-tecla-murgia"
  ],
  "edit": {
   "Q104901351": {
@@ -766,92 +768,6 @@
    "_raison": "robot de la coop",
    "gender": "Genderless"
   },
-  "wiki-saturnalia-the-creature": {
-   "_raison": "le monstre",
-   "name": "La Créature",
-   "aliases": [
-    "The Creature",
-    "Créature"
-   ],
-   "gender": "Genderless",
-   "species": {
-    "plus": [
-     "Monster"
-    ]
-   }
-  },
-  "wiki-saturnalia-gabriele-mirai": {
-   "_raison": "père de Claudia",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-umberto-aulas": {
-   "_raison": "père de Sergio",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-damiano-orsi": {
-   "_raison": "sacristain",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-bruno-bissani": {
-   "_raison": "seigneur du château",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-eliana-murgia": {
-   "_raison": "sœur de Tecla",
-   "gender": "Female",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-mara-mirai": {
-   "_raison": "tante de Claudia",
-   "gender": "Female",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-leone": {
-   "_raison": "mineur",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-rupert-crowley": {
-   "_raison": "pilote de la RAF",
-   "gender": "Male",
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
   "wiki-chernobylite-semonov": {
    "_raison": "professeur",
    "occupation": {
@@ -1008,20 +924,6 @@
    }
   },
   "wiki-chernobylite-anton": {
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-idir-izem": {
-   "species": {
-    "plus": [
-     "Human"
-    ]
-   }
-  },
-  "wiki-saturnalia-tecla-murgia": {
    "species": {
     "plus": [
      "Human"
@@ -7833,23 +7735,6 @@
     "Blair"
    ],
    "limit": 20
-  },
-  "Saturnalia": {
-   "_raison": "la Créature hors de la catégorie ; les PNJ (fiches d'indices) n'ont pas de sexe dans le wiki",
-   "pages": [
-    "The Creature"
-   ],
-   "preferred": [
-    "Gabriele Mirai",
-    "Umberto Aulas",
-    "Damiano Orsi",
-    "Bruno Bissani",
-    "Eliana Murgia",
-    "Mara Mirai",
-    "Leone",
-    "Rupert Crowley"
-   ],
-   "limit": 15
   },
   "Chernobylite": {
    "_raison": "la catégorie ne range que 2 personnages",

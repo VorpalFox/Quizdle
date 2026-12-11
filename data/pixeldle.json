@@ -65658,6 +65658,7 @@
   "name": "Bruno Ostvald",
   "aliases": [
    "Ostvald Bruno",
+   "Bruno",
    "Ostvald"
   ],
   "attributes": {
@@ -67321,279 +67322,6 @@
   }
  },
  {
-  "id": "wiki-saturnalia-the-creature",
-  "name": "La Créature",
-  "aliases": [
-   "The Creature",
-   "Créature"
-  ],
-  "attributes": {
-   "gender": "Genderless",
-   "species": [
-    "Monster"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-gabriele-mirai",
-  "name": "Gabriele Mirai",
-  "aliases": [
-   "Mirai Gabriele",
-   "Gabriele"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": [
-    "Bartender",
-    "Waiter"
-   ],
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-umberto-aulas",
-  "name": "Umberto Aulas",
-  "aliases": [
-   "Aulas Umberto",
-   "Umberto"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": [
-    "Miner",
-    "Worker"
-   ],
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-damiano-orsi",
-  "name": "Damiano Orsi",
-  "aliases": [
-   "Orsi Damiano",
-   "Damiano",
-   "Orsi"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": [
-    "Cleric"
-   ],
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-bruno-bissani",
-  "name": "Bruno Bissani",
-  "aliases": [
-   "Bissani Bruno",
-   "Bissani"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": [
-    "Noble"
-   ],
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-eliana-murgia",
-  "name": "Eliana Murgia",
-  "aliases": [
-   "Murgia Eliana",
-   "Eliana"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-mara-mirai",
-  "name": "Mara Mirai",
-  "aliases": [
-   "Mirai Mara"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-leone",
-  "name": "Leone",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-rupert-crowley",
-  "name": "Rupert Crowley",
-  "aliases": [
-   "Crowley Rupert",
-   "Rupert",
-   "Crowley"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": [
-    "Pilot"
-   ],
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
   "id": "wiki-saturnalia-anita-giannini",
   "name": "Anita Giannini",
   "aliases": [
@@ -67626,39 +67354,11 @@
   }
  },
  {
-  "id": "wiki-saturnalia-idir-izem",
-  "name": "Idir Izem",
-  "aliases": [
-   "Izem Idir",
-   "Idir"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
   "id": "wiki-saturnalia-paul-izem",
   "name": "Paul Izem",
   "aliases": [
-   "Izem Paul"
+   "Izem Paul",
+   "Izem"
   ],
   "attributes": {
    "gender": "Male",
@@ -67688,7 +67388,8 @@
   "id": "wiki-saturnalia-claudia-mirai",
   "name": "Claudia Mirai",
   "aliases": [
-   "Mirai Claudia"
+   "Mirai Claudia",
+   "Mirai"
   ],
   "attributes": {
    "gender": "Female",
@@ -67717,39 +67418,11 @@
   "name": "Sergio Aulas",
   "aliases": [
    "Aulas Sergio",
-   "Sergio"
+   "Sergio",
+   "Aulas"
   ],
   "attributes": {
    "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Gravoi",
-    "Sardinia",
-    "Italy",
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Saturnalia",
-   "developer": "Santa Ragione",
-   "genres": [
-    "Survival horror",
-    "Roguelike"
-   ],
-   "year": 2022
-  }
- },
- {
-  "id": "wiki-saturnalia-tecla-murgia",
-  "name": "Tecla Murgia",
-  "aliases": [
-   "Murgia Tecla",
-   "Tecla"
-  ],
-  "attributes": {
-   "gender": "Female",
    "species": [
     "Human"
    ],
