@@ -391,9 +391,12 @@ describe('nameTitleOccupations', () => {
     expect(nameTitleOccupations('Constable Neyla')).toEqual(['Police officer'])
   })
 
+  it('Spunky_Fighter', () => {
+    expect(nameTitleOccupations('Spunky Goal')).toEqual(['Fighter'])
+  })
+
   it('PasUnTitre_Rien', () => {
     expect(nameTitleOccupations('Lord of Games')).toEqual([])
-    expect(nameTitleOccupations('Spunky Goal')).toEqual([])
     expect(nameTitleOccupations('Flowey', ['Photoshop Flowey'])).toEqual([])
     expect(nameTitleOccupations('Mario', ['Super Mario Bros'])).toEqual([])
     expect(nameTitleOccupations('Doctor Nefarious Tropy')).toEqual([])

@@ -739,7 +739,7 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/sailor|navigator|boat captain|seaman|lord admiral/, 'Sailor'],
   [/\bspy\b|^agent|operative|informant|interrogator|mi6/, 'Spy'],
   [/soldier|army|navy|marine|military|commander|^general$|general of|admiral|captain|corporal|sergeant|lieutenant|colonel|\bmajor\b|officer|warlord|warmonger|seals|s\.t\.a\.r\.s|u\.b\.c\.s|bsaa|tekken force|squire|serviceman/, 'Soldier'],
-  [/martial artist|fighter|boxer|wrestler|luchador|gladiator|brawler|karate|kung fu|thunderdome/, 'Fighter'],
+  [/martial artist|fighter|boxer|wrestler|luchador|gladiator|brawler|karate|kung fu|thunderdome|\bspunky\b/, 'Fighter'],
   [/knight|paladin|templar/, 'Knight'],
   [/samurai|ronin/, 'Samurai'],
   [/swordsman|swordswoman|swordmaster|blademaster/, 'Swordsman'],
