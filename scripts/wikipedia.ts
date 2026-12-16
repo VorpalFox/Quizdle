@@ -8,7 +8,7 @@ import type { AttributeValue, Entry } from '../src/engine/types.js'
 import { hairColors, sleep, splitOccupations, type CharacterName } from './anilist.js'
 import { addedValues } from './translate.js'
 import { addUnknowns, isUnknownValue, UNKNOWN_KEYS, unknownKeys } from './unknownValues.js'
-import { infoboxAge } from './wikiText.js'
+import { infoboxAge, UNRELEASED } from './wikiText.js'
 
 const LANGUAGES = ['fr', 'en'] as const
 type Language = typeof LANGUAGES[number]
@@ -141,13 +141,10 @@ export function wikiGender(value: string | null): string | null {
   return value ? GENDERS[normalize(value.split(',')[0]!)] ?? null : null
 }
 
-// Une version jamais sortie du jeu : « Auburn (concept arts) », « Blonde (beta) » (Nathan Prescott, Life Is Strange)
-const UNRELEASED = /\([^)]*\b(?:concept|beta|prototype|early design|cut content|unused|pre-?release)[^)]*\)/i
-
 // Toutes les couleurs citées par l'infobox (« White, with light blue tips and green streaks »), sauf celles d'une
-// version jamais sortie
+// version jamais sortie, dite entre parenthèses : « Auburn (concept arts) » (Nathan Prescott, Life Is Strange)
 export function wikiHair(value: string | null): string[] | null {
-  const released = (value ?? '').split(/\s*(?:,|\n)\s*(?![^(]*\))/).filter(item => !UNRELEASED.test(item)).join(', ')
+  const released = (value ?? '').split(/\s*(?:,|\n)\s*(?![^(]*\))/).filter(item => !UNRELEASED.test((item.match(/\([^)]*\)/g) ?? []).join(' '))).join(', ')
   const colors = released ? hairColors(released) : []
   return colors.length > 0 ? colors : null
 }

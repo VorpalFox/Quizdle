@@ -48081,7 +48081,8 @@
   "id": "wiki-tomb-raider-mathias",
   "name": "Mathias",
   "aliases": [
-   "Mathias (Survivor Timeline)"
+   "Mathias (Survivor Timeline)",
+   "Father Mathias"
   ],
   "attributes": {
    "gender": "Male",
@@ -48263,7 +48264,9 @@
  {
   "id": "wiki-god-of-war-atreus",
   "name": "Atreus",
-  "aliases": [],
+  "aliases": [
+   "Loki Laufeyson"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -48295,7 +48298,9 @@
  {
   "id": "wiki-god-of-war-thor",
   "name": "Thor",
-  "aliases": [],
+  "aliases": [
+   "Thor Odinson"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -48325,7 +48330,10 @@
  {
   "id": "wiki-god-of-war-odin",
   "name": "Odin",
-  "aliases": [],
+  "aliases": [
+   "All-Father",
+   "Odin Borrson"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -48356,7 +48364,10 @@
  {
   "id": "wiki-god-of-war-freya",
   "name": "Freya",
-  "aliases": [],
+  "aliases": [
+   "Frigg",
+   "Witch of the Woods"
+  ],
   "attributes": {
    "gender": "Female",
    "species": [
@@ -48445,7 +48456,9 @@
  {
   "id": "wiki-god-of-war-heimdall",
   "name": "Heimdall",
-  "aliases": [],
+  "aliases": [
+   "Heimdall Odinson"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -48475,7 +48488,10 @@
  {
   "id": "wiki-god-of-war-hades",
   "name": "Hades",
-  "aliases": [],
+  "aliases": [
+   "Háidēs",
+   "Pluto"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -48504,7 +48520,9 @@
  {
   "id": "wiki-god-of-war-mimir",
   "name": "Mimir",
-  "aliases": [],
+  "aliases": [
+   "Puck"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -48810,7 +48828,8 @@
   "aliases": [
    "Mataki Bernadette",
    "Bernadette",
-   "Mataki"
+   "Mataki",
+   "Boomer Lady"
   ],
   "attributes": {
    "gender": "Female",
@@ -49347,7 +49366,9 @@
  {
   "id": "wiki-devil-may-cry-lucia",
   "name": "Lucia",
-  "aliases": [],
+  "aliases": [
+   "χ (Chi)"
+  ],
   "attributes": {
    "gender": "Female",
    "species": [
@@ -49374,7 +49395,9 @@
  {
   "id": "wiki-devil-may-cry-credo",
   "name": "Credo",
-  "aliases": [],
+  "aliases": [
+   "Angelo Credo"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -49612,7 +49635,8 @@
   "aliases": [
    "Butterfly Madama",
    "Madama",
-   "Butterfly"
+   "Butterfly",
+   "Mistress of Atrocity"
   ],
   "attributes": {
    "gender": "Female",
@@ -49871,7 +49895,9 @@
  {
   "id": "wiki-nier-devola",
   "name": "Devola",
-  "aliases": [],
+  "aliases": [
+   "Debol"
+  ],
   "attributes": {
    "gender": "Female",
    "species": [
@@ -49904,7 +49930,9 @@
  {
   "id": "wiki-nier-popola",
   "name": "Popola",
-  "aliases": [],
+  "aliases": [
+   "Popol"
+  ],
   "attributes": {
    "gender": "Female",
    "species": [
@@ -50162,7 +50190,9 @@
   "aliases": [
    "Cinder of Lord Gwyn,",
    "Gwyn,",
-   "Cinder"
+   "Cinder",
+   "Gwyn, Lord of Sunlight",
+   "Lord Gwyn"
   ],
   "attributes": {
    "gender": "Male",
@@ -50190,7 +50220,9 @@
   "name": "Knight Artorias",
   "aliases": [
    "Artorias Knight",
-   "Artorias"
+   "Artorias",
+   "Artorias the Abysswalker",
+   "Wolf Knight"
   ],
   "attributes": {
    "gender": "Male",
@@ -50278,7 +50310,8 @@
   "name": "Anastacia of Astora",
   "aliases": [
    "Astora of Anastacia",
-   "Anastacia"
+   "Anastacia",
+   "The Ash Maiden"
   ],
   "attributes": {
    "gender": "Female",
@@ -50361,7 +50394,8 @@
   "aliases": [
    "Sunlight of Princess Gwynevere,",
    "Gwynevere,",
-   "Sunlight"
+   "Sunlight",
+   "Gwynevere, Queen of Sunlight"
   ],
   "attributes": {
    "gender": "Female",
@@ -52418,7 +52452,9 @@
  {
   "id": "wiki-horizon-helis",
   "name": "Helis",
-  "aliases": [],
+  "aliases": [
+   "The Terror of the Sun"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -52632,7 +52668,8 @@
   "aliases": [
    "Moray Vera",
    "Vera",
-   "Moray"
+   "Moray",
+   "Granny Rags"
   ],
   "attributes": {
    "gender": "Female",
@@ -52968,7 +53005,8 @@
   "id": "wiki-life-is-strange-gabe-chen",
   "name": "Gabe Chen",
   "aliases": [
-   "Chen Gabe"
+   "Chen Gabe",
+   "Gabe"
   ],
   "attributes": {
    "gender": "Male",
@@ -53002,7 +53040,8 @@
   "aliases": [
    "Llewellyn-Fayyad Safiya",
    "Safiya",
-   "Llewellyn-Fayyad"
+   "Llewellyn-Fayyad",
+   "Safi"
   ],
   "attributes": {
    "gender": "Female",
@@ -53034,7 +53073,8 @@
   "name": "Chris Eriksen",
   "aliases": [
    "Eriksen Chris",
-   "Eriksen"
+   "Eriksen",
+   "Chris"
   ],
   "attributes": {
    "gender": "Male",
@@ -54165,7 +54205,8 @@
   "aliases": [
    "Suleiman Kadir",
    "Kadir",
-   "Suleiman"
+   "Suleiman",
+   "Rais"
   ],
   "attributes": {
    "gender": "Male",
@@ -55040,7 +55081,8 @@
   "id": "wiki-sons-of-the-forest-edward-puffton",
   "name": "Edward Puffton",
   "aliases": [
-   "Puffton Edward"
+   "Puffton Edward",
+   "Puff Corp"
   ],
   "attributes": {
    "gender": "Male",
@@ -55227,9 +55269,7 @@
     "Celebrity",
     "Artist"
    ],
-   "hair": [
-    "Purple"
-   ],
+   "hair": null,
    "franchise": "Divinity: Original Sin",
    "developer": "Larian Studios",
    "genres": [
@@ -55267,7 +55307,8 @@
   "id": "wiki-divinity-original-sin-marcus-miles",
   "name": "Marcus Miles",
   "aliases": [
-   "Miles Marcus"
+   "Miles Marcus",
+   "Beast"
   ],
   "attributes": {
    "gender": "Male",
@@ -55296,7 +55337,8 @@
   "name": "Braccus Rex",
   "aliases": [
    "Rex Braccus",
-   "Braccus"
+   "Braccus",
+   "The Source King"
   ],
   "attributes": {
    "gender": "Male",
@@ -55618,7 +55660,9 @@
  {
   "id": "wiki-kingdom-come-deliverance-mutt",
   "name": "Mutt",
-  "aliases": [],
+  "aliases": [
+   "Good Boy Mutt"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -55839,7 +55883,8 @@
   "name": "Bernard of Oleshna",
   "aliases": [
    "Oleshna of Bernard",
-   "Oleshna"
+   "Oleshna",
+   "Captain Bernard"
   ],
   "attributes": {
    "gender": "Male",
@@ -55966,7 +56011,9 @@
  {
   "id": "wiki-the-long-dark-jeremiah",
   "name": "Jeremiah",
-  "aliases": [],
+  "aliases": [
+   "John"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -56662,7 +56709,9 @@
  {
   "id": "wiki-alice-madness-returns-jabberwock",
   "name": "Jabberwock",
-  "aliases": [],
+  "aliases": [
+   "Jabberwocky"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -56771,7 +56820,9 @@
  {
   "id": "wiki-alice-madness-returns-dormouse",
   "name": "Dormouse",
-  "aliases": [],
+  "aliases": [
+   "Dormy"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -56832,7 +56883,9 @@
  {
   "id": "wiki-alice-madness-returns-dollmaker",
   "name": "Dollmaker",
-  "aliases": [],
+  "aliases": [
+   "Dr. Angus Bumby"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -56843,7 +56896,8 @@
    ],
    "occupation": [
     "Criminal",
-    "Driver"
+    "Driver",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -57013,7 +57067,8 @@
   "id": "wiki-alice-madness-returns-lizzie-liddell",
   "name": "Lizzie Liddell",
   "aliases": [
-   "Liddell Lizzie"
+   "Liddell Lizzie",
+   "Lizzie"
   ],
   "attributes": {
    "gender": "Female",
@@ -61035,7 +61090,8 @@
   "id": "wiki-dead-island-ryder-white",
   "name": "Ryder White",
   "aliases": [
-   "White Ryder"
+   "White Ryder",
+   "Voice"
   ],
   "attributes": {
    "gender": "Male",
@@ -64512,7 +64568,8 @@
   "id": "wiki-jagged-alliance-robert-james-sullivan",
   "name": "Robert James Sullivan",
   "aliases": [
-   "Sullivan James Robert"
+   "Sullivan James Robert",
+   "Scully"
   ],
   "attributes": {
    "gender": "Male",
@@ -64709,7 +64766,10 @@
  {
   "id": "wiki-rebel-galaxy-connor",
   "name": "Connor",
-  "aliases": [],
+  "aliases": [
+   "the Catholic",
+   "the Stupidest Man in the Montana System"
+  ],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -65947,7 +66007,8 @@
   "id": "wiki-nancy-drew-samantha-quick",
   "name": "Samantha Quick",
   "aliases": [
-   "Quick Samantha"
+   "Quick Samantha",
+   "Zoe Wolfe"
   ],
   "attributes": {
    "gender": "Female",
@@ -66466,7 +66527,8 @@
   "aliases": [
    "Bha'gor Ishaela",
    "Ishaela",
-   "Bha'gor"
+   "Bha'gor",
+   "Mother of the Eschaton"
   ],
   "attributes": {
    "gender": "Female",
@@ -66763,7 +66825,9 @@
  {
   "id": "wiki-deponia-lotti",
   "name": "Lotti",
-  "aliases": [],
+  "aliases": [
+   "Lotto"
+  ],
   "attributes": {
    "gender": "Female",
    "species": [
@@ -66851,7 +66915,8 @@
   "name": "Spunky Goal",
   "aliases": [
    "Goal Spunky",
-   "Spunky"
+   "Spunky",
+   "Spunky-Donna-Goal"
   ],
   "attributes": {
    "gender": "Female",
@@ -68571,7 +68636,8 @@
   "aliases": [
    "Malpart Arnaud",
    "Arnaud",
-   "Malpart"
+   "Malpart",
+   "Wall"
   ],
   "attributes": {
    "gender": "Male",
@@ -68694,7 +68760,9 @@
  {
   "id": "wiki-a-plague-tale-sophia",
   "name": "Sophia",
-  "aliases": [],
+  "aliases": [
+   "The Scorpion of the Seas"
+  ],
   "attributes": {
    "gender": "Female",
    "species": [

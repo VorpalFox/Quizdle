@@ -20,6 +20,9 @@ const APPEARANCE = /^==+\s*(?:physical\s+)?(?:appearance|design|description)\s*=
 // Ce que Wikipédia raconte de la conception du personnage, pas de ce qu'il est dans le jeu : « the original design »,
 // « the novel redesigns him with long red hair », « an outfit was considered to have black hair »
 export const DEVELOPMENT = /\b(?:original(?:ly)?|initial(?:ly)?|concepts?|early|considered|redesign\w*|prototypes?|novels?|films?|adaptations?|cosplay\w*|beta|corpse)\b/i
+// Une version du jeu pas sortie, sautée sur tous les wikis : « In early access of the game she had purple hair » (Lohse,
+// Divinity), « In previous versions… », « Her beta design… »
+export const UNRELEASED = /\b(?:early access|beta|demo|concept arts?|prototypes?|unused|cut content|pre-?release|(?:previous|earlier|older) (?:versions?|builds?)|early (?:builds?|designs?))\b/i
 const HAIR_IN_TEXT_ALL = new RegExp(HAIR_IN_TEXT.source, 'gi')
 const DARK_HAIR_IN_TEXT_ALL = new RegExp(DARK_HAIR_IN_TEXT.source, 'gi')
 const BALD = /\bbald\b|\bhairless\b|shaved head|shaven head/gi
@@ -69,7 +72,7 @@ function subjectHair(wikitext: string, skip?: RegExp): { colors: string[], excer
   if (!section)
     return null
   for (const found of plainText(section).matchAll(HAIR_SUBJECT)) {
-    if (skip?.test(found[0]))
+    if (skip?.test(found[0]) || UNRELEASED.test(found[0]))
       continue
     const clause = found[1]!.split(END_OF_HAIR)[0]!
     const colors = [...new Set([...clause.matchAll(SUBJECT_COLOR)].flatMap(match => hairColors(match[0])))].slice(0, MAX_HAIR_COLORS)
@@ -93,10 +96,13 @@ function hairIn(wikitext: string, pattern: RegExp, skip?: RegExp): { colors: str
     const former: string[] = []
     let excerpt = bald ? around(plain, bald.index!, bald[0].length) : ''
     for (const found of plain.matchAll(pattern)) {
-      const end = plain.indexOf('.', found.index + found[0].length)
-      const sentence = plain.slice(plain.lastIndexOf('.', found.index) + 1, end < 0 ? undefined : end)
+      // La phrase s'arrête aussi au retour à la ligne : une puce de Trivia n'a souvent pas de point
+      const after = found.index + found[0].length
+      const ends = [plain.indexOf('.', after), plain.indexOf('\n', after)].filter(index => index >= 0)
+      const start = Math.max(plain.lastIndexOf('.', found.index), plain.lastIndexOf('\n', found.index)) + 1
+      const sentence = plain.slice(start, ends.length > 0 ? Math.min(...ends) : undefined)
       const colors = pattern === DARK_HAIR_IN_TEXT_ALL ? [DARK_HAIR] : hairColors(found[1]!)
-      if (skip?.test(sentence) || colors.length === 0)
+      if (skip?.test(sentence) || UNRELEASED.test(sentence) || colors.length === 0)
         continue
       excerpt ||= around(plain, found.index, found[0].length)
       // Les anciens cheveux, annoncés juste avant (« which replaced his former short black hair », « She used to have

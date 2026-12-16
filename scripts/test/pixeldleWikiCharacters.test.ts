@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { characterName, DEVELOPMENT, citedYear, introText, templateGames, isCharacterCategory, isCharacterPage, introAlignment, introFunction, introRoles, listedCharacters, pageIntro, pronounGender, sameCharacter, textHair } from '../pixeldleWikiCharacters.js'
+import { characterName, DEVELOPMENT, citedYear, introAliases, introText, templateGames, isCharacterCategory, isCharacterPage, introAlignment, introFunction, introRoles, listedCharacters, pageIntro, pronounGender, sameCharacter, textHair } from '../pixeldleWikiCharacters.js'
 
 describe('pages des personnages', () => {
   it('retire la précision entre parenthèses du nom', () => {
@@ -153,6 +153,11 @@ describe('textHair', () => {
     expect(textHair(page)?.colors).toEqual(['Blond'])
   })
 
+  it('VersionPasSortie_Sautee', () => {
+    const page = ['== Trivia ==', '* In early access of the game she had purple hair', '* She has long red hair.'].join('\n')
+    expect(textHair(page)?.colors).toEqual(['Red'])
+  })
+
   it('SansSection_ToutLeTexte', () => {
     expect(textHair('A tall man with short brown hair and a beard.')?.colors).toEqual(['Brown'])
   })
@@ -273,5 +278,20 @@ describe('pageIntro', () => {
 
   it('PhraseAvecVerbe_PasDePréfixe', () => {
     expect(pageIntro('{{Box\n| description = A homeless man. He is dirty.\n}}')).toBe('It is A homeless man. He is dirty.')
+  })
+})
+
+describe('introAliases', () => {
+  it('NomEnGrasAnnonce_Alias', () => {
+    expect(introAliases("'''Marcus Miles''' better known as '''Beast''' is the cousin of the dwarven queen.")).toEqual(['Beast'])
+    expect(introAliases("'''Roxanne Wolf''', also known as '''Roxy''', is a glamrock animatronic.")).toEqual(['Roxy'])
+    expect(introAliases("'''Braccus Rex''', also known as '''The Source King,''' is a former ruler.")).toEqual(['The Source King'])
+    expect(introAliases("'''Artorias''', also known as '''\"Wolf Knight\"''', is a knight.")).toEqual(['Wolf Knight'])
+    expect(introAliases("'''Damian''' also known as '''the Damned One''' or '''[[Damned|The Damned]]''' is a son.")).toEqual(['the Damned One', 'The Damned'])
+  })
+
+  it('AutresGras_Ignores', () => {
+    expect(introAliases("'''Fane''' is an [[Eternal]] scholar from '''Divinity'''.")).toEqual([])
+    expect(introAliases("'''ZixZax''', sometimes referred to as Zixzax, is an imp.")).toEqual([])
   })
 })

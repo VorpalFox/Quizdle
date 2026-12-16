@@ -71,6 +71,8 @@ export interface WikiCharacter {
   games: { first: string[], all: string[], intro?: string[] }
   // Personnage d'une page qui en présente plusieurs (listPages) : son morceau de la page, à lire à la place de la page
   section?: string
+  // Les autres noms donnés par l'intro (« better known as '''Beast''' »)
+  aliases?: string[]
 }
 
 // Un compagnon ou un assistant, quand l'introduction le dit (« Epona is Link's horse », « Dog is Alyx's pet robot »,
@@ -202,6 +204,19 @@ export function citedYear(cited: WikiCharacter['games'], games: { names: string[
 // « Bayonetta (character) » → Bayonetta
 // « BE2:Man » → Man (pages préfixées par le jeu, sur le wiki de Breathedge)
 export const characterName = (title: string) => title.replace(/^[A-Z0-9]{2,5}:(?=\S)/, '').replace(/\s*\([^)]*\)\s*$/, '').trim()
+
+// Les autres noms en gras de l'intro, annoncés comme tels : « '''Marcus Miles''' better known as '''Beast''' »
+// (Divinity), « also known as '''Roxy''' ». Pas les autres gras (le nom lui-même, un titre).
+const ALIAS_LEAD = String.raw`(?:(?:also|better|more commonly|commonly|often|sometimes|simply)\s+)?(?:known|referred to|called)\s+as|nicknamed|a\.?k\.?a\.?|or simply`
+const INTRO_ALIASES = new RegExp(String.raw`\b(?:${ALIAS_LEAD}),?\s+(?:(?:the|simply)\s+)?((?:'''.+?'''(?:\s*(?:,|\bor\b|\band\b)\s*)?)+)`, 'gi')
+const MAX_ALIAS_LENGTH = 40
+export function introAliases(wikitext: string): string[] {
+  const intro = wikitext.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/gi, '').split(/\n==/)[0]!
+  const names = [...intro.matchAll(INTRO_ALIASES)].flatMap(match => [...match[1]!.matchAll(/'''(.+?)'''/g)].map(bold => bold[1]!))
+    .map(name => name.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/["“”]/g, '').replace(/\s+/g, ' ').replace(/[\s,;:]+$/, '').trim())
+    .filter(name => name && name.length <= MAX_ALIAS_LENGTH && !/[{}<>[\]|]/.test(name))
+  return [...new Set(names)]
+}
 
 export const isCharacterCategory = (title: string) => !SKIPPED_CATEGORY.test(title.replace(/^[^:]+:/, ''))
 export const isCharacterPage = (title: string) => !SKIPPED_PAGE.test(title)
@@ -366,7 +381,8 @@ export async function wikiCharacters(wiki: Wiki, max: number, known: Set<string>
     for (const [key, list] of pageUntranslated)
       untranslated.set(key, [...untranslated.get(key) ?? [], ...list])
     names.add(normalize(name))
-    chosen.push({ title, name, length, values, games: { ...pageGames(text, fields), intro: [pageIntro(full || text)] }, ...section ? { section } : {} })
+    const aliases = introAliases(full || text).filter(alias => normalize(alias) !== normalize(name))
+    chosen.push({ title, name, length, values, games: { ...pageGames(text, fields), intro: [pageIntro(full || text)] }, ...section ? { section } : {}, ...aliases.length > 0 ? { aliases } : {} })
   }
   // Les pages qui présentent plusieurs personnages d'abord, lues en entier : un personnage par infobox
   let listed = 0

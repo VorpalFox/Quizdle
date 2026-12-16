@@ -526,6 +526,13 @@ const wikidataEntries = enriched.entries.map(entry => {
 })
 const wikiNames = (character: WikiCharacter): CharacterName => ({ full: character.name, native: null, alternative: character.title === character.name ? [] : [character.title] })
 const wikiUniqueParts = uniqueNameParts([...selections.flatMap(({ chosen }) => chosen.map(nameFor)), ...fromWikis.flatMap(({ chosen }) => chosen.map(wikiNames))])
+// Les autres noms de l'intro (« better known as Beast ») : gardés même sans mot commun avec le nom, sauf s'ils sont
+// déjà le nom d'un autre perso ou l'alias de plusieurs (« Donna-Goal », Lady Goal et Spunky Goal dans Deponia)
+const quizNames = new Set([...selections.flatMap(({ chosen }) => chosen.map(candidate => candidate.name)), ...fromWikis.flatMap(({ chosen }) => chosen.map(character => character.name))].map(normalize))
+const introOwners = new Map<string, number>()
+for (const alias of fromWikis.flatMap(({ chosen }) => chosen.flatMap(character => [...new Set((character.aliases ?? []).map(normalize))])))
+  introOwners.set(alias, (introOwners.get(alias) ?? 0) + 1)
+const introNames = (character: WikiCharacter) => (character.aliases ?? []).filter(alias => !quizNames.has(normalize(alias)) && introOwners.get(normalize(alias)) === 1)
 const wikiBase: Entry[] = fromWikis.flatMap(({ franchise, chosen }) => chosen.map(character => {
   const first = firstGameOf(franchise)
   // Le jeu cité par la page : son année, son studio, ses genres. Sinon le 1er jeu de la franchise : juste pour un jeu
@@ -543,7 +550,7 @@ const wikiBase: Entry[] = fromWikis.flatMap(({ franchise, chosen }) => chosen.ma
   return {
     id: wikiId(franchise, character.name),
     name: character.name,
-    aliases: aliases(wikiNames(character), wikiUniqueParts).filter(alias => normalize(alias) !== normalize(character.name)),
+    aliases: [...new Set([...aliases(wikiNames(character), wikiUniqueParts), ...introNames(character)])].filter(alias => normalize(alias) !== normalize(character.name)),
     attributes: {
       gender: null, species: null, nationality: null, occupation: null, hair: null,
       ...character.values,
