@@ -12,7 +12,7 @@ import { disambiguationLinks } from './wikiText.js'
 import { frenchOccupation, translateOccupation as englishOccupation } from './translate.js'
 import { cleanValue, wikiGender, wikiHair } from './wikipedia.js'
 import { addUnknowns, isUnknownValue, UNKNOWN_KEYS } from './unknownValues.js'
-import { internalNameSpecies, translateGender, translateOccupation, translatePlace, translateSpecies, weaponOccupations } from './pixeldleTranslate.js'
+import { internalNameSpecies, isKnownSpecies, translateGender, translateOccupation, translatePlace, translateSpecies, weaponOccupations } from './pixeldleTranslate.js'
 import type { FranchiseWikis, Wiki } from './pixeldleWikis.js'
 const USER_AGENT = 'quizdle-data/1.0'
 const TITLES_PER_REQUEST = 50
@@ -36,7 +36,7 @@ const FIELDS = {
   location: ['location', 'located in', 'world'],
   occupation: ['occupation', 'occupations', 'occupation(s)', 'occupation:', 'profession', 'professions', 'job', 'jobs', 'career', 'role', 'work'],
   // Le grade ou la classe, faute d'occupation
-  rank: ['rank', 'class', 'position'],
+  rank: ['rank', 'class', 'position', 'specialization'],
   // Le comportement d'une créature envers le joueur (« Hostile » sur le wiki Minecraft)
   behavior: ['behavior', 'behaviour', 'temperament', 'disposition', 'aggression', 'hostility'],
   // Les armes : comment le personnage se bat (Épéiste, Tireur…), ajouté à son occupation
@@ -204,9 +204,32 @@ export function parseGender(value: string): string | null | undefined {
   return translateGender([value, firstItem(value)])
 }
 
-export function parseSpecies(value: string): string | null | undefined {
-  const item = firstItem(value)
-  return item ? translateSpecies(item) : null
+// Un état passé ou supposé, pas l'espèce d'aujourd'hui : « Human (formerly), Ghoul », « Gatherer (possibly) »
+const NOT_CURRENT = /\([^)]*\b(?:formerly|former|previously|originally|possibly|presumably|probably|optional)\b[^)]*\)/i
+
+// Les espèces d'une liste, sans parenthèses ni fraction (« 1/2 Jötunn »). Les séparateurs dans une parenthèse ne coupent
+// pas : « Ghoul (mutated variant; current) ». Si tout est ancien ou supposé, on garde quand même tout. Une liste qui
+// commence par un séparateur (« / hybrid ») n'a pas d'espèce lisible.
+export function speciesItems(value: string): string[] {
+  const items = value.split(/\s*(?:,|;|(?<!\d)\/(?!\d)|\bor\b)\s*(?![^(]*\))/)
+  if (!items[0]?.trim())
+    return []
+  const current = items.filter(item => !NOT_CURRENT.test(item))
+  return (current.length > 0 ? current : items)
+    .map(item => item.replace(/\s*\([^)]*\)/g, '').replace(/^\d+\/\d+\s+/, '').trim()).filter(Boolean)
+}
+
+// La 1re espèce comme avant (pas traduite : gardée telle quelle), puis les autres seulement si le dictionnaire les
+// connaît (« Human/demon » → Human et Demon), pas les bouts de phrase ni les titres (« Locust Queen », « but same as… »).
+// Écartée par le dictionnaire (« creature ») : retirée.
+export function parseSpecies(value: string): string[] {
+  const [first, ...others] = speciesItems(value)
+  if (!first)
+    return []
+  const translated = translateSpecies(first)
+  const main = translated === undefined ? [first] : translated ? [translated] : []
+  const more = others.filter(isKnownSpecies).map(translateSpecies).filter((name): name is string => Boolean(name))
+  return [...new Set([...main, ...more])]
 }
 
 // Les lieux d'une valeur. « Dragon Age II: » (un jeu, sans lieu derrière) est retiré ; « Koopa Kingdom: 48 Lava
@@ -350,13 +373,12 @@ export function infoboxValues(fields: Record<string, string>, untranslated: Map<
     result.gender = ratio >= 100 ? 'Male' : ratio <= 0 ? 'Female' : 'Other'
   const species = first(fields, FIELDS.species)
   if (species) {
+    const main = speciesItems(species)[0]
+    if (main && translateSpecies(main) === undefined)
+      note('species', main)
     const parsed = parseSpecies(species)
-    if (parsed === undefined) {
-      note('species', firstItem(species))
-      result.species = firstItem(species)
-    } else if (parsed) {
+    if (parsed.length > 0)
       result.species = parsed
-    }
   }
   // Tous les champs « pays » et « lieu » s'additionnent : « Pallet Town » (hometown) et « Kanto » (region)
   // Le lieu de naissance d'abord, puis les champs « lieu » et « pays ». Sinon, en dernier recours, là où on le croise.

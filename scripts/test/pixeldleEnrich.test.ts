@@ -48,8 +48,32 @@ describe('parseGender', () => {
 
 describe('parseSpecies', () => {
   it('Anglais_Traduit', () => {
-    expect(parseSpecies('Human / Nobody')).toBe('Human')
-    expect(parseSpecies('Dinosaur')).toBe('Dinosaur')
+    expect(parseSpecies('Dinosaur')).toEqual(['Dinosaur'])
+  })
+
+  it('Liste_EspecesConnuesEnPlus', () => {
+    expect(parseSpecies('Human/demon')).toEqual(['Human', 'Demon'])
+    expect(parseSpecies('Human, Locust Queen')).toEqual(['Human'])
+    expect(parseSpecies('Metroid, Human, and Chozo hybrid, later pure Phazon')).toEqual(['Metroid', 'Human'])
+  })
+
+  it('AncienneOuSupposee_Ecartee', () => {
+    expect(parseSpecies('Human (formerly), Ghoul')).toEqual(['Ghoul'])
+    expect(parseSpecies('Ghoul (mutated variant; current), Human (formerly)')).toEqual(['Ghoul'])
+    expect(parseSpecies('Human, Gatherer (possibly)')).toEqual(['Human'])
+    expect(parseSpecies('Human, Super mutant (optional)')).toEqual(['Human'])
+  })
+
+  it('Fraction_PasUnSeparateur', () => {
+    expect(parseSpecies('1/2 Jötunn, 1/4 God')[0]).toBe('Jötunn')
+  })
+
+  it('SeparateurEnTete_Rien', () => {
+    expect(parseSpecies('/ hybrid')).toEqual([])
+  })
+
+  it('ToutAncien_Garde', () => {
+    expect(parseSpecies('Human (formerly)')).toEqual(['Human'])
   })
 })
 
@@ -141,6 +165,8 @@ describe('infoboxValues', () => {
   it('SansOccupation_GradeOuClasse', () => {
     expect(infoboxValues({ rank: 'Commander' }, new Map()).occupation).toEqual(['Soldier'])
     expect(infoboxValues({ occupation: 'Scientist', rank: 'Commander' }, new Map()).occupation).toEqual(['Scientist'])
+    // La classe de Divinity
+    expect(infoboxValues({ specialization: 'Leader of Divine Order, Godwoken' }, new Map()).occupation).toEqual(['Leader'])
   })
 
   it('CreatureHostile_Predateur', () => {

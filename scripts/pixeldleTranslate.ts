@@ -175,12 +175,15 @@ const HAIRLESS_SPECIES = new Set(['Robot', 'Animal', 'Monster', 'Mob', 'Insect',
   'Zerg', 'Slime', 'Golem', 'Skeleton', 'Koopa', 'Kremling', 'Yoshi', 'Waddle Dee', 'Dark Matter', 'Metroid', 'Parasite', 'Flood',
   'Salmonid', 'Omnic', 'Pod', 'Coal', 'Toad', 'Gek', 'Korvax', 'Traveller'])
 
-// Les cheveux finaux : ceux trouvés, sinon N/A pour un robot, un animal, une créature (pas s'il est aussi humain)
+// Un peuple à cheveux : un dragon qui vit sous forme d'elfe en a (Ceiwad, Solasta)
+const HAIRED_SPECIES = new Set(['Human', 'Elf'])
+
+// Les cheveux finaux : ceux trouvés, sinon N/A pour un robot, un animal, une créature (pas s'il est aussi humain ou elfe)
 export function hairOrNone(hair: unknown, species: unknown): unknown {
   if (Array.isArray(hair) ? hair.length > 0 : hair)
     return hair
   const list = Array.isArray(species) ? species.map(String) : []
-  return list.some(name => HAIRLESS_SPECIES.has(name)) && !list.includes('Human') ? [NO_HAIR] : null
+  return list.some(name => HAIRLESS_SPECIES.has(name)) && !list.some(name => HAIRED_SPECIES.has(name)) ? [NO_HAIR] : null
 }
 
 // --- Armes ---
@@ -217,18 +220,26 @@ export function occupationOrChoice(occupation: string[] | null, species: unknown
   return list.includes("Player's choice") ? ["Player's choice"] : null
 }
 
-export function translateSpecies(label: string): string | null | undefined {
-  // « •Human » : sans la puce
+// La clé du dictionnaire : sans la puce (« •Human ») ni les qualificatifs
+function speciesKey(label: string): string {
   let name = key(label).replace(/^[\s・*•·-]+/, '')
   for (let previous = ''; previous !== name;) {
     previous = name
     name = name.replace(SPECIES_QUALIFIERS, '').trim()
   }
+  return name
+}
+
+export function translateSpecies(label: string): string | null | undefined {
+  const name = speciesKey(label)
   if (name in SPECIES)
     return SPECIES[name]
   // Les peuples d'une franchise déjà bien écrits (Koopa, Zerg, Asari) : gardés tels quels
   return /^\p{Lu}/u.test(label) ? label : undefined
 }
+
+// Une espèce que le dictionnaire connaît (pas juste gardée telle quelle)
+export const isKnownSpecies = (label: string) => speciesKey(label) in SPECIES
 
 // --- Nationalité ---
 
@@ -748,7 +759,8 @@ const ENGLISH_OCCUPATION_RULES: [RegExp, string | null][] = [
   [/warrior|barbarian|berserker/, 'Warrior'],
   // Magie, religion
   [/jedi/, 'Jedi'],
-  [/archmage|\bmage\b|wizard|witch|sorcer|warlock|necromancer|druid|shaman|summoner|abjurer|transmuter|diviner|enchant|conjur|alchemist|auror|medium|magician/, 'Mage'],
+  // « sourcerer » : les mages de la Source (Divinity)
+  [/archmage|\bmage\b|wizard|witch|sorcer|sourcer|warlock|necromancer|druid|shaman|summoner|abjurer|transmuter|diviner|enchant|conjur|alchemist|auror|medium|magician/, 'Mage'],
   [/priest|cleric|sacristan|sexton|\bmonks?\b|\bnun\b|clergy|bishop|archbishop|preacher|religious|cult leader|shrine|tekken grand high/, 'Cleric'],
   // Pouvoir
   // Au pluriel aussi : « the last of the Slayer Kings » (Ungrim Ironfist, Warhammer)

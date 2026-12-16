@@ -3648,7 +3648,8 @@
      "Dragon"
     ],
     "moins": [
-     "Demi-human"
+     "Demi-human",
+     "Android"
     ]
    }
   },
@@ -5619,6 +5620,13 @@
    "nationality": {
     "moins": [
      "Mushroom Kingdom"
+    ]
+   }
+  },
+  "Q11317615": {
+   "hair": {
+    "plus": [
+     "N/A"
     ]
    }
   }

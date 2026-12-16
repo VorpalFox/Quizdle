@@ -7206,9 +7206,9 @@
   "id": "Q613241",
   "name": "Kirby",
   "aliases": [
+   "Kirby of the Stars",
    "Nintendo Kirby",
-   "Kirby des Étoiles",
-   "Kirby of the Stars"
+   "Kirby des Étoiles"
   ],
   "attributes": {
    "gender": "Male",
@@ -7566,7 +7566,8 @@
   "attributes": {
    "gender": "Female",
    "species": [
-    "Metroid"
+    "Metroid",
+    "Human"
    ],
    "nationality": [
     "Tallon IV",
@@ -11550,7 +11551,8 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Human"
+    "Human",
+    "Robot"
    ],
    "nationality": [
     "Haven City"
@@ -12828,9 +12830,9 @@
   "name": "Lord Richard Croft",
   "aliases": [
    "Croft Richard Lord",
-   "Richard James Croft",
    "Lord Richard James Croft, Ph.D",
-   "Richard Croft"
+   "Richard Croft",
+   "Richard James Croft"
   ],
   "attributes": {
    "gender": "Male",
@@ -21420,12 +21422,12 @@
   "id": "Q56363422",
   "name": "Spy",
   "aliases": [
-   "The Spy",
    "Spy (Team Fortress 2)",
    "Spy (TF2)",
    "Blu Spy",
    "Red Spy",
-   "TF2 Spy"
+   "TF2 Spy",
+   "The Spy"
   ],
   "attributes": {
    "gender": "Male",
@@ -23054,7 +23056,8 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Darkin"
+    "Darkin",
+    "Human"
    ],
    "nationality": [
     "Shurima"
@@ -25135,13 +25138,12 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Slime"
+    "Slime",
+    "Human"
    ],
    "nationality": null,
    "occupation": null,
-   "hair": [
-    "N/A"
-   ],
+   "hair": null,
    "franchise": "Dragon Quest",
    "developer": "Spike Chunsoft",
    "genres": [
@@ -48254,6 +48256,7 @@
   "attributes": {
    "gender": "Male",
    "species": [
+    "Jötunn",
     "Deity"
    ],
    "nationality": [
@@ -49364,7 +49367,7 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Human"
+    "Artificial Demon"
    ],
    "nationality": [
     "Fortuna"
@@ -50810,13 +50813,16 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Object"
+    "Object",
+    "Deity"
    ],
    "nationality": [
     "Showdown Town",
     "Spiral Mountain"
    ],
-   "occupation": null,
+   "occupation": [
+    "Protector"
+   ],
    "hair": [
     "N/A"
    ],
@@ -55211,10 +55217,13 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Human"
+    "Human",
+    "Demon"
    ],
    "nationality": null,
-   "occupation": null,
+   "occupation": [
+    "Destroyer"
+   ],
    "hair": null,
    "franchise": "Divinity: Original Sin",
    "developer": "Larian Studios",
@@ -55371,6 +55380,7 @@
     "Merryweather"
    ],
    "occupation": [
+    "Mage",
     "Spy"
    ],
    "hair": null,
@@ -61299,7 +61309,8 @@
   "attributes": {
    "gender": "Female",
    "species": [
-    "Elf"
+    "Elf",
+    "Dragon"
    ],
    "nationality": [
     "Principality of Masgarth"
@@ -65125,7 +65136,8 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Human"
+    "Human",
+    "Spirit"
    ],
    "nationality": [
     "New Eden",
@@ -66768,7 +66780,8 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "D'ni"
+    "D'ni",
+    "Human"
    ],
    "nationality": [
     "D'ni"
@@ -66823,7 +66836,8 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "D'ni"
+    "D'ni",
+    "Human"
    ],
    "nationality": [
     "Myst"
@@ -66931,7 +66945,8 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "D'ni"
+    "D'ni",
+    "Human"
    ],
    "nationality": [
     "The Cleft"
@@ -66959,7 +66974,8 @@
   "attributes": {
    "gender": "Female",
    "species": [
-    "D'ni"
+    "D'ni",
+    "Human"
    ],
    "nationality": [
     "Earth",
@@ -68072,7 +68088,7 @@
   "attributes": {
    "gender": "Female",
    "species": [
-    "Human"
+    "Ghoul"
    ],
    "nationality": [
     "France",
@@ -68258,7 +68274,7 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Human"
+    "Ghoul"
    ],
    "nationality": [
     "South Africa",
@@ -68290,7 +68306,7 @@
   "attributes": {
    "gender": "Male",
    "species": [
-    "Human"
+    "Ghoul"
    ],
    "nationality": [
     "Switzerland",
