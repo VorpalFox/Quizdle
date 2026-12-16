@@ -141,9 +141,14 @@ export function wikiGender(value: string | null): string | null {
   return value ? GENDERS[normalize(value.split(',')[0]!)] ?? null : null
 }
 
-// Toutes les couleurs citées par l'infobox (« White, with light blue tips and green streaks »)
+// Une version jamais sortie du jeu : « Auburn (concept arts) », « Blonde (beta) » (Nathan Prescott, Life Is Strange)
+const UNRELEASED = /\([^)]*\b(?:concept|beta|prototype|early design|cut content|unused|pre-?release)[^)]*\)/i
+
+// Toutes les couleurs citées par l'infobox (« White, with light blue tips and green streaks »), sauf celles d'une
+// version jamais sortie
 export function wikiHair(value: string | null): string[] | null {
-  const colors = value ? hairColors(value) : []
+  const released = (value ?? '').split(/\s*(?:,|\n)\s*(?![^(]*\))/).filter(item => !UNRELEASED.test(item)).join(', ')
+  const colors = released ? hairColors(released) : []
   return colors.length > 0 ? colors : null
 }
 

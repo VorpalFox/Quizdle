@@ -138,7 +138,12 @@
   "Q101210245",
   "wiki-saturnalia-idir-izem",
   "wiki-saturnalia-tecla-murgia",
-  "Q73152840"
+  "Q73152840",
+  "wiki-divinity-original-sin-damian",
+  "wiki-divinity-original-sin-aetera",
+  "wiki-divinity-original-sin-windego",
+  "wiki-divinity-original-sin-the-lady-vengeance",
+  "wiki-divinity-original-sin-saheila"
  ],
  "edit": {
   "Q104901351": {
@@ -5620,13 +5625,6 @@
    "nationality": {
     "moins": [
      "Mushroom Kingdom"
-    ]
-   }
-  },
-  "Q11317615": {
-   "hair": {
-    "plus": [
-     "N/A"
     ]
    }
   }

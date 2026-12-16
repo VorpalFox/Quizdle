@@ -57,6 +57,11 @@ describe('wikiGender / wikiHair', () => {
     expect(wikiHair('Châtain et blanc')).toEqual(['Brown', 'White'])
     expect(wikiHair('White, with light blue tips and green streaks')).toEqual(['White', 'Blue', 'Green'])
   })
+
+  it('VersionPasSortie_Ecartee', () => {
+    expect(wikiHair('Light brown, Auburn (concept arts)')).toEqual(['Brown'])
+    expect(wikiHair('Black\nBlonde (beta)')).toEqual(['Black'])
+  })
 })
 
 describe('mentionsAnime', () => {

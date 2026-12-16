@@ -7575,9 +7575,7 @@
     "Lost in the Galaxy"
    ],
    "occupation": null,
-   "hair": [
-    "N/A"
-   ],
+   "hair": null,
    "franchise": "Metroid",
    "developer": "Retro Studios",
    "genres": [
@@ -8379,6 +8377,7 @@
     "Elusia",
     "Wintertide Village",
     "Garreg Mach Monastery",
+    "Dagsion",
     "Askr",
     "Archanea",
     "Leonster",
@@ -18132,9 +18131,7 @@
    "occupation": [
     "Criminal"
    ],
-   "hair": [
-    "Brown"
-   ],
+   "hair": null,
    "franchise": "Grand Theft Auto",
    "developer": "Rockstar Games",
    "genres": [
@@ -18230,7 +18227,8 @@
     "Monde réel"
    ],
    "occupation": [
-    "Criminal"
+    "Criminal",
+    "Soldier"
    ],
    "hair": [
     "Brown"
@@ -22144,7 +22142,9 @@
     "Shooter",
     "Criminal"
    ],
-   "hair": null,
+   "hair": [
+    "Black"
+   ],
    "franchise": "Overwatch",
    "developer": "Blizzard",
    "genres": [
@@ -22236,7 +22236,9 @@
     "Fighter",
     "Businessperson"
    ],
-   "hair": null,
+   "hair": [
+    "Bald"
+   ],
    "franchise": "Overwatch",
    "developer": "Blizzard",
    "genres": [
@@ -22503,7 +22505,9 @@
     "Vigilante",
     "Cleric"
    ],
-   "hair": null,
+   "hair": [
+    "Green"
+   ],
    "franchise": "Overwatch",
    "developer": "Blizzard",
    "genres": [
@@ -22531,7 +22535,9 @@
     "Adventurer",
     "Revolutionary"
    ],
-   "hair": null,
+   "hair": [
+    "White"
+   ],
    "franchise": "Overwatch",
    "developer": "Blizzard",
    "genres": [
@@ -22593,7 +22599,9 @@
     "Musician",
     "Artist"
    ],
-   "hair": null,
+   "hair": [
+    "Blond"
+   ],
    "franchise": "Overwatch",
    "developer": "Blizzard",
    "genres": [
@@ -24095,7 +24103,7 @@
     "Guard"
    ],
    "hair": [
-    "Blue"
+    "N/A"
    ],
    "franchise": "Warcraft",
    "developer": "Blizzard",
@@ -28480,7 +28488,8 @@
     "Monster hunter"
    ],
    "hair": [
-    "Brown"
+    "Brown",
+    "Grey"
    ],
    "franchise": "Castlevania",
    "developer": "Konami",
@@ -37107,7 +37116,7 @@
     "Human"
    ],
    "nationality": [
-    "Freddy Fazbear's Mega Pizzaplex"
+    "Monde réel"
    ],
    "occupation": [
     "Assassin",
@@ -37263,10 +37272,9 @@
     "Robot"
    ],
    "nationality": [
-    "New Harmony",
+    "Hurricane",
     "Utah",
     "United States",
-    "Freddy Fazbear's Mega Pizzaplex",
     "Monde réel"
    ],
    "occupation": [
@@ -37298,7 +37306,7 @@
     "Robot"
    ],
    "nationality": [
-    "Freddy Fazbear's Mega Pizzaplex"
+    "Monde réel"
    ],
    "occupation": [
     "Athlete",
@@ -37306,7 +37314,8 @@
     "Artist"
    ],
    "hair": [
-    "Purple"
+    "Silver",
+    "Green"
    ],
    "franchise": "Five Nights at Freddy's",
    "developer": "Steel Wool Studios",
@@ -37332,7 +37341,6 @@
     "New Harmony",
     "Utah",
     "United States",
-    "Freddy Fazbear's Mega Pizzaplex",
     "Monde réel"
    ],
    "occupation": [
@@ -37364,7 +37372,10 @@
     "Robot"
    ],
    "nationality": [
-    "Freddy Fazbear's Mega Pizzaplex"
+    "Washington County",
+    "Utah",
+    "United States",
+    "Monde réel"
    ],
    "occupation": [
     "Musician",
@@ -37497,7 +37508,7 @@
     "Robot"
    ],
    "nationality": [
-    "Freddy Fazbear's Mega Pizzaplex"
+    "Monde réel"
    ],
    "occupation": [
     "Worker",
@@ -45424,8 +45435,6 @@
     "Monde réel"
    ],
    "occupation": [
-    "Fighter",
-    "Servant",
     "Actor",
     "Employee",
     "Driver",
@@ -45435,6 +45444,8 @@
     "Waiter",
     "Guard",
     "Worker",
+    "Fighter",
+    "Servant",
     "Celebrity",
     "Artist"
    ],
@@ -55211,29 +55222,6 @@
   }
  },
  {
-  "id": "wiki-divinity-original-sin-damian",
-  "name": "Damian",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human",
-    "Demon"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Destroyer"
-   ],
-   "hair": null,
-   "franchise": "Divinity: Original Sin",
-   "developer": "Larian Studios",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2014
-  }
- },
- {
   "id": "wiki-divinity-original-sin-ifan-ben-mezd",
   "name": "Ifan ben-Mezd",
   "aliases": [
@@ -55343,56 +55331,6 @@
   }
  },
  {
-  "id": "wiki-divinity-original-sin-aetera",
-  "name": "Aetera",
-  "aliases": [],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Eternal"
-   ],
-   "nationality": [
-    "Ancient Temple"
-   ],
-   "occupation": null,
-   "hair": null,
-   "franchise": "Divinity: Original Sin",
-   "developer": "Larian Studios",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2017
-  }
- },
- {
-  "id": "wiki-divinity-original-sin-windego",
-  "name": "Windego",
-  "aliases": [],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Kemm's Vault",
-    "Black Ring encampment",
-    "Hollow Marshes",
-    "Merryweather"
-   ],
-   "occupation": [
-    "Mage",
-    "Spy"
-   ],
-   "hair": null,
-   "franchise": "Divinity: Original Sin",
-   "developer": "Larian Studios",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2017
-  }
- },
- {
   "id": "wiki-divinity-original-sin-zixzax",
   "name": "ZixZax",
   "aliases": [],
@@ -55439,6 +55377,81 @@
    "hair": [
     "N/A"
    ],
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-dallis",
+  "name": "Dallis",
+  "aliases": [],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Eternal",
+    "Human"
+   ],
+   "nationality": [
+    "Fort Joy",
+    "The Lady Vengeance",
+    "The Arena of the One",
+    "Tomb of Lucian"
+   ],
+   "occupation": [
+    "Soldier"
+   ],
+   "hair": null,
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-maxos",
+  "name": "Maxos",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": null,
+   "occupation": [
+    "Mage"
+   ],
+   "hair": null,
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2014
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-jahan",
+  "name": "Jahan",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": null,
+   "occupation": [
+    "Royalty",
+    "Monster hunter",
+    "Noble",
+    "Leader"
+   ],
+   "hair": null,
    "franchise": "Divinity: Original Sin",
    "developer": "Larian Studios",
    "genres": [
@@ -55607,6 +55620,34 @@
   }
  },
  {
+  "id": "wiki-kingdom-come-deliverance-godwin",
+  "name": "Godwin",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Czech Republic",
+    "Monde réel"
+   ],
+   "occupation": [
+    "Cleric"
+   ],
+   "hair": [
+    "Grey"
+   ],
+   "franchise": "Kingdom Come: Deliverance",
+   "developer": "Warhorse Studios",
+   "genres": [
+    "RPG",
+    "Action RPG"
+   ],
+   "year": 2018
+  }
+ },
+ {
   "id": "wiki-kingdom-come-deliverance-agnes",
   "name": "Agnes",
   "aliases": [],
@@ -55693,39 +55734,6 @@
    ],
    "hair": [
     "Blond"
-   ],
-   "franchise": "Kingdom Come: Deliverance",
-   "developer": "Warhorse Studios",
-   "genres": [
-    "RPG",
-    "Action RPG"
-   ],
-   "year": 2018
-  }
- },
- {
-  "id": "wiki-kingdom-come-deliverance-divish-of-talmberg",
-  "name": "Divish of Talmberg",
-  "aliases": [
-   "Talmberg of Divish",
-   "Divish",
-   "Talmberg"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Talmberg",
-    "Czech Republic",
-    "Monde réel"
-   ],
-   "occupation": [
-    "Noble"
-   ],
-   "hair": [
-    "Grey"
    ],
    "franchise": "Kingdom Come: Deliverance",
    "developer": "Warhorse Studios",
@@ -57312,6 +57320,36 @@
   }
  },
  {
+  "id": "wiki-unreal-xan-kriegor",
+  "name": "Xan Kriegor",
+  "aliases": [
+   "Kriegor Xan",
+   "Xan",
+   "Kriegor"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Robot"
+   ],
+   "nationality": [
+    "Monde réel"
+   ],
+   "occupation": [
+    "Fighter"
+   ],
+   "hair": [
+    "N/A"
+   ],
+   "franchise": "Unreal",
+   "developer": "Epic Games",
+   "genres": [
+    "FPS"
+   ],
+   "year": 1999
+  }
+ },
+ {
   "id": "wiki-unreal-prisoner-849",
   "name": "Prisoner 849",
   "aliases": [
@@ -57367,36 +57405,6 @@
   }
  },
  {
-  "id": "wiki-unreal-xan-kriegor",
-  "name": "Xan Kriegor",
-  "aliases": [
-   "Kriegor Xan",
-   "Xan",
-   "Kriegor"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Robot"
-   ],
-   "nationality": [
-    "Monde réel"
-   ],
-   "occupation": [
-    "Fighter"
-   ],
-   "hair": [
-    "N/A"
-   ],
-   "franchise": "Unreal",
-   "developer": "Epic Games",
-   "genres": [
-    "FPS"
-   ],
-   "year": 1999
-  }
- },
- {
   "id": "wiki-unreal-ne-ban",
   "name": "Ne'Ban",
   "aliases": [],
@@ -57411,7 +57419,7 @@
    ],
    "hair": null,
    "franchise": "Unreal",
-   "developer": "Epic Games",
+   "developer": "Legend Entertainment",
    "genres": [
     "FPS"
    ],
@@ -59109,6 +59117,63 @@
   }
  },
  {
+  "id": "wiki-death-stranding-tarman",
+  "name": "Tarman",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "DHV Magellan"
+   ],
+   "occupation": [
+    "Scientist",
+    "Doctor",
+    "Soldier",
+    "Pilot"
+   ],
+   "hair": [
+    "Grey"
+   ],
+   "franchise": "Death Stranding",
+   "developer": "Kojima Productions",
+   "genres": [
+    "Action",
+    "Stealth"
+   ],
+   "year": 2021
+  }
+ },
+ {
+  "id": "wiki-death-stranding-heartman",
+  "name": "Heartman",
+  "aliases": [],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "United Cities of America"
+   ],
+   "occupation": [
+    "Scientist"
+   ],
+   "hair": [
+    "Brown"
+   ],
+   "franchise": "Death Stranding",
+   "developer": "Kojima Productions",
+   "genres": [
+    "Action",
+    "Stealth"
+   ],
+   "year": 2021
+  }
+ },
+ {
   "id": "wiki-death-stranding-president",
   "name": "President",
   "aliases": [],
@@ -59128,6 +59193,34 @@
    ],
    "hair": [
     "White"
+   ],
+   "franchise": "Death Stranding",
+   "developer": "Kojima Productions",
+   "genres": [
+    "Action",
+    "Stealth"
+   ],
+   "year": 2021
+  }
+ },
+ {
+  "id": "wiki-death-stranding-tomorrow",
+  "name": "Tomorrow",
+  "aliases": [],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "DHV Magellan",
+    "United Cities of America"
+   ],
+   "occupation": [
+    "Courier"
+   ],
+   "hair": [
+    "Blond"
    ],
    "franchise": "Death Stranding",
    "developer": "Kojima Productions",
@@ -59170,22 +59263,22 @@
   }
  },
  {
-  "id": "wiki-death-stranding-tomorrow",
-  "name": "Tomorrow",
+  "id": "wiki-death-stranding-dollman",
+  "name": "Dollman",
   "aliases": [],
   "attributes": {
-   "gender": "Female",
+   "gender": "Male",
    "species": [
     "Human"
    ],
    "nationality": [
-    "DHV Magellan"
+    "Monde réel"
    ],
    "occupation": [
-    "Courier"
+    "Mage"
    ],
    "hair": [
-    "Blond"
+    "Brown"
    ],
    "franchise": "Death Stranding",
    "developer": "Kojima Productions",
@@ -59237,93 +59330,6 @@
    ],
    "occupation": [
     "Survivor",
-    "Scientist"
-   ],
-   "hair": [
-    "Brown"
-   ],
-   "franchise": "Death Stranding",
-   "developer": "Kojima Productions",
-   "genres": [
-    "Action",
-    "Stealth"
-   ],
-   "year": 2021
-  }
- },
- {
-  "id": "wiki-death-stranding-cliff-unger",
-  "name": "Cliff Unger",
-  "aliases": [
-   "Unger Cliff",
-   "Cliff",
-   "Unger"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "The Beach",
-    "United States",
-    "Monde réel"
-   ],
-   "occupation": [
-    "Soldier"
-   ],
-   "hair": [
-    "Brown",
-    "Grey"
-   ],
-   "franchise": "Death Stranding",
-   "developer": "Kojima Productions",
-   "genres": [
-    "Action",
-    "Stealth"
-   ],
-   "year": 2021
-  }
- },
- {
-  "id": "wiki-death-stranding-bb-28",
-  "name": "BB-28",
-  "aliases": [],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Monde réel"
-   ],
-   "occupation": null,
-   "hair": [
-    "Bald",
-    "Blond"
-   ],
-   "franchise": "Death Stranding",
-   "developer": "Kojima Productions",
-   "genres": [
-    "Action",
-    "Stealth"
-   ],
-   "year": 2021
-  }
- },
- {
-  "id": "wiki-death-stranding-heartman",
-  "name": "Heartman",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "United Cities of America"
-   ],
-   "occupation": [
     "Scientist"
    ],
    "hair": [
@@ -63592,36 +63598,6 @@
   }
  },
  {
-  "id": "wiki-the-alters-jan-doctor",
-  "name": "Jan Doctor",
-  "aliases": [
-   "Doctor Jan"
-  ],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": [
-    "Lost in the Galaxy"
-   ],
-   "occupation": [
-    "Doctor",
-    "Scientist"
-   ],
-   "hair": [
-    "Brown"
-   ],
-   "franchise": "The Alters",
-   "developer": "11 bit studios",
-   "genres": [
-    "Adventure",
-    "Survival"
-   ],
-   "year": 2025
-  }
- },
- {
   "id": "wiki-the-alters-jan-worker",
   "name": "Jan Worker",
   "aliases": [
@@ -63638,6 +63614,36 @@
    ],
    "occupation": [
     "Leader"
+   ],
+   "hair": [
+    "Brown"
+   ],
+   "franchise": "The Alters",
+   "developer": "11 bit studios",
+   "genres": [
+    "Adventure",
+    "Survival"
+   ],
+   "year": 2025
+  }
+ },
+ {
+  "id": "wiki-the-alters-jan-doctor",
+  "name": "Jan Doctor",
+  "aliases": [
+   "Doctor Jan"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Lost in the Galaxy"
+   ],
+   "occupation": [
+    "Doctor",
+    "Scientist"
    ],
    "hair": [
     "Brown"
@@ -64497,12 +64503,10 @@
   }
  },
  {
-  "id": "wiki-jagged-alliance-biff-apscott",
-  "name": "Biff Apscott",
+  "id": "wiki-jagged-alliance-ice-williams",
+  "name": "Ice Williams",
   "aliases": [
-   "Apscott Biff",
-   "Biff",
-   "Apscott"
+   "Williams Ice"
   ],
   "attributes": {
    "gender": "Male",
@@ -64527,10 +64531,12 @@
   }
  },
  {
-  "id": "wiki-jagged-alliance-ice-williams",
-  "name": "Ice Williams",
+  "id": "wiki-jagged-alliance-tex-r-colburn",
+  "name": "Tex R. Colburn",
   "aliases": [
-   "Williams Ice"
+   "Colburn R. Tex",
+   "Tex",
+   "Colburn"
   ],
   "attributes": {
    "gender": "Male",
@@ -64538,7 +64544,7 @@
     "Human"
    ],
    "nationality": [
-    "United States",
+    "Japan",
     "Monde réel"
    ],
    "occupation": [
