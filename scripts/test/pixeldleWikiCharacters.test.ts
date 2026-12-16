@@ -286,6 +286,7 @@ describe('introAliases', () => {
     expect(introAliases("'''Marcus Miles''' better known as '''Beast''' is the cousin of the dwarven queen.")).toEqual(['Beast'])
     expect(introAliases("'''Roxanne Wolf''', also known as '''Roxy''', is a glamrock animatronic.")).toEqual(['Roxy'])
     expect(introAliases("'''Braccus Rex''', also known as '''The Source King,''' is a former ruler.")).toEqual(['The Source King'])
+    expect(introAliases("'''Arnaud Malpart''' (pronunced are-no), also known as the '''Wall''', is a knight.")).toEqual(['The Wall'])
     expect(introAliases("'''Artorias''', also known as '''\"Wolf Knight\"''', is a knight.")).toEqual(['Wolf Knight'])
     expect(introAliases("'''Damian''' also known as '''the Damned One''' or '''[[Damned|The Damned]]''' is a son.")).toEqual(['the Damned One', 'The Damned'])
   })

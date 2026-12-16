@@ -206,13 +206,14 @@ export function citedYear(cited: WikiCharacter['games'], games: { names: string[
 export const characterName = (title: string) => title.replace(/^[A-Z0-9]{2,5}:(?=\S)/, '').replace(/\s*\([^)]*\)\s*$/, '').trim()
 
 // Les autres noms en gras de l'intro, annoncés comme tels : « '''Marcus Miles''' better known as '''Beast''' »
-// (Divinity), « also known as '''Roxy''' ». Pas les autres gras (le nom lui-même, un titre).
+// (Divinity), « also known as '''Roxy''' ». Le « the » devant le gras en fait partie : « known as the '''Wall''' » → The
+// Wall (A Plague Tale). Pas les autres gras (le nom lui-même, un titre).
 const ALIAS_LEAD = String.raw`(?:(?:also|better|more commonly|commonly|often|sometimes|simply)\s+)?(?:known|referred to|called)\s+as|nicknamed|a\.?k\.?a\.?|or simply`
-const INTRO_ALIASES = new RegExp(String.raw`\b(?:${ALIAS_LEAD}),?\s+(?:(?:the|simply)\s+)?((?:'''.+?'''(?:\s*(?:,|\bor\b|\band\b)\s*)?)+)`, 'gi')
+const INTRO_ALIASES = new RegExp(String.raw`\b(?:${ALIAS_LEAD}),?\s+(?:(the)\s+|simply\s+)?((?:'''.+?'''(?:\s*(?:,|\bor\b|\band\b)\s*)?)+)`, 'gi')
 const MAX_ALIAS_LENGTH = 40
 export function introAliases(wikitext: string): string[] {
   const intro = wikitext.replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/gi, '').split(/\n==/)[0]!
-  const names = [...intro.matchAll(INTRO_ALIASES)].flatMap(match => [...match[1]!.matchAll(/'''(.+?)'''/g)].map(bold => bold[1]!))
+  const names = [...intro.matchAll(INTRO_ALIASES)].flatMap(match => [...match[2]!.matchAll(/'''(.+?)'''/g)].map((bold, i) => i === 0 && match[1] ? `The ${bold[1]}` : bold[1]!))
     .map(name => name.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/["“”]/g, '').replace(/\s+/g, ' ').replace(/[\s,;:]+$/, '').trim())
     .filter(name => name && name.length <= MAX_ALIAS_LENGTH && !/[{}<>[\]|]/.test(name))
   return [...new Set(names)]

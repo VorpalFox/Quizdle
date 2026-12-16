@@ -48331,7 +48331,7 @@
   "id": "wiki-god-of-war-odin",
   "name": "Odin",
   "aliases": [
-   "All-Father",
+   "The All-Father",
    "Odin Borrson"
   ],
   "attributes": {
@@ -48366,7 +48366,7 @@
   "name": "Freya",
   "aliases": [
    "Frigg",
-   "Witch of the Woods"
+   "The Witch of the Woods"
   ],
   "attributes": {
    "gender": "Female",
@@ -50222,7 +50222,7 @@
    "Artorias Knight",
    "Artorias",
    "Artorias the Abysswalker",
-   "Wolf Knight"
+   "The Wolf Knight"
   ],
   "attributes": {
    "gender": "Male",
@@ -56011,9 +56011,7 @@
  {
   "id": "wiki-the-long-dark-jeremiah",
   "name": "Jeremiah",
-  "aliases": [
-   "John"
-  ],
+  "aliases": [],
   "attributes": {
    "gender": "Male",
    "species": [
@@ -56710,7 +56708,7 @@
   "id": "wiki-alice-madness-returns-jabberwock",
   "name": "Jabberwock",
   "aliases": [
-   "Jabberwocky"
+   "The Jabberwocky"
   ],
   "attributes": {
    "gender": "Male",
@@ -61091,7 +61089,7 @@
   "name": "Ryder White",
   "aliases": [
    "White Ryder",
-   "Voice"
+   "The Voice"
   ],
   "attributes": {
    "gender": "Male",
@@ -66528,7 +66526,7 @@
    "Bha'gor Ishaela",
    "Ishaela",
    "Bha'gor",
-   "Mother of the Eschaton"
+   "The Mother of the Eschaton"
   ],
   "attributes": {
    "gender": "Female",
@@ -68637,7 +68635,7 @@
    "Malpart Arnaud",
    "Arnaud",
    "Malpart",
-   "Wall"
+   "The Wall"
   ],
   "attributes": {
    "gender": "Male",
