@@ -8074,6 +8074,17 @@
    "listPages": [
     "Characters"
    ]
+  },
+  "Divinity: Original Sin": {
+   "_raison": "les compagnons de DOS2 (Sebille, Lohse, Beast), Malady et Braccus Rex, en plus des pages les plus longues",
+   "preferred": [
+    "Sebille Kaleran",
+    "Lohse",
+    "Malady",
+    "Marcus Miles",
+    "Braccus Rex"
+   ],
+   "limit": 16
   }
  },
  "defaults": {

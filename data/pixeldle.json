@@ -55175,6 +55175,150 @@
   }
  },
  {
+  "id": "wiki-divinity-original-sin-sebille-kaleran",
+  "name": "Sebille Kaleran",
+  "aliases": [
+   "Kaleran Sebille",
+   "Sebille",
+   "Kaleran"
+  ],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Elf"
+   ],
+   "nationality": [
+    "Fort Joy",
+    "Temple of the Seven",
+    "The Arena of the One",
+    "The Lady Vengeance",
+    "Merryweather"
+   ],
+   "occupation": [
+    "Mage"
+   ],
+   "hair": null,
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-lohse",
+  "name": "Lohse",
+  "aliases": [],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Human"
+   ],
+   "nationality": [
+    "Fort Joy",
+    "Temple of the Seven",
+    "The Arena of the One",
+    "The Lady Vengeance",
+    "Merryweather"
+   ],
+   "occupation": [
+    "Actor",
+    "Celebrity",
+    "Artist"
+   ],
+   "hair": [
+    "Purple"
+   ],
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-malady",
+  "name": "Malady",
+  "aliases": [],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Elf",
+    "Demon"
+   ],
+   "nationality": [
+    "Lady Vengeance",
+    "Bloodmoon Isle",
+    "Tomb of Lucian"
+   ],
+   "occupation": null,
+   "hair": null,
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-marcus-miles",
+  "name": "Marcus Miles",
+  "aliases": [
+   "Miles Marcus"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Dwarf"
+   ],
+   "nationality": [
+    "Fort Joy",
+    "Temple of the Seven",
+    "The Arena of the One",
+    "The Lady Vengeance",
+    "Merryweather"
+   ],
+   "occupation": null,
+   "hair": null,
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-braccus-rex",
+  "name": "Braccus Rex",
+  "aliases": [
+   "Rex Braccus",
+   "Braccus"
+  ],
+  "attributes": {
+   "gender": "Male",
+   "species": [
+    "Human"
+   ],
+   "nationality": null,
+   "occupation": [
+    "Royalty",
+    "Noble",
+    "Leader"
+   ],
+   "hair": null,
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
   "id": "wiki-divinity-original-sin-lucian",
   "name": "Lucian",
   "aliases": [],
@@ -55428,38 +55572,6 @@
     "Monster hunter",
     "Noble",
     "Leader"
-   ],
-   "hair": null,
-   "franchise": "Divinity: Original Sin",
-   "developer": "Larian Studios",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2017
-  }
- },
- {
-  "id": "wiki-divinity-original-sin-sebille-kaleran",
-  "name": "Sebille Kaleran",
-  "aliases": [
-   "Kaleran Sebille",
-   "Sebille",
-   "Kaleran"
-  ],
-  "attributes": {
-   "gender": "Female",
-   "species": [
-    "Elf"
-   ],
-   "nationality": [
-    "Fort Joy",
-    "Temple of the Seven",
-    "The Arena of the One",
-    "The Lady Vengeance",
-    "Merryweather"
-   ],
-   "occupation": [
-    "Mage"
    ],
    "hair": null,
    "franchise": "Divinity: Original Sin",
