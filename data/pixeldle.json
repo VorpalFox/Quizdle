@@ -55414,28 +55414,6 @@
   }
  },
  {
-  "id": "wiki-divinity-original-sin-maxos",
-  "name": "Maxos",
-  "aliases": [],
-  "attributes": {
-   "gender": "Male",
-   "species": [
-    "Human"
-   ],
-   "nationality": null,
-   "occupation": [
-    "Mage"
-   ],
-   "hair": null,
-   "franchise": "Divinity: Original Sin",
-   "developer": "Larian Studios",
-   "genres": [
-    "RPG"
-   ],
-   "year": 2014
-  }
- },
- {
   "id": "wiki-divinity-original-sin-jahan",
   "name": "Jahan",
   "aliases": [],
@@ -55450,6 +55428,38 @@
     "Monster hunter",
     "Noble",
     "Leader"
+   ],
+   "hair": null,
+   "franchise": "Divinity: Original Sin",
+   "developer": "Larian Studios",
+   "genres": [
+    "RPG"
+   ],
+   "year": 2017
+  }
+ },
+ {
+  "id": "wiki-divinity-original-sin-sebille-kaleran",
+  "name": "Sebille Kaleran",
+  "aliases": [
+   "Kaleran Sebille",
+   "Sebille",
+   "Kaleran"
+  ],
+  "attributes": {
+   "gender": "Female",
+   "species": [
+    "Elf"
+   ],
+   "nationality": [
+    "Fort Joy",
+    "Temple of the Seven",
+    "The Arena of the One",
+    "The Lady Vengeance",
+    "Merryweather"
+   ],
+   "occupation": [
+    "Mage"
    ],
    "hair": null,
    "franchise": "Divinity: Original Sin",
